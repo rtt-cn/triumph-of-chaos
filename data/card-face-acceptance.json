@@ -1,0 +1,7 @@
+{
+  "decision": "approved_by_user",
+  "scope": "all_221_card_faces",
+  "meaning": "Card-face identity, image provenance and extracted semantic analysis are accepted for development. Event execution remains subject to independent behavior tests.",
+  "action_text_basis": "OCR and source-linked semantic hypotheses approved by user",
+  "faq_authority": "Rule FAQ"
+}

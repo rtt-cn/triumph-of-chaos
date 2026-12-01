@@ -1,0 +1,4 @@
+id,printed_number,name,kind,zone_crop,reason
+zone-067,120,Baltic Sea,box,data/map-review/zones/zone-067.jpg,no_confirmed_incident_edge
+zone-300,407,Caspian Sea,space,data/map-review/zones/zone-300.jpg,no_confirmed_incident_edge
+zone-307,403,Black Sea,space,data/map-review/zones/zone-307.jpg,no_confirmed_incident_edge

@@ -1,0 +1,992 @@
+[
+  {
+    "id": "action-red-01",
+    "source_ref": "assets/cards/action/AC-Red-1.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "Dy\n\n?\n\n»)\n\neo >\n\n+ Home Front or Near Abroad? *\n\nei\n\no/it RA!",
+    "body_candidate": "ENABLES: R24 (Ukrainian Forces/FCM)\n\nPermits Ukraine\n\n€!\n\nFCM to move to\n\nRED control\n\na\n\nui\n\nd\n\na Le\n\npolitical phase.\n\na\n\nRoll a die:\n\n1-4; UKR FCM 1L\n\n5: No Effect\n\nPlace Peoples’\n\n6: POL FCM 1R\n\nOR-\n\nArmies 1 & 2",
+    "bottom_candidate": "1-4: UKR FCM 1L Peoples’\n5: No Effect cop\n6: POL FCM 1R -OR- Armies 1 & 2"
+  },
+  {
+    "id": "action-red-02",
+    "source_ref": "assets/cards/action/AC-Red-2.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "$4\n\n>»\n\n:\n\nir\n\n: 5 ei ,\n\nN\n\neat Abroad”",
+    "body_candidate": "ENABLES: Ré4 (Polish FCM move)\n\nSe,\n\nPermits Poland\n\nd\n\nFCM to move to\n\nRED control\n\n543\n\n(s.\n\npolitical phase.\n\na\n\nRoll a die:\n\n1-3; POL FCM 1L\n\n4-5: No Effect\n\n-OR\n\nPlace Peoples’\n\n6: UKR FCM 1R\n\nArmies 3 & 4",
+    "bottom_candidate": "Roll a die: )\n\nraed a — _\n4-5: No Effect __ Place cop.\n6: UKR FCM 1R -OR Armies 3 & 4"
+  },
+  {
+    "id": "action-red-03",
+    "source_ref": "assets/cards/action/AC-Red-3.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "Dt\n\n»)\n\n= ’\n\n. Home Front o Nau Abroad\n\n» shee\n\nae AA",
+    "body_candidate": "ENABLES: R20 (Baltic Forces/Finland FCM)\n\nPermits Balitcs*\n\nFCM to move to\n\n&\n\nRED control\n\n(4\n\nphase. Roll a die for\n\ntF\n\neach Baltic* country:\n\n1-3: Move FCM 1L\n\na\n\n4-5: No Effect\n\n6: Move FCM 1R -OR- Place Peoples’\n\n* Esto\n\nLith\n\nLatvia  Armies5 &6",
+    "bottom_candidate": "1-3: Move FCM 1L | wg\n4-5: No Effect\n6: Move FCM 1R -OR- Place Peoples’"
+  },
+  {
+    "id": "action-red-04",
+    "source_ref": "assets/cards/action/AC-Red-4.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "2",
+    "heading_candidate": "_\n\n(%\n\n* Switch Sides *\n\n—__—_—_— —",
+    "body_candidate": "|\n\nwe\n\n9\n\nF<\n\nACTS\n\nMwrtnarern\n\n\"eel a\n\nSelect enemy army adjacent to friendly\n\narmy w/o leader. Roll a die:\n\n1-4 Remove army, place Switch Side army\n\nand place Switch Side corps into\n\nReserve\n\n5-6; No effect\n\nDRMs: +1 if enemy elite, +2 if space is VC",
+    "bottom_candidate": "and place Switch Side corps into\n\nStrategic Reserve.\n\n5-6; No effect\n\nDRMs: +1 if enemy elite, +2 if space is VC"
+  },
+  {
+    "id": "action-red-05",
+    "source_ref": "assets/cards/action/AC-Red-5.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "2",
+    "heading_candidate": "|\n\n>\n\na?\n\n+ Socialist Revolutionaries +\n\na\n\n<< ey ee",
+    "body_candidate": "el\n\nd\n\nS4\n\nyi\n\n2\n\n44\n\nhi,\n\n+“.\n\nAdjust Soc Rev\n\nry\n\nPolitical\n\n—~ LA\n\nInvolvement\n\nWi\n\nai.\n\nTrack: Roll a die\n\n1:1R\n\nff.\n\ntf\n\n2: No effect\n\nwie\n\nJAYS\n\n3-5: 1L\n\nyy\n\nnm (\n\nNa\n\nX)\n\n6: 2L\n\nif\n\nwt\n\nBe\n\nae",
+    "bottom_candidate": "3 TAs Se\n2: No effect wPLY . _\n3-5: 1L hie. ANS ee\n* , ry | >, ¥ \"_ as \\.\n6: 2L if : D sae- ‘ ; -"
+  },
+  {
+    "id": "action-red-06",
+    "source_ref": "assets/cards/action/AC-Red-6.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "2",
+    "heading_candidate": "/ ,\n\nw *\n\n) Greens\n\nPick a region. Roll a die:\n\n1: Place 4 greens...2: Place 3...3: Place 2",
+    "body_candidate": "cee & 2uU Rewer Se 24 MAW\n\n1: Place 4 greens...2: Place 3...3: Place 2\n\n4: Place 1 or flip 1 Far East WHITE to green\n\n5: Enemy places 1... 6: enemy places 2\n\n-_—\n\nOB\n\ni\n\n\"are\n\n- 2 |\n\nroy\n\n\\ &\n\n\\S\n\nw®®\n\nBek\n\nDi\n\n;\n\nIf WHITE Bermondt army in play, roll a die\n\n1-3: Army goes Green\n\n4-6: No effect",
+    "bottom_candidate": "If WHITE Bermondt army in play, roll a die:\n1-3: Army goes Green\n4-6: No effect"
+  },
+  {
+    "id": "action-red-07",
+    "source_ref": "assets/cards/action/AC-Red-7.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "my}\n\n* ea Kachersitor & Partisans *\n\nENABLES: R18 (RED cavalry forces)",
+    "body_candidate": "ENAD\n\nBS!\n\ni\n\ni\n\n-s\n\nfie \\ fi\n\ni, i\n\nfi\n\n=Bergy\n\noho ie\n\nvw a\n\nOat\n\n‘\n\n‘\n\nLa\n\nJ\n\n. 2\n\nPlace\n\nGe &\n\nc2,\n\nPlace South Urals Insurrection Army\n\nRoll for RED Insurrection leader:\n\n1-2 leader app\n\n3-6 no effect",
+    "bottom_candidate": "riace Lav Cl & C4,\nPlace South Urals Insurrection Army\nRoll for RED Insurrection leader:\n1-2 leader a 3-6 no effect"
+  },
+  {
+    "id": "action-red-08",
+    "source_ref": "assets/cards/action/AC-Red-8.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "2",
+    "heading_candidate": "* Workers Unite! *\n\n'",
+    "body_candidate": "i\n\ne.\n\na\n\neS’\n\nes\n\n\\\n\nSU\n\nYj\n\nOa\n\n‘t\n\n'\n\nCHABA HAPOLHDIM TEPOAM NOTEMER\n\nImmediately repair (flip to full) any\n\ntwo fully supplied units.",
+    "bottom_candidate": "Immediately repair (flip to full) any\ntwo fully supplied units."
+  },
+  {
+    "id": "action-red-09",
+    "source_ref": "assets/cards/action/AC-Red-9.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "2-\n\n* Deal with the Devil *\n\nENABLES: R25 (VDG Goes Green)\n\na",
+    "body_candidate": "Uber? Alles\n\nfi i\n\nOT\n\nMove Socialist Revolutionaries 1R\n\nCP withdraws\n\nat end of turn\n\nRoll a die: 1-3: UKR FCM 1L\n\n4-5: POL FCM 1R............. 6; Both occur...\n\nPlace 1 RED IP on each Republic\n\nWHITE +2 RS immediately\n\nAdd Aditi IF pool chit: Defeatism\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "Place 1 RED IP on each Republic.\nWHITE +2 RS immediately\nAdd Adtl IF pool chit: Defeatism\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-red-10",
+    "source_ref": "assets/cards/action/AC-Red-10.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "~~\n\nf\n\no.\n\n* Improved Training *\n\nogee\n\not OS\n\n-~a",
+    "body_candidate": "m= @\n\nSome\n\noat OL\n\n“= =\n\ni\n\n«~~\n\nv\n\n|\n\n~'\n\nNe\n\n- f\n\n>\n\ni\n\n\\\n\n+ WW\n\n51\n\ni\n\nak\n\n+ }\n\n-\n\nShift WHITE R\n\neinforcement Track 1R (1 right)\n\nPLACE Army 13\n\nRoll a die: 1-3: Shift Soc Rev 1L 4-6: No effect\n\nAdd Adtl IF pool chit: Trotsky\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "PLACE Army 13 /\nRoll a die: 1-3: Shift Soc Rev 1L 4-6: No effect\nAdd Adtl IF pool chit: Trotsky\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-red-11",
+    "source_ref": "assets/cards/action/AC-Red-11.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "~~.\n\n/\n\nWe\n\n* Improved Training *\n\nA? en f- -\n\n~~*",
+    "body_candidate": "~~*\n\noat OP\n\n~~ =\n\nS ae\n\n«*\n\n= |\n\nSs cae?\n\n~'\n\ngt PS\n\naf UY\n\n>\n\ni\n\n+\n\nit\n\n* ml\n\nNis\n\n+ }\n\nyt\n\nMs\n\nShift WHITE Reinforcement Track 1R (1 right)\n\nPLACE Army 16\n\nRoll a die: 1-3: Shift Soc Rev 1L 4-6: No effect\n\nAdd Ad#l IF pool chit: Stalin\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "PLACE Army 16 :\nRoll a die: 1-3: Shift Soc Rev 1L 4-6: No effect\nAdd Aditi IF pool chit: Stalin\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-red-12",
+    "source_ref": "assets/cards/action/AC-Red-12.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "<\n\nmm}\n\nfa\n\n‘ WHITE : apere Triggered *",
+    "body_candidate": "Ts ooo\n\nEE\n\n—\n\na5\n\noy\n\n=F\n\nee\n\neS EN\n\nPF x.\n\n6»\n\nREN\" eD\n\nXp\n\n‘0 _\n\nyy\n\naa\n\n~/, 8\n\nWHITE In Fighting begins NEXT turn\n\nRED Takes 1 Activation",
+    "bottom_candidate": "‘ i .\nWHITE In Fighting begins NEXT turn\nRED Takes 1 Activation"
+  },
+  {
+    "id": "action-red-13",
+    "source_ref": "assets/cards/action/AC-Red-13.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "<J\n\n* Party Unity *\n\nENABLES: R22 (Fo",
+    "body_candidate": "14\n\nad\n\nPlace R24, R25, R26 Corps\n\nPlace CHEKA cl on map (home region\n\nVC). Place Antonov-Ovseyenko (L)\n\n& Vorishilov (L).\n\nShift Soc Rev Track 1R\n\nAdd Adtl IF pool chit: No Effect\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "-— & Vorishilov(L).\nShift Soc Rev Track 1R"
+  },
+  {
+    "id": "action-red-14",
+    "source_ref": "assets/cards/action/AC-Red-14.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "\"ae ~<\n\n~\n\n* Far East dgtaton .",
+    "body_candidate": "oe\n\nBde y\n\ny!\n\nx bey\n\nJULY 4\n\nEither roll a die:\n\n1-2: Place 3 Far East RED Partisans\n\n3-4: Place 2 Far East RED Partisans\n\n5: Place 1 Far East RED Partisan\n\n6: Place 1 Far East WHITE Partisan\n\nOR... activate 3 spaces in Far East",
+    "bottom_candidate": "3-4; Place 2 Far East RED Partisans\n5: Place 1 Far East RED Partisan\n\n6: Place 1 Far East WHITE Partisan\nOR.... activate 3 spaces in Far East"
+  },
+  {
+    "id": "action-red-15",
+    "source_ref": "assets/cards/action/AC-Red-15.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "=\n\nti\n\n/\n\nx\n\nPs\n\n- «=\n\nDismembered Rawa Sows of the Fragments\n\n* Focus on Republics *\n\n-\n\n4\n\nFCMs for",
+    "body_candidate": "Dismembecred Rawa\n\nSome of the Fragments\n\nFCMs for\n\n‘So\n\nWest Ukraine,\n\n—\n\n~\n\nLg\n\nys\n\nAstrakhan and\n\n N\n\n“uN »\n\nTranscaucasia\n\nrs\n\nt ‘\n\nLJ .\n\n¢ c\n\n4 *\n\nmay move to\n\n=\n\nL_\n\n—\n\nRED control\n\n—\n\n— £5\n\nwe\n\nduring the\n\nw.M..8) &\n\nPolitical\n\n—\n\n—\n\na\n\n—\n\nPhase.\n\neo “\n\na\n\nIS\n\nCad\n\nean\n\na, =\n\nio\n\n= J\n\nTake1\n\nee\n\nActivation",
+    "bottom_candidate": "— i eon a —> a * 2cMmr we\noe ~ - »-. SEA ’ 4 ; Take 1\n_ “ “a < Activation"
+  },
+  {
+    "id": "action-red-16",
+    "source_ref": "assets/cards/action/AC-Red-16.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "te\n\nNy By\n\n=\n\n~y\n\n-\n\n=\n\n* Tartar Blitzksies 1*",
+    "body_candidate": "~ Lartar blitzkrieg\n\n“tite Vikan)\n\nRe S Per\n\nwo)\n\nwi -d\n\nmr ae iS\n\nyy\n\nv\n\neX\n\nTt\n\ny\n\n“oe ¥\n\n%\n\nre LF\n\nn\n\nf/\n\nPlace Konarmiia Army 1, Konarmiia cl,\n\n51st Div (c) (on map), Budyenny (L)",
+    "bottom_candidate": "Place Konarmiia Army 1, Konarmiia cl,\n51st Div (c) (on map), Budyenny (L)"
+  },
+  {
+    "id": "action-red-17",
+    "source_ref": "assets/cards/action/AC-Red-17.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "SI\n\n=\n\n+ Tartar Blitzkai\n\neg 2 *",
+    "body_candidate": "~ lartar blitzkrieg\n\nte\n\nv% bens |\n\n7\n\n2\n\ni\n\nSy\n\n+\n\ntt\n\ni\n\na Ne\n\nVi\n\n> Foe\n\nPlace Konarmila Army 2, Infantry Brigade ©)\n\n(on map), Konarmiia c2 & c3",
+    "bottom_candidate": "Place Konarmiia Army 2, Infantry Brigade (c)\n(on map), Konarmiia c2 & c3"
+  },
+  {
+    "id": "action-red-18",
+    "source_ref": "assets/cards/action/AC-Red-18.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "py\n\n*<«\n\n/{~\n\nPREREQ: R7 (Group Kozhevnikov)",
+    "body_candidate": "PREREQ: R7 (Group Kozhevnikov)\n\n4!\n\nad\n\nSS\n\nAy\n\nin\n\n*\n\n7\n\n2 oe\n\nroe\n\nBS\n\n}\n\n%,\n\n“ A |\n\nNe\n\na» f\n\na.i@e\n\nPlace Cavalry\n\nArmies 34,\n\nCavalry c3, Ghai-Khan (L)",
+    "bottom_candidate": "Place Cavalry Armies 34,"
+  },
+  {
+    "id": "action-red-19",
+    "source_ref": "assets/cards/action/AC-Red-19.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "¥\n\nat\n\n* - Advised Atta\n\n*",
+    "body_candidate": "Ul\n\nIV ISCO\n\nte\n\nWHITE discards an\n\nWHITE must\n\nAction Card.\n\nattack with\n\nall units in\n\nthose spaces,\n\nbut retains\n\na minimum of\n\nRolla\n\n_ 1 step in each\n\n1-2: RED places\n\nspace after\n\n2 combat markers\n\nall losses.\n\non spaces\n\nWHITE uni\n\nRED then\n\n3-4: RED places 1\n\ntakes 2\n\n5-6: No effect\n\nactivations.",
+    "bottom_candidate": "on spaces containing ‘ q\n\nWHITE units RED then\nPRED place? a takes 2\n5-6: No effect activations. ©"
+  },
+  {
+    "id": "action-red-20",
+    "source_ref": "assets/cards/action/AC-Red-20.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "py.\n\n«\n\n»)\n\n~\n\n* Baltic Front Recruits *\n\n_ PREREQ: R3 (Baltic choice)",
+    "body_candidate": "r\n\nKO (Daltic Choice\n\ntodd ora, e ad\n\ny/.\n\nhe\n\n’ -\n\n7\n\nnq) '\n\n2)\n\nbs\n\nare 9\n\ni\n\nPlace Zhukov (L), Steel Div (c)\n\nPlace RED Baltic 1,2 Armies (1 per RED\n\ncontrolled Baltic country. Permits Finland\n\nFCM political phase control.",
+    "bottom_candidate": "Place Zhukov (L), Steel Div (c).\nPlace RED Baltic 1,2 Armies (1 per RED\ncontrolled Baltic country. Permits Finland\nFCM political phase control."
+  },
+  {
+    "id": "action-red-21",
+    "source_ref": "assets/cards/action/AC-Red-21.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "eu\n\nPr wity\n\nf\n\nSy\n\nRe",
+    "body_candidate": "NO hE ———————=ol\n\neae Ewa\n\n[Was\n\n\\«\n\n“a |\n\nA\n\nwy\n\nrt\n\nSe\n\ner\n\nwe\n\nee\n\nLa ee\n\nrae\n\n——T\n\ne 24@\n\nait\n\n4\n\nFag CNA ¢\n\n‘i\n\n~ ee\n\nhve,\n\n‘Ss\n\nPlace a number Republic Armies equal to\n\nthe number of republics that RED controls.\n\nPlace an additional Republic Army if\n\nRED also controls Ukraine.",
+    "bottom_candidate": "Place a number Republic Armies equal to\nthe number of republics that RED controls.\nPlace an additional Republic Army if\nRED also controls Ukraine."
+  },
+  {
+    "id": "action-red-22",
+    "source_ref": "assets/cards/action/AC-Red-22.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "DT\n\n>)\n\n- >\n\n* Terror ofthe Cheka *\n\ndé.\n\nie\n\na4\n\nni 4",
+    "body_candidate": "a\n\nss\n\nay\n\nPlace Cheka RES and 14th Army, Cheka c2\n\nand Cheka c3. Peasant revolt? See rule 16.3\n\nAdd Adtl IF pool chit: Trial\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "Place Cheka RES and 14th Army, Cheka c2\nand Cheka c3. Peasant revolt? See rule 16.3\nAdd Adtl IF pool chit: Trial\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-red-23",
+    "source_ref": "assets/cards/action/AC-Red-23.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "P\n\n=\n\n=\n\n>\n\n|\n\nos\n\nev\n\n—\n\n* Kuban *",
+    "body_candidate": "So\n\ntlt\n\nCe!\n\n#\n\n‘ a | Ld. it |g\n\n55\n\nee\n\nAcitsal\n\n<a oP\n\nPad\n\nwy te\n\na\n\n»\n\n:\n\naw\n\nPlace Kubano Insurrection Army\n\n(in Kuban - see 13.33)\n\nRoll a die: 1-2: Place RED Insurrection Leader\n\n3-6: No effect",
+    "bottom_candidate": "Place Kubano Insurrection Army\n(in Kuban - see 13.33)\nRoll a die: 1-2: Place RED Insurrection Leader\n3-6: No effect"
+  },
+  {
+    "id": "action-red-24",
+    "source_ref": "assets/cards/action/AC-Red-24.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "* Rape of Ukraine *\n\nPREREQ: Ri (played\n\n“ 7 us .",
+    "body_candidate": "Loa\n\nPlace RED Ukraine\n\nSiS\n\n1, 2,3 armies if\n\nWSS\n\nRED controls\n\n=\n\nUkraine\n\nyee\n\niy\n\n~~\n\nE\n\nYe\n\n~OR-\n\n\\*.,\n\nRED may gain\n\ncontrol of Ukraine\n\nduring Politcal Phase.\n\nShift Ukraine FCM 1L\n\nhe\n\n——\n\nand Poland FCM 1R.\n\nShift Ukraine\n\nPolitical Involvement\n\n\\\n\nTrack 1 box.\n\nla\n\nVa\n\n“Tr",
+    "bottom_candidate": "ig Mate te ~ and Poland FCM 1R.\nMAAN Shift Ukraine\nae, \\\\ ; Political Involvement\nre AA, | ah Track 1 box.\na . ~ i y ath"
+  },
+  {
+    "id": "action-red-25",
+    "source_ref": "assets/cards/action/AC-Red-25.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "“~\n\nm4\n\n*Von a Goltz Goes GREEN! *\n\nPEREQ: R9 (Deal with the Devil",
+    "body_candidate": "_PEREQ: (Dea wit he Deri)\n\nee.\n\n-\n\n~\n\n'\n\n~Y\n\ncae a\n\n*\n\nBle\n\n>\n\nis\n\n»\n\nzN\n\nWe\n\nt-\n\nve (\n\nSoo\n\na“\n\nate:\n\n‘qa\n\n¥\n\nay\n\na; {4\n\n‘\n\ni.\n\nVDG Armies 1,2 and Von der Goltz (L) go GREEN:\n\nflip all VDG forces to their green side immediately.\n\nIf VDG forces not in play, roll a die\n\n1-4: place all VDG forces GREEN\n\n5-6: No effect",
+    "bottom_candidate": "VDG Armies 1,2 and Von der Goltz (L) go GREEN:\nflip all VDG forces to their green side immediately.\nIf VDG forces not in play, roll a die.\n\n1-4: place all VDG forcesGREEN __ 5-6: No effect"
+  },
+  {
+    "id": "action-red-26",
+    "source_ref": "assets/cards/action/AC-Red-26.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "~\n\n7\n\n™)\n\n=\n\n:\n\nA Slip of\n\nthe Tongue",
+    "body_candidate": "4a ee Ws SALW a ae\n\n\"4\n\npe Bar\n\n>>\n\nRoll a die\n\n1-3: Random WHITE AC discard\n\n4-5: Reveal WHITE ACs in hand\n\n6: WHITE draws 2nd IF chit\n\n(if in fighting active)",
+    "bottom_candidate": "4-5: Reveal WHITE ACs in hand\n6: WHITE draws 2nd IF chit\n(if in fighting active)"
+  },
+  {
+    "id": "action-red-27",
+    "source_ref": "assets/cards/action/AC-Red-27.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "aS\n\n=\n\n| ‘ Last Defense of the Revolution +",
+    "body_candidate": "Last UVCICIIS’ UL UIC NCVULUNOL ©\n\nos =\n\n.4-¥\n\ne\n\n~\\\n\nss\n\n. J\n\n*\n\nPlace Moskva and Petrograd armies,\n\nppl prAna\n\nof either VC.",
+    "bottom_candidate": "SIP Gi 2 RS a\nPlace Moskva and Petrograd armies,\nRED may only place armies if WHITE is\nwithin three of either VC."
+  },
+  {
+    "id": "action-red-28",
+    "source_ref": "assets/cards/action/AC-Red-28.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "-_——\n\nat\n\na)\n\ns+\n\nay\n\nzt\n\n* Faction Reinforcements +",
+    "body_candidate": "CAV SSAWVAE 294444 V4 YS WSSEw SEY\n\na\n\not Ce\n\n>»\n\nwk\n\n‘\\ a~\n\nee\n\n1\n\na\n\ncn af\n\ny=)\n\n4\n\n‘ok\n\n*\n\n\\ em,\n\n1s\n\n5a\n\naX\n\n( ee\n\nTaN.\n\nSe Ae\n\nPlace Makhno 3 army if RED controlled.\n\nPlace Turkistan 3, 4 armies if RED controlled.",
+    "bottom_candidate": "Place Makhno 3 army if RED controlled.\nPlace Turkistan 3, 4 armies if RED controlled."
+  },
+  {
+    "id": "action-red-29",
+    "source_ref": "assets/cards/action/AC-Red-29.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "Te\n\ny\n\n\"=\n\na\n\n:\n\nsz\n\n* Switch\n\nides +",
+    "body_candidate": "WV AUALE LUT\n\nwe\n\n>\n\nSelect enemy army adjacent to\n\nfriendly army w/o leader. Roll a die:\n\n1-4 Remove army, Place Switch Side\n\narmy and place Switch Side corps\n\ninto Strategic Reserve\n\n5-6: No effect\n\nDRMs: +1 if enemy is elite, +2 if space is a VC",
+    "bottom_candidate": "army and place Switch Side corps\ninto Strategic Reserve\n5-6: No effect\nDRMs: +1 if enemy is elite, +2 if space is a VC"
+  },
+  {
+    "id": "action-red-30",
+    "source_ref": "assets/cards/action/AC-Red-30.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "<\n\n™)\n\n4\n\n* Debacle *",
+    "body_candidate": "WHITE must\n\nrandom AC.\n\nattack with\n\nRoll a die:\n\n- a\n\nall units in\n\n1-2: RED\n\nthose spaces,\n\nplaces\n\nbut retains a\n\n2 combat\n\nS\n\nminimum of\n\nmarkers\n\n\\¥\n\n“\n\non spaces\n\naw\n\n1 step in each\n\ncontaining\n\nspace after\n\ne 2k\"\n\nall losses.\n\nunits\n\nRED then\n\ntakes 2\n\n3-4: RED\n\nplaces\n\nmove\n\n1 marker\n\nactivations.\n\n5-6: No effect",
+    "bottom_candidate": "units € ACU men\n3.4: RED a e takes 2\nplaces move\n1 marker activations.\n5-6: No effect"
+  },
+  {
+    "id": "action-red-31",
+    "source_ref": "assets/cards/action/AC-Red-31.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": ">)\n\noe\n\nme om\n\n=\n\nOmensive +",
+    "body_candidate": "“~~,\n\n=)\n\nCm\n\neer\n\nTe ates #\n\nie\n\na7 s\n\nA\n\nSs\n\n+4\n\n-\n\n_-\n\na +\n\nor\n\nfaa\n\na te ale ® «.\n\n“ae! <-\n\nOt ee\n\n“J\n\na\n\nQh\n\niy\n\n>)\n\n: |\n\n~*\n\n7 oe aI 3\n\n.*\n\n=<\". 5\n\nee\n\ncx\n\nActivate up to 4 adjacent spaces.\n\nReceive +1CM for all attacks.\n\nFlip 1 unit to full after combats.",
+    "bottom_candidate": "Activate up to 4 adjacent spaces.\nReceive +1CM for all attacks.\nFlip 1 unit to full after combats."
+  },
+  {
+    "id": "action-red-32",
+    "source_ref": "assets/cards/action/AC-Red-32.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "—\n\n>)\n\nOtrensive\n\naA",
+    "body_candidate": "\"tae\n\nwt\n\na RS\n\n7 i'¢ tux\n\n433\n\n“a <\n\nom)\n\n7 Tress\n\n_-—-\n\n, iy\n\n> BS\n\nee\n\nLoy\n\nae\n\n~~ a\n\nrey i\n\nwe\n\n=\n\nie\n\n~~\n\n~ eS\n\n\\ file\n\n—7-*\n\niy\n\n»\\\n\na\n\nPa\n\n-__\n\n~\n\n‘Ne\n\nL\n\ni\n\nTake 5\n\ntivations (may be in the Far East).\n\nSubtract 1 RS from game track at end of\n\nAction Phase. Receive +1CM for all attacks.\n\nFlip 1 unit to full after combats.",
+    "bottom_candidate": "Take 5 Activations (may be in the Far East).\nSubtract 1 RS from game track at end of\nAction Phase. Receive +1CM for all attacks.\nFlip 1 unit to full after combats."
+  },
+  {
+    "id": "action-red-33",
+    "source_ref": "assets/cards/action/AC-Red-33.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "4\n\n4.\n\n» =\n\nrr we\n\n* Grand SETAE *\n\na. _ 1608\n\nbine",
+    "body_candidate": "vi\n\nANS\n\nTR\n\nip\n\n¥\n\noh\n\n— _\n\nfe\n\nian\n\na\n\n-\n\nAner\n\nane\n\ny\n\n“es\n\n} om Pee\n\n—\n\nire\n\nee oa Fe\n\nSeo\n\n-i0y\n\n“Gal\n\na\n\n-—=_\n\n‘a\n\n=<\n\nE\n\n>\n\n-\n\nTake 5 Activations. Subtract 2 RS from\n\ngame track at end of Action Phase.\n\nReceive +2CM for all attacks.\n\nFlip 2 units to full after combats.",
+    "bottom_candidate": "Take 5 Activations. Subtract 2 RS from\ngame track at end of Action Phase.\nReceive +2CM for all attacks.\n\nFlip 2 units to full after combats."
+  },
+  {
+    "id": "action-red-34",
+    "source_ref": "assets/cards/action/AC-Red-34.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "ss\n\n»)\n\n- >\n\n* Lord Curzon & Mr.Lansing\n\nPRK |\n\nih W448 NG nlave",
+    "body_candidate": "PREREQ: W34 NOT played\n\nth\n\nrs onteoy\n\nee\n\nie ne\n\nTF 5\n\n—.\n\n-1 to ALL Major Powers’ withdrawal\n\ndie rolls. Any spaces containing Major\n\nPower forces may NOT be activated this\n\nturn.W31 RS bonus nullified.\n\nRED takes 2 activations.",
+    "bottom_candidate": "die rous. Any spaces containing iviajor\nPower forces may NOT be activated this\nturn.W31 RS bonus nullified.\nRED takes 2 activations."
+  },
+  {
+    "id": "action-red-35",
+    "source_ref": "assets/cards/action/AC-Red-35.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "2",
+    "heading_candidate": "Far East Operations\n\nRoll a die: 1: Flip 3 Far East WHITEs\n\nto GREEN 2-3: Flip 2.\n\nsesese\n\n4: Flip 1.......... 5-6: Flip None",
+    "body_candidate": "4; Flip 1\n\n5-6: Flip None\n\nR-\n\nRoll a die: 1-3 Ungern goes green\n\nas\n\nSs\n\n|\n\nSemenov",
+    "bottom_candidate": ""
+  },
+  {
+    "id": "action-red-36",
+    "source_ref": "assets/cards/action/AC-Red-36.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "——\n\n» -,\n\n2)\n\nt\n\n* Japanese in Siberia *",
+    "body_candidate": "10\n\napanese\n\nJapan enters war. See\n\n\"\n\nz\n\nar ®\n\nee obs:\n\nx\n\nah x:\n\n“se\n\n<o\n\nAa,\n\na\n\n- Reet lh ——\n\noh\n\n-\n\nee\n\nI le\n\neM\n\nwn\n\n~*\n\nreli\n\na\n\npound, be |\n\n“it\n\nvw? ere =\n\n4/7}\n\nrea\n\nEA\n\n4 ,'\n\na .\n\noo\n\nese oe cae GEE\n\nPS |\n\na\n\nwh\n\nVe",
+    "bottom_candidate": "tbe’ het) ct .\nSe ease yen a\nad leo er ioe * .\n\neer at om ap \"\n\n: Poo a) Pie r a a ie\n, S “>"
+  },
+  {
+    "id": "action-red-37",
+    "source_ref": "assets/cards/action/AC-Red-37.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "rh\n\n~~\n\n*Special Assets *\n\n——\n\nAe\n\nif\n\nI.",
+    "body_candidate": "‘9\n\n+\n\ni\n\nOF\n\nMADEWKE”\n\n— are Fr\n\nRoll a die: 1-3: 1, rep Multiply result by the\n\namount of RED controlled WHITE home region\n\nVictory Cities. Place that resulti\n\nting Special Assets\n\nFp to) in the RED Special Apet box.",
+    "bottom_candidate": "KNOL a CIC. In0. 1, SU. & WIM py FCoult Dy le\namount of RED controlled WHITE home region\nVictory Cities. Place that resulting Special Assets\n\n(up to 9) in the RED Special Asset box."
+  },
+  {
+    "id": "action-red-38",
+    "source_ref": "assets/cards/action/AC-Red-38.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": ",\n\n»)\n\n* Wilson Hesitates .\n\nPREREQ: W38 NOT played\n\n(mc",
+    "body_candidate": "Da\n\naf\n\n\"¢\n\nwi\n\na\n\n.\n\n‘ tes WHITE\n\nWestern Allies RS bonus\n\n(but not bonus from W31).\n\nSpaces containing Major Powers’ forces\n\nmay NOT be activated this turn. -1 to ALL\n\nMajor Powers’ withdrawal rolls. Take 2 activations.",
+    "bottom_candidate": "(but not bonus from W31).\nSpaces containing Major Powers’ forces\nmay NOT be activated this turn. -1 to ALL\nMajor Powers’ withdrawal rolls. Take 2 activations."
+  },
+  {
+    "id": "action-red-39",
+    "source_ref": "assets/cards/action/AC-Red-39.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "iS\n\n—\n\n’ -\n\n¥\n\nt\n\n+ End of RED In Fighting? *",
+    "body_candidate": "* End of RED In Fighting? *\n\nPossible end\n\nof WHITE\n\nsee rule 13.5.\n\nIn Fighting:\n\nay\n\nEe FH\n\nkg\n\nVega ‘=\n\nad / Take activations:\n\noe hh\n\n€ 3 if ahead in VCs,\n\n8,\n\net)\n\n2 if tied in VCs,\n\n1 if behind in VCs",
+    "bottom_candidate": "Y © og 4“ 4, sake activanons.\n¥ A i Lf -9@ 3 if ahead in VCs,\nce gr 2 if tied in VCs,\n‘ 1 if behind in VCs"
+  },
+  {
+    "id": "action-red-40",
+    "source_ref": "assets/cards/action/AC-Red-40.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "{.\n\n‘>\n\n>\n\nFaction Inaction\n\nWAPCKHE MOAKH H KPACHAA APHHA\n\n|\n\n—\n\nAnn . «",
+    "body_candidate": "iS\n\n“aS\n\n, ai\n\nnil\n\nee \\ »\n\nNye\n\nOy &\n\nNy. eee yeas Ps.\n\nWHITE controlled factions may not\n\nactivate outside their home region\n\n(and Major Powers may NOT activate)\n\nthis turn. NO RS may be spent on Faction\n\nforces. Take 2 activations",
+    "bottom_candidate": "ACUVate OUISICE EMCiT MUMIC FORIOR\n(and Major Powers may NOT activate)\nthis turn. NO RS may be spent on Faction\nforces. Take 2 activations."
+  },
+  {
+    "id": "action-red-41",
+    "source_ref": "assets/cards/action/AC-Red-41.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "2",
+    "heading_candidate": "ri\n\nwn >.\n\nGREENS!\n\nPick a region. Roll a die:\n\n1; Place 4 greens\n\n2: Place 3 greens\n\n3: Place 2 greens\n\n4: Place 1 greens",
+    "body_candidate": "mS ont | Ae eee\n\netn el nem Pa | em\n\n3: Place 2 greens\n\n4: Place 1 greens\n\n5: Enemy places 1\n\n6: Enemy place 2\n\nsy Ok phace OnIVC OF Occe pied sete\n\n« ~\n\n—\n\nHite\n\n“Bw\n\n_\n\n—\"\n\nBr en,\n\nDe\n\n\\S\n\nDA ®)\n\nN :\n\nk VAC\n\nfe.\n\na\n\n“>\n\n&.\n\nif WHITE 8\n\nerm\n\nondt army in on\n\nroll a die:\n\n1-3: Army goes Green\n\n4-6: No effect",
+    "bottom_candidate": "If WHITE Bermondt army in play,\nroll a die:\n\n1-3: Army goes Green\n\n4-6: No effect"
+  },
+  {
+    "id": "action-red-42",
+    "source_ref": "assets/cards/action/AC-Red-42.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "* Southeast Operations *\n\nt",
+    "body_candidate": "soe)\n\n\"\n\nx\n\nwe\n\ny\n\n}-; *\n\nSF\n\n~~ »\n\nes\n\nLe\n\nsi\n\n“ ,\n\nuA\n\nRED armies may enter SE Region.\n\nPlace RED Turkistan army if\n\nTurkistan RED controlled.",
+    "bottom_candidate": "sia\nRED armies may enter SE Region.\nPlace RED Turkistan army if\nTurkistan RED controlled."
+  },
+  {
+    "id": "action-red-43",
+    "source_ref": "assets/cards/action/AC-Red-43.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "-\n\n=)\n\nANod to the Republi\n\nS®",
+    "body_candidate": "Roll a die for\n\n—\n\neach republic\n\nand place the\n\nnumber of\n\nRED IPs as\n\n-\n\n1-2: 2 RED IPs\n\n—-\n\n3-5: 1 RED IP\n\n~\n\n6: No effect\n\ni a\n\nDraw an adtl IF\n\nchit next turn.\n\nJ",
+    "bottom_candidate": "i oon an) 0: INO exrect"
+  },
+  {
+    "id": "action-red-44",
+    "source_ref": "assets/cards/action/AC-Red-44.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "( ~*~\n\n* Thaw\n\nwith Warszawa *\n\nPREREQ; Poland NOT WHITE controlled\n\nee a\n\n____ R2 (Polish Option)",
+    "body_candidate": "R2 (Polish Option)\n\n©.\n\nw*\n\nty\n\n~*~\n\nc\n\n~\n\nA\n\nPk ae\n\n\\\n\nPolish\n\n= iL. Ukraine FCM 1\n\nR\n\nRED may move Polish Political\n\nInvolvement Track one box",
+    "bottom_candidate": "Polish FCM 1L. Ukraine FCM 1R\nRED may move Polish Political\nInvolvement Track one box"
+  },
+  {
+    "id": "action-red-45",
+    "source_ref": "assets/cards/action/AC-Red-45.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "\"=>\n\nvy ”\n\nN\n\n=\n\nWHITE Leadership Crisis",
+    "body_candidate": "mY st\n\nt(4\n\niD VISE\n\n> ame te\n\n<>\n\n~ >\n\n-™*\n\nom.\n\n3\n\n4\n\nMae\n\nel\n\niA %\n\na5\n\n‘a4 y\n\n_—,\n\n}\n\n<\n\n-¥\n\n“\n\niF ‘\n\n¢ *\n\n-*\n\n-\n\nAll WHITE leader ratings are reduced by )\n\n1 this game turn. Take 1 activation.",
+    "bottom_candidate": "All WHITE leader ratings are reduced by\n1 this game turn. Take 1 activation."
+  },
+  {
+    "id": "action-red-46",
+    "source_ref": "assets/cards/action/AC-Red-46.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "‘= -\n\n§\n\n* A Final Push in the East *\n\n——_ —_—-_",
+    "body_candidate": "' eS\n\n~ pany\n\n-\n\n—_\n\n‘ts > =\n\n~\\\n\n4\n\ne “h\n\n‘\n\nPlace Army\n\n15 and RED Far East Army in\n\nany controlled VC in East, Urals or Far East\n\nRoll for RED Insurrection Leader:\n\na\n\n1-2 place leader .... 3-6 no effect\n\nSa.",
+    "bottom_candidate": "any controlled VC in East, Urals or Far East\nRoll for RED Insurrection Leader:\n_1-2 place leader .... 3-6 no effect 7a"
+  },
+  {
+    "id": "action-red-47",
+    "source_ref": "assets/cards/action/AC-Red-47.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "ce, >\n\n__~ A Final Push in the West *",
+    "body_candidate": "Pillai FC USI LL Ue V¥CSt\n\n_ —\n\n: -\n\n3\n\n~\\\n\ns “h\n\n7\n\n* J\n\nPlace Western Army. Additionally roll a die:\n\nseonlt Sec eee See rename 5 RD)\n\npasaees",
+    "bottom_candidate": "Place Western Army. Additionally roll a die:\nresult is # of Replacement Steps (maximum 5 RS)"
+  },
+  {
+    "id": "action-red-48",
+    "source_ref": "assets/cards/action/AC-Red-48.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "os\n\n“’?\n\n*RED Mongolia *\n\n(<<\n\neo €>\n\n(ry\n\nee",
+    "body_candidate": ". iis 4\n\nv a\n\nee .~”\n\n°¥\n\n>\n\nhan\n\nVee\n\nS|\n\nof\n\nf\n\nr\n\nPlace RED Mongolian Army\n\n(East Mongolia). WHITE may place Chinese\n\nArmy (Manchuria) (see 13.1)\n\nPossible FE partisans. Roll a die:\n\n1-2: ...plus 1 additional FE partisan\n\n3-4: ...plus 2 additional FE partisans\n\n5-6: ...plus 3 additional FE partisans",
+    "bottom_candidate": "rossibie Fe partisans. NOU a ale:\n1-2; ...plus 1 additional FE partisan\n3-4: ...plus 2 additional FE partisans\n5-6: ...plus 3 additional FE partisans"
+  },
+  {
+    "id": "action-red-49",
+    "source_ref": "assets/cards/action/AC-Red-49.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "y\n\n\"=>\n\n>\n\n7 +\n\nSam\n\n* Special\n\na ~",
+    "body_candidate": "*\n\neen A\n\nee\n\n> “e\n\n1\n\nLJ\n\nae B\n\nTe\n\nhoe\n\nee\n\n> 4«\n\n\"de\n\nRED may repair\n\number Special\n\nequal to the number of\n\nRED controlled Republics +1",
+    "bottom_candidate": "RED may repair a number of Special Assets\nequal to the number of\nRED controlled Republics +1"
+  },
+  {
+    "id": "action-red-50",
+    "source_ref": "assets/cards/action/AC-Red-50.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "ie:\n\n* Round Up Some Rabble *",
+    "body_candidate": "ALU VESECE ~rP WJVSAEY AVG 1/20\n\nC4\n\nLey\n\nBaers,\n\nPere i gS\n\n“5 “\n\né *\n\na 2\n\n7.\n\nSN\n\nke\n\nle\n\not hal vat\n\n*\n\nis\n\nImmediately repair (flip to full) any two\n\nfully supplied units. Activate two\n\nspaces not containing repaired units.",
+    "bottom_candidate": "Immediately repair (flip to full) any two\nfully supplied units. Activate two\nspaces not containing repaired units."
+  },
+  {
+    "id": "action-red-51",
+    "source_ref": "assets/cards/action/AC-Red-51.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "* Mutiny *",
+    "body_candidate": "Enemy units\n\nin one\n\nadjacent\n\n$\n\nspace may be\n\nreduced.\n\nor\n\nRoll a die:\n\n1-3: All units\n\nlose a step\n\n4-5: 2 units\n\nlose a step\n\n6: No effect\n\nDRM: +1 if\n\nRy\n\nany elite units\n\npresent",
+    "bottom_candidate": "Oe 6: No effect\na. any elite units\n, ~ present"
+  },
+  {
+    "id": "action-red-52",
+    "source_ref": "assets/cards/action/AC-Red-52.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "=\n\n<=\n\na\n\nvr",
+    "body_candidate": "Select adjacent enemy space. Roll a die:\n\n1-3: All units in\n\n1 space lose 1 step\n\n4: 1 unit (random)\n\n—\n\n~\n\nin space loses\n\n1 step\n\n5-6: No effect.\n\nDetermine adjacent space (randomly).\n\nRoll again. If no effect, stop.\n\nIf step loss(es) occurs, continue\n\n(determine another adjacent space).",
+    "bottom_candidate": "BPCCCLALLALEN GURL AL OMG LAGMUUELLY }«\nRoll again. If no effect, stop.\nIf step loss(es) occurs, continue\n(determine another adjacent space)."
+  },
+  {
+    "id": "action-red-53",
+    "source_ref": "assets/cards/action/AC-Red-53.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "~\n\n~~\n\nr\n\n* A Lack of Men *\n\n- —\n\n. WHITE may",
+    "body_candidate": "_\n\nWHITE may\n\nNOT spend\n\n—_—\n\nRS on\n\nReplacements\n\nthis turn.\n\nor\n\nRoll a die:\n\n1-2: 1 Activations\n\n3-4: 2 Activations\n\n5-6: 3 Activations\n\n_\n\nDRM: -1 if\n\n«7\n\nRED\n\n2\n\nIn Fighting",
+    "bottom_candidate": "we DRM: -1 if\nag 7 : RED\n| aN oa Piel |"
+  },
+  {
+    "id": "action-red-54",
+    "source_ref": "assets/cards/action/AC-Red-54.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "1",
+    "heading_candidate": ">= wT ae ae\n\n‘\n\n=»\n\nMAY ONLY BE UTILIZED DURING",
+    "body_candidate": "MAY ONLY BE UTILIZED DURING\n\nTHE POLITICAL PHASE.\n\nThis Action Card has a value of\n\n1 during the Political Phase.",
+    "bottom_candidate": "This Action Card has a value of\n1 during the Political Phase."
+  },
+  {
+    "id": "action-red-55",
+    "source_ref": "assets/cards/action/AC-Red-55.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "variable",
+    "heading_candidate": "™\n\nais\n\n~*~\n\n=»\n\nMAY ONLY BE UTILIZED DURING\n\nfe ot 6 ole a’ ao oe ee ot ea ee alec ts Oe ak «tl",
+    "body_candidate": "MAY ONLY BE UTILIZED DURING\n\nTHE POLITICAL PHASE.\n\nVariable Action Card Value\n\nRoll a die:\n\n1-3:1 catd value\n\n4-5: 2 card value\n\n6: 3card value\n\nDRMs +1 (each)\n\nDRMs -1 (each)\n\nAhead in VCs\n\nBehind in VCs\n\nControl IGSR Train\n\nAhead in RCs\n\nRED In Fighting",
+    "bottom_candidate": "§ DRMs +1 (each) DRMs -1 (each)\nAhead in VCs Behind in VCs\nAhead in RCs"
+  },
+  {
+    "id": "action-white-01",
+    "source_ref": "assets/cards/action/AC-White-1.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "| oa: Kolchak’s Coup *\n\nEnables W21 (army) and W31 (RS bonus)\n\nPrecludes: W2 (Siberian Autonomy),\n\nW6 (Soc Rev), W22 (Siberian S\n\nSiberian 1\n\nA’ LA)\n\na!",
+    "body_candidate": "Pitt\n\nViVCliall &\n\ne\n\n2 A’s to full\n\nPs\n\n“A\n\nShift 1 left\n\nSoc Rev’s\n\nand RED\n\nFar East\n\na\n\nae eb as\n\nrecruitment\n\nZeah}\n\nMay now activate Western Allies *\n\nLi\n\nee\n\nNon co-o\n\ntriggered with Czechs\n\nint of\n\nAdd Addl IF pool chit: SIB\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "i i .. ia \\< ne\nMay now activate Western Allies Jl) 0) bons\nNon co-op triggered with Czechs “1 if W6 played\n\nAdd Adtl IF pool chit: SIB\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-white-02",
+    "source_ref": "assets/cards/action/AC-White-2.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "* Siberian Autonomy\n\nEnables W22 laraules). Precluded by W1 (Kolchak)\n\n* GF,\n\nShift 1",
+    "body_candidate": "Shift 1\n\nB Cos Cav (A)\n\nSoc\n\n1B Cos Cav 2\n\nRev’s\n\noo\n\n= »\n\nPlace 1\n\nFlip SiCos\n\nOren 1 to full\n\nFar East Parti\n\nif in full\n\nRoll a die\n\n1-4: No eff.\n\n5-6: Flip.to\n\nam ©\n\nai\n\nAdd Adtl IF pool chit: SIB\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "Add Adtl IF pool chit: SIB\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-white-03",
+    "source_ref": "assets/cards/action/AC-White-3.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "-*\n\noo\n\nWV\n\n* Improved Training *\n\n~~\n\n=_a«*\n\nsty",
+    "body_candidate": "- f-\n\nase (—\n\n‘cow\n\n‘a\n\n|\n\n~’'\n\n- Sz.\n\n¥\n\n\\ 2B:\n\n4 s\n\n~ >\n\nBe\n\nBe\n\n7_\n\nA aad |\n\ny1\n\net aa\n\nShift WHITE Reinforcement Track 1R A right)",
+    "bottom_candidate": "Shift WHITE Reinforcement Track 1R (1 right)"
+  },
+  {
+    "id": "action-white-04",
+    "source_ref": "assets/cards/action/AC-White-4.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "* Fins Czechs? 2\n\nEnables W24 (if Finland option)\n\nsa\n\n~",
+    "body_candidate": "~ hi\n\ntery\n\nmowwe -\n\nfemme\n\ntapers\n\n“\\5\n\nSe\n\n% > aX &\n\n>\n\nPy\n\nFon\n\nv4\n\npws\n\n“\n\n@ i\n\nus ||\n\nFinland:\n\nCzech Legion:\n\nPush Czech FCM\n\nShift Finland PCM\n\n1R. Permits Finnish\n\n(and locks) to\n\nWHITE control\n\nWHITE control\n\nduring poly phase\n\nPlace Czech 4 (A),\n\nda (L)",
+    "bottom_candidate": "WHITE contro Bis \"eae nae 7 ri\nduring poly phase. i da (1)"
+  },
+  {
+    "id": "action-white-05",
+    "source_ref": "assets/cards/action/AC-White-5.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "Gy te\n\npre ret bes \"eed\n\nteemesces\n\na te\n\n- “te\n\nem",
+    "body_candidate": "ee\n\nReson\n\n*fene!\n\n- ~\n\nF aX\n\n“\n\n<>\n\nat}\n\n“ar\n\nx\n\nA\n\nm.iWa\n\nCossacks: Place\n\nDon Cen (A)\n\nShift Ukraine FCM\n\nDon Cos c4, c5\n\n1R. Permits Ukraine\n\nPlace AFSR c5\n\nWHITE control\n\nRoll a die: 1-3:\n\nduring poly phase.\n\nShift UKR FCM 1L\n\n4-6: No effect\n\nAdd Adtl IF pool chit: DON\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "4-6; No effect\nAdd Adtl IF pool chit: DON\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-white-06",
+    "source_ref": "assets/cards/action/AC-White-6.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "* Socialist Revolutionaries *\n\nPrecluded oD W1 (Kolchak)\n\nPy",
+    "body_candidate": "eo 4 u ese eS Sew a |\n\ncoe Voie’ eee J\n\nAy\n\nie “a7\n\n4 iF\n\nAEE\n\nhe\n\nry\n\n~~\n\nAdjust Soc Rev\n\nInvolvement\n\nAy\n\nTrack: Roll a die\n\n1:1L (1 box left)\n\nta |\n\n2-3: No effect\n\nAE\n\n4-5:1R\n\nay,\n\n6: 2R\n\nNa\n\nve\n\ndrm+1 if W2\n\nf (hs\n\num (\n\n> >\n\nay\n\nplayed\n\n‘, im!\n\nie",
+    "bottom_candidate": "drm+1 if W2 Li ae SS »\nP| > AS |"
+  },
+  {
+    "id": "action-white-07",
+    "source_ref": "assets/cards/action/AC-White-7.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "-* Yudenich & Von Der Goltz* —\n\nPREREQ;: WHITE Contol of Britain (for Yudenich)\n\nWHITE Control of Central Powers (for VDG)\n\nEnables W27 (Forces), Ww29 (forces)",
+    "body_candidate": "Dies VV\n\norces\n\nIf Yudenich: Shift Estonia PCM 1R. Take 2 activations.\n\nIf VDG: Shift Lithuania PCM 1L. Place 1 Red IP on\n\nBritain, France & USA. Take 2 activations.\n\nIf both Yudenich & VDG occur, apply all effects.",
+    "bottom_candidate": "A eee\nIf Yudenich: Shift Estonia RCM 1R. Take 2 activations.\nIf VDG: Shift Lithuania PCM 1L. Place 1 Red IP on\nBritain, France & USA. Take 2 activations,\nIf both Yudenich & VDG occur, apply all effects."
+  },
+  {
+    "id": "action-white-08",
+    "source_ref": "assets/cards/action/AC-White-8.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "“Foreign Intervention *\n\nEnables W28 ar & W31 se Allied -\n\nucithdarawal\n\n+1drm to\n\n7,\n\nnoaratnae\n\nRED",
+    "body_candidate": "+1drm to\n\nRED\n\nwithdrawal\n\nreceives\n\nroll for each\n\n+2RS\n\nof WHITE\n\ncontrolled\n\nMove\n\nMajor Power\n\nSoc Rev\n\nMay now activate\n\n1L\n\nWestern Allies.\n\nRoll die for\n\nLocks Allies’\n\neach Republic\n\nFCMs\n\n1-3: Place\n\nwhen\n\n1RED IP\n\ncontrolled\n\n4-5: Place 2\n\n6: Place 3\n\nAdd additional IF pool chit: One Russia\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "WHITE se 4-5: Place 2\n~\" an G Places\nAdd additional IF pool chit: One Russia\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-white-09",
+    "source_ref": "assets/cards/action/AC-White-9.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "~\n\n-*\n\n6\n\n=-\n\n—\n\n,\n\n* Improved Training *\n\nad petals a\n\n*",
+    "body_candidate": "‘ emaae f\n\n“ =\n\nC am (—_-\n\n—\n\na» |\n\n~'\n\na\n\na\n\n>\n\nBe\n\nme\n\n+\n\nyi\n\nij\n\n*\n\n| oP\n\n7\n\n}\n\nShift WHITE Reinforcement Track IR (right)",
+    "bottom_candidate": "i oer\nShift WHITE Reinforcement Track 1R (tight)"
+  },
+  {
+    "id": "action-white-10",
+    "source_ref": "assets/cards/action/AC-White-10.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "&.\n\n—_.\n\nwy\n\nae\n\n* Support of Republics *\n\nDismembered Russia Some of the Fragments\n\n————So FCMs for",
+    "body_candidate": "Dismemberod Russia Some of the Fragmence\n\nFCMs for\n\nWest Ukraine,\n\n~\n\nI Jf\n\necvA\n\nae\n\nAstrakhan and\n\nLF\n\nTranscaucasia\n\nmay move to\n\nea —\n\nTewvt. oOo”\n\neo ,s\n\nWHITE control\n\n=\n\noe\n\n—\n\nduring the\n\n> See\n\nPolitical Phase.\n\na oe ee ee ee\n\n-—_\n\nTake 2\n\nActivations\n\noo\n\neo! NS ap\n\nAdd additional IF pool chit: One Russia\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "| |r\nAdd additional IF pool chit: One Russia\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-white-11",
+    "source_ref": "assets/cards/action/AC-White-11.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "PREREQ; Control of Transcaucasia,\n\nAstrakhan or —",
+    "body_candidate": "EEE ws OU\n\na\n\nTranscaucasia,\n\n®\n\nAstrakhan and\n\nTsaritsyn:\n\na\n\nis\n\nIf WHITE controls 1:\n\n»\n\na\n\nif controls 2:\n\nPlace Wrangel (L)\n\noe\n\nAlso place VOL 4\n\nArmy\n\n7\n\nIf all 3 cities:\n\nAlso\n\nWHITE\n\n3RS\n\nf\n\nfF",
+    "bottom_candidate": "—-\n3 RS > ™"
+  },
+  {
+    "id": "action-white-12",
+    "source_ref": "assets/cards/action/AC-White-12.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "Dy\n\n—*\n\n4\n\nAy\n\ni\n\nfae!\n\n|\n\n—\n\nGod bless the Tsar",
+    "body_candidate": "God bless the Tsar\n\nImmediately repair (flip to full) any\n\ntwo fully supplied units.\n\né\n\nC4\n\n42, <*\n\nPesé w*\n\nPO“\n\nry ‘\n\nY AS.\n\n(-\n\n>\n\nae!\n\na\n\nif\n\nwe\n\n\\\n\na\n\nwy\n\n{e\n\nJ c\n\nay\n\n“ft\n\nate\n\nlew.\n\n_—\n\naz\n\nthi\n\na",
+    "bottom_candidate": "Bieta Wee. ¥\ngeek. \\a-F 1) 2 mat - Ee |e\""
+  },
+  {
+    "id": "action-white-13",
+    "source_ref": "assets/cards/action/AC-White-13.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "Bic't:> @\n\nGreens!",
+    "body_candidate": "a\n\n‘a\n\n“Se,\n\nt=\n\nelf bs\n\nFe\n\n—_\n\nBy,\n\na\n\nse\n\nan\n\nT&S\n\n=e\n\nPick a region. Roll a die:\n\n1: Place 4 units...2: Place 3\n\n3: Place 2 units...4: Place 1\n\n5; Enemy places 1...6: enemy may place 2 or\n\nflip up to 2 Far East WHITE Partisan to green\n\nMay not place on VC or occupied space",
+    "bottom_candidate": "Be SAGAS SES MALO ered £2 AGA\n\n3: Place 2 units...4: Place 1\n\n5: Enemy places 1...6: enemy may place 2 or\nflip up to 2 Far East WHITE Partisan to green\nMay not place on VC or occupied space"
+  },
+  {
+    "id": "action-white-14",
+    "source_ref": "assets/cards/action/AC-White-14.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "»\n\n-\n\n.\n\nA\n\n—\n\n“e\n\n* RED In Fighting Triggered *",
+    "body_candidate": "* RED In Fighting Triggered *\n\nNOBBAHTE.TB:\n\n~~)\n\nK\n\nIn Fighting\n\nbegins NEXT\n\na\n\nSee rule 16.5.\n\nSB Y\n\nEsp\n\nLk\n\nTake\n\nVi\n\nSen fi\n\neh\n\n3 if ahead in VCs,\n\n2 if tied in VCs\n\ni ie\n\n1 if behind in VCs\n\n‘4\n\nPs",
+    "bottom_candidate": "4 - & “ °*% — 8if ahead in VCs,\n¥ 4 48 -@F  2if ted in VCs,\n‘a ge 1 if behind in VCs"
+  },
+  {
+    "id": "action-white-15",
+    "source_ref": "assets/cards/action/AC-White-15.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "*\n\nio\n\nei/\n\nfl\n\n* Switch Sides 3",
+    "body_candidate": "Ce\n\n:\n\n. &\n\nbe’\n\n4\n\n—_~\n\n\"\n\n‘»\n\nre\n\n“«&\n\noe\n\nvi\n\n‘\n\nsf\n\nAS\n\nSelect enemy army adjacent to friendly army\n\nw/o leader. Roll a die:\n\n1-4 Remove army, Place Switch Side army and\n\nplace Switch Side corps into Strategic Reserve\n\n5-6: No effect\n\nDRMs: +1 if enemy is elite, +2 if space is a VC",
+    "bottom_candidate": "w/o leader, Koll a die:\n\n1-4 Remove army, Place Switch Side army and\nplace Switch Side corps into Strategic Reserve\n5-6: No effect\n\nDRMs: +1 if enemy is elite, +2 if space is a VC"
+  },
+  {
+    "id": "action-white-16",
+    "source_ref": "assets/cards/action/AC-White-16.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "r\n\na\n\n* Western Suppor for Eastern Front *\n\nPREREQ: WHITE Control of\n\n®\n\nUSA and Britain",
+    "body_candidate": "(—\n\nPP ianatin 1)\n\n\\ West Army\n\n»\\'\n\na\\\n\n\\'\n\n8",
+    "bottom_candidate": ""
+  },
+  {
+    "id": "action-white-17",
+    "source_ref": "assets/cards/action/AC-White-17.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "* Kyiv me Cossacks? i\n\nBeg\n\nFommerre’\n\n~\n\nte\n\nWy\n\na\\, Nee",
+    "body_candidate": "‘or\n\n™ ~~\n\n~“\n\n~*\n\nBoge\n\nFowrartat\n\nNew\n\nlegaw\n\n-\n\nrerren*\n\na4\n\n£a\n\n“\n\na)\n\nPF a\n\n>\n\nhs\n\n~a te\n\nAn\n\n“\n\n5 a\n\na’\n\nTi\n\n7\n\n~~\n\nKyiv:\n\nCossacks:\n\nShift Ukraine FCM\n\nPlace Vol Cav 1 Army\n\n1R. Permits Ukraine\n\nPlace AFSR cav cl\n\nWHITE control\n\nRoll a die:\n\nduring poly phase.\n\n4\n\n1-3: Shift UKR FCM 1L\n\nShift Ukraine PIT\n\n4-6: No effect\n\none box\n\nAdd Aditi IF pool chit: DON\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "one box\nAdd Addl IF pool chit: DON\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-white-18",
+    "source_ref": "assets/cards/action/AC-White-18.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "yi\n\nA\n\nt i. af\n\n|\n\n. —_\n\nA\n\nSt [ot Peas 4a RR ele [Ee",
+    "body_candidate": "* God Bless the Cavalry *\n\nee\n\nty\n\nhd\n\nfe\n\nth\n\nLea\n\n*%\n\nEe\n\ntest:\n\na a a ee\n\ntiation\n\nPlace VOL 2 Cav Army, AFSR Cav c2",
+    "bottom_candidate": "Ani le eee\nPlace VOL 2 Cav Army, AFSR Cav c2"
+  },
+  {
+    "id": "action-white-19",
+    "source_ref": "assets/cards/action/AC-White-19.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "—=\n\n—*\n\nhe\n\nWk\n\nif\n\nWeems ee ae Ee ee",
+    "body_candidate": "* Wolves on the Loose *\n\n~ 3\n\nMe\n\nes\n\ni\n\neB,\n\n, >.\n\n4\n\n* <<\n\na\n\ntats\n\nPlace Shock Divison, Mai-Maevski (L)\n\nShkuro Wolves Cav cl & c2",
+    "bottom_candidate": "Place Shock Divison, Mai-Maevski (L)\nShkuro Wolves Cav cl & c2"
+  },
+  {
+    "id": "action-white-20",
+    "source_ref": "assets/cards/action/AC-White-20.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "/-\n\nr\n\n.\n\na“\n\nal\n\nf?\n\n* Buntarstvo 1 *\n\neo\n\neo\n\nii\n\nmir i",
+    "body_candidate": "\"\n\nig \\ \\ L ii\n\na\n\n= | ie\n\nOrr F\n\na a =\n\nCys\n\n7 sat\n\nNOS\n\nee\n\nie\n\n. 2\n\nan\n\ni\n\nRoll a dle. Place Tnsurection Armies indicated:\n\n1: Izhevesk (place in 635 or 636)\n\n3-4: Both\n\n5-6: Neither\n\n2: Karelian (place in 124 or 709)",
+    "bottom_candidate": "a a a\nRoll a die. Place Insurrection Armies indicated:\n1: Izhevesk (place in 635 or 636) 3-4: Both\n2: Karelian (place in 124 or 709) 5-6: Neither"
+  },
+  {
+    "id": "action-white-21",
+    "source_ref": "assets/cards/action/AC-White-21.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "* Kolchak’s Recruits *\n\nEQ: W1 (Kolchak’s Coup)\n\n,",
+    "body_candidate": "Move Soc Rev 1)\n\nMove Japanese\n\n»SIB Army 4\n\nRe\n\na La\n\nae\n\nAdd additional IF pool chit: SIB COS\n\nDraw +1 IF chit next turn",
+    "bottom_candidate": "5 ‘ J.\neV Saw Se\nAdd additional IF pool chit: SIB COS\nDraw +1 IF chit next turn"
+  },
+  {
+    "id": "action-white-22",
+    "source_ref": "assets/cards/action/AC-White-22.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": ". t\n\nAVCL.\n\nee\n\nsack Surge* 5.\n\nPREREQ: W2 (Si\n\nberian Autonomy)\n\nPrecluded by W1 (Kolchak’s Coup)",
+    "body_candidate": "Precluded by W1 (Kolchak’s Coup)\n\nSIB Cos Oren\n\n» Armies 2,3\n\n‘A\n\nWwe",
+    "bottom_candidate": ""
+  },
+  {
+    "id": "action-white-23",
+    "source_ref": "assets/cards/action/AC-White-23.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "2",
+    "heading_candidate": "Pad\n\n€\n\noe 7iA\\\n\nft\n\n,%\n\na Buntarstvo 7 ikea\n\na\n\n=\n\ni\n\nit,",
+    "body_candidate": "—--\n\nin\n\nf}\n\n‘I\n\nLs\n\nUn\n\nfe *\n\nHr A\n\nae\n\nes ~~\n\nn>\n\nNal\n\nam,\n\nWire SAS\n\n~2\n\n. h\n\n| j\n\nRoll a die. Place Insurrection Armies indicated:\n\n1-5: Prometheus 1 (place in 705) 6: No effect\n\nDRMs; +1 if In Fighting, -1 if ahead in VCs",
+    "bottom_candidate": "Roll a die. Place Insurrection Armies indicated:\n1-5: Prometheus 1 (place in 705) 6: No effect\nDRMs: #1 if In Fighting -1 if ahead in VCs"
+  },
+  {
+    "id": "action-white-24",
+    "source_ref": "assets/cards/action/AC-White-24.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "S]\n\nve\n\ns from Their Vests * _\n\nPREREQ: W4 (Finland Option)\n\nPREREQ;: R34 NOT played. Kolchak eliminated.",
+    "body_candidate": "PREREQ: R34 NOT played. Kolchak eliminated.\n\nENABLES: W34 (WHITE FIN cooperation)\n\ni\n\nNe =\n\na\n\ni\n\n>\n\no\n\nHelsinki no VC credit for\n\nW\n\n@ WHITE for remaing game\n\nPlace FIN Armies 3,4\n\n‘ys\n\nPlace FIN Special Assets",
+    "bottom_candidate": "Helsinki no VC credit for\n\nWHITE for remaing game. ,\nPlace FIN Armies 3,4\n\nPlace FIN Special Assets"
+  },
+  {
+    "id": "action-white-25",
+    "source_ref": "assets/cards/action/AC-White-25.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "hl\n\nae\n\n= >a\n\n* Far East Recruitment *\n\n| —",
+    "body_candidate": "ep th\n\nJULY 4\n\n1919\n\nRoll\n\n1-2: Place 3 Far East WHITE Partisans\n\n3: Place 2 Far East WHITE Partisans\n\n4-5: Place 1 Far East WHITE Partisan\n\n6: Place 1 Far East RED",
+    "bottom_candidate": "1-2: Place 3 Far East WHITE Partisans\n3: Place 2 Far East WHITE Partisans\n\n4-5: Place 1 Far East WHITE Partisan\n6: Place 1 Far East RED Partisan"
+  },
+  {
+    "id": "action-white-26",
+    "source_ref": "assets/cards/action/AC-White-26.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "&\n\nss M\n\n7h\n\n;\n\n»\n\n‘§\n\n* Til Advised Attack *\n\nFirst, RED discards random Action Card",
+    "body_candidate": "First, RED discards random Action Card\n\nSecond, Roll a die:\n\n1-2: WHITE places 2 combat markers\n\non spaces containg RED units\n\n3-5: WHITE places 1 marker\n\n6: No\n\nThird, RED must attack withall units in\n\nthose spaces, but retains a\n\n1 step in each space after allTosses. [?\n\nWHITE then takes 2 MO",
+    "bottom_candidate": "TAIUSE SPACES, VUE SCUAMIS & MILA OF\n1 step in each space after allTosses. [®\nWHITE then takes 2 (@)"
+  },
+  {
+    "id": "action-white-27",
+    "source_ref": "assets/cards/action/AC-White-27.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "PREREQ: W7 and WHITE control of Britain.\n\nENABLES: W37 (more Baltic Armies)\n\nlal CCU",
+    "body_candidate": "Place\n\nNW Armies\n\nland 2\n\nNW cl, c2\n\nYudenich (L)\n\nEnters via\n\nBaltic Sea (120)\n\nNic 59",
+    "bottom_candidate": "7"
+  },
+  {
+    "id": "action-white-28",
+    "source_ref": "assets/cards/action/AC-White-28.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "Nod to Churchill *\n\nPREREQ: W8 (Foreign Intervention) and WHITE\n\ncontrol of Britain. ENABLES; W38 (Mr. Churchill’s War)",
+    "body_candidate": "1 OF Dritain. CNADLEOS: WOO (vir, Unurcnill § YVar)\n\nNREF &\n\n1 air and\n\n1 tank\n\nSBL\n\nArmies in\n\nany friendly\n\nSLB (c)",
+    "bottom_candidate": ""
+  },
+  {
+    "id": "action-white-29",
+    "source_ref": "assets/cards/action/AC-White-29.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "Ng\n\n7 “Vanguard of Nazism” * _\n\nPREREQ: W7 (Von der Goltz & Yudenich)\n\nor R9 (Ober Ost or Not\n\neis apes os died AT eS",
+    "body_candidate": "Ul IX wks a iN\n\n*\n\n»\n\n7\n\n'\n\nXG\n\ngh At |\n\nFs\n\n7\n\nrae\n\n-\n\nae\n\n»\n\nXS\n\npe -\n\n¢.\n\nREZ\n\nMets\n\npee\n\nye\n\nx\n\naN\n\nak\n\nProce VDG Armies 172, Ven der Goltz () in East\n\nPrussia box (136). Place VDG cl & VDG c2.\n\nRoll a die: 1-4 no effect. 5-6; Flip units to Green\n\n1D6 for each Baltic. 1-3: Place 1 RED IP, 4-6: Place 2",
+    "bottom_candidate": "ae a ses.\n\nPlace VDG Armies 1, 2, Von der Goltz (L) in East\nPrussia box (136). Place VDG cl & VDG 2.\nRoll a die: 1-4 no effect. 5-6: Flip units to Green\n1D6 for each Baltic. 1-3: Place 1 RED IP, 4-6: Place 2"
+  },
+  {
+    "id": "action-white-30",
+    "source_ref": "assets/cards/action/AC-White-30.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "* Special Assets *\n\n— os\n\nPREREQ;: WHITE Control of Britain,\n\nLe\n\nand/or USA",
+    "body_candidate": "ce and/or U\n\n-—-\n\n—\n\n—\n\n“—Tere e\n\nA\n\nva\n\naN\n\nsh\n\n»\n\nRoll a die:1-2:1, $42, 5&3\n\nMultiply result by the amount of WHITE controlled\n\nAllied Major Powers (Britain, France, USA)\n\nPlace that resulting special assets (up to 9) in the WHITE\n\nSpecial Asset box (each in a region associated with\n\na controlled port: 1 per port).",
+    "bottom_candidate": "Allied Major Powers (Britain, France, USA)\nPlace that resulting special assets (up to 9) in the WHITE\nSpecial Asset box (each in a region associated with\na controlled port: 1 per port)."
+  },
+  {
+    "id": "action-white-31",
+    "source_ref": "assets/cards/action/AC-White-31.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": ") at\n\nll li",
+    "body_candidate": "> ihe + is A\n\nAdditional Allied RS Bonus:\n\n+1 RS per Logistics Phase for each of WHITE\n\ncontrolled Britain and/or USA (this in addition\n\nto the usual RS bonus for control of the Allies)\n\nNegated by R34.",
+    "bottom_candidate": "Additional Allied RS Bonus:\n+1 RS per Logistics Phase for each of WHITE\ncontrolled Britain and/or USA (this in addition\nto the usual RS bonus for control of the Allies).\nNegated by R34."
+  },
+  {
+    "id": "action-white-32",
+    "source_ref": "assets/cards/action/AC-White-32.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "Was",
+    "body_candidate": ".\n\nfae\n\nELIE\n\nom Bie\n\nob\n\n:\n\npoe\n\nTake 5 Activations (may be in the Far East)\n\nSubtarct 1 RS from game track at end of Action\n\nPhase. Receive +1CM for all attacks.\n\nip 1 unit to full after combats.",
+    "bottom_candidate": "Take 5 Activations (may be in the Far East)\nSubtarct 1 RS from game track at end of Action\nPhase, Receive +1CM for all attacks.\n\n1 unit to full after combats."
+  },
+  {
+    "id": "action-white-33",
+    "source_ref": "assets/cards/action/AC-White-33.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "‘cy\n\n-*\n\n7\n\nV4\n\n*\n\nv\n\nHild\n\n -\n\n* Grand Offensive *",
+    "body_candidate": "C/\n\n\"2\n\n4 ute\n\nir\n\nOm Spe rr.\n\n(ie,\n\n| ee\n\n3\n\n—\n\non G\n\nTake 5 Activations, Subtarct 2 RS from game\n\ntrack at end of Action Phase. Receive +2CM\n\nfor all attacks. Flip 2 units to full after combats.",
+    "bottom_candidate": "5 fer S { —\nTake 5 Activations. Subtarct 2 RS from game\ntrack at end of Action Phase. Receive +2CM\n\nfor all attacks. Flip 2 units to full after combats."
+  },
+  {
+    "id": "action-white-34",
+    "source_ref": "assets/cards/action/AC-White-34.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "iL",
+    "body_candidate": "PREREQ: W24, WHITE contro\n\nof Finland AND R34 NOT played.\n\ni\n\n_—~ 4\n\na\n\n> Te\n\nree\n\n4\n\nfs}\n\nfe |\n\nbis\n\nae\n\nLANG\n\na\n\nBorder between Finland and Russia is OPEN.\n\nRoll a die for each Baltic country:\n\n1-3:Place 1 WHITE IP...4-5:Place 2...6:Place 3",
+    "bottom_candidate": "ee Lhe A ve +. &\nBorder between Finland and Russia is OPEN.\nRoll a die for each Baltic country:\n1-3:Place 1 WHITE IP...4-5:Place 2...6:Place 3"
+  },
+  {
+    "id": "action-white-35",
+    "source_ref": "assets/cards/action/AC-White-35.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "_ ASlipo\n\ne\n\npain\n\nf the Fon",
+    "body_candidate": "WwW\n\n>\n\nan\n\nLa\n\n~~\n\nN\n\n“A\n\n‘oll a die:\n\nj ;\n\ntlevepet\n\nRED ‘AC discard\n\npi}\n\nReveal RED ACS in hand\n\nti\n\n—_—/\n\nALavS>\n\nie\n\ni\n\nwey",
+    "bottom_candidate": "Roll a die:\n\n1-3: Random RED AC discard\n\n4-5: Reveal RED ACs in hand\n\n6: RED draws 2nd IF chit (if in-fighting acctive)"
+  },
+  {
+    "id": "action-white-36",
+    "source_ref": "assets/cards/action/AC-White-36.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "&\n\nWY,\n\n—\n\n* Japanese in Siberia *",
+    "body_candidate": "* Japanese in Siberia *\n\nJapan enters the war. See rules 13.41 & 15.27\n\nTA\n\nTAMAR KL\n\n—_\n\nTADS 77\n\neh x:\n\n“ees\n\nfin\n\n<0\n\n2 a)\n\nMW\n\nVane\n\na\n\nae Be\n\nPr\n\n~—\n\nWo\n\np-\n\n- *\n\nree\n\nre\n\nJp\n\n1 ec\n\n“”\n\nwit\n\nber]\n\na\n\na\n\nws\n\na me\n\nEY\n\n,. a\n\n»e\n\n--\\*\n\nMe\n\n4 /%\n\ny MET\n\nD of\n\n5 od\n\neis et cee GEE\n\n=.\n\neee. <\n\nA\n\nAU!",
+    "bottom_candidate": "eee awe ee eS mA we et\n\n’ ci se 3 4 ,\n\na Pabahahash<k a Heald\nin PSR eae 5 _ ae"
+  },
+  {
+    "id": "action-white-37",
+    "source_ref": "assets/cards/action/AC-White-37.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "*\n\nbn\n\nee\n\nWu\n\nif\n\n* Baltic Bastion .",
+    "body_candidate": "* Baltic Bastion *\n\nPREREQ;: W27 (Hero of Caucasus) & WHITE controlled Britain\n\n\\) Place Estonia, Latvia and Lithuania 2nd armies ,/\n\njn each controlled Baltic\n\nZ 4\n\nZz\n\ns\n\nON\n\nitl\n\nJS\n\net ee\n\nnF\n\ni a\n\nae\n\n\\Y\n\nTY\n\ni",
+    "bottom_candidate": "| AND |\n\n— Hh 4 TF\n/—4 XY lig _ —\na 2 ka) I ee"
+  },
+  {
+    "id": "action-white-38",
+    "source_ref": "assets/cards/action/AC-White-38.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "_ ee War * -\n\nPREREQ: W238, Britain, USA, Transcaucasia all\n\nWHITE controlled AND R38 not played.",
+    "body_candidate": "controlied AND N50 not played.\n\n1 air and\n\nRBEF armies\n\n1 tank\n\n1&2in\n\nany friendly\n\nin the\n\nBlack Sea or\n\nPossible\n\nPlace BEF (c)\n\nSerb or\n\nforces.\n\nSee 15.52",
+    "bottom_candidate": "oerD Or\nE -_-~ =)"
+  },
+  {
+    "id": "action-white-39",
+    "source_ref": "assets/cards/action/AC-White-39.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "—\n\nil\n\nWHITE i Poel",
+    "body_candidate": "= e\n\n,\n\n2\n\nof,\n\na\n\nAns\n\nor eS\n\na»\n\nary\n\nyvoR'\n\n“un\n\n<)\n\nN hy\n\nrae)\n\n=\n\nZe) .\n\nyj\n\n»/, 8\n\nad\n\nPossible end of WHITE In\n\nrule 13.5. Take activations: 3 if ahead in VCs,\n\n2 if tied in VCs, 1 if behind in VCs",
+    "bottom_candidate": ", om \" Ee\nPossible end of WHITE In Fighting: see\nrule 13.5. Take activations: 3 if ahead in VCs,\n2 if tied in VCs, 1 if behind in VCs"
+  },
+  {
+    "id": "action-white-40",
+    "source_ref": "assets/cards/action/AC-White-40.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "Mee,\n\n4 Switch Sides *\n\nwd\n\n_- =",
+    "body_candidate": "1,\n\nCe\n\n>\n\nae\n\n>\n\n—_\n\ncj\n\ny?\n\ndu -\n\n\\ as\n\nSelect enemy army adjacent to friendly army\n\nw/o leader. Roll a die:\n\n1-4 Remove army, Place Switch Side army and\n\nplace Switch Side corps into Strategic Reserve\n\n5-6: No effect\n\nDRMs: +1 if enemy is elite, +2 if space is a VC",
+    "bottom_candidate": "Wes sEGUes, AVE GUI,\n\n1-4 Remove army, Place Switch Side army and\nplace Switch Side corps into Strategic Reserve\n5-6: No effect\n\nDRMs: +1 if enemy is elite, +2 if space is a VC"
+  },
+  {
+    "id": "action-white-41",
+    "source_ref": "assets/cards/action/AC-White-41.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "Bui 6\n\nTreachery and Makhno",
+    "body_candidate": "CMEPT,\n\nxX\n\nRoll a die:\n\n1-3: Makhno forces are\n\nWHITE (this Action Phase only!)\n\n4-5: Makhno forces go GREEN\n\n6: No effect\n\nSee 15.35. WHITE takes 2 activations",
+    "bottom_candidate": "VV RARER (URIS ACTION FMaASe UNY sy\n4-5: Makhno forces go GREEN\n6: No effect\nSee 15.35. WELLE takes 2 activations."
+  },
+  {
+    "id": "action-white-42",
+    "source_ref": "assets/cards/action/AC-White-42.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "G\n\n —\n\n.\n\n‘4\n\ny\n\n&\n\n* Southeast Operations *\n\n}",
+    "body_candidate": "ays\n\n:\n\n“&\n\nWAY\n\nBS -\n\nPe, be)\n\noF\n\n7™ **\n\nves\n\ni\n\na\n\nA\n\ngr\n\na\n\nWHITE armies may os SE Region.\n\nWHITE takes 2 activations.",
+    "bottom_candidate": "WHITE armies may enter SE Region.\nWHITE takes 2 activations."
+  },
+  {
+    "id": "action-white-43",
+    "source_ref": "assets/cards/action/AC-White-43.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "er’s Army Prepares\n\nPRERBO. WHITE Control of Britain or France\n\nENABLES: W45 (Adtl Polish forces)\n\n= we -\n\na",
+    "body_candidate": "_ a\n\n~~ |\n\nMy\n\n@,\n\n\\ 4\n\nrh\n\nA\n\n~ od on\n\nty\n\n<\n\na,\n\n~“\n\n=\n\n‘ A\n\nunt\n\nFF\n\n\\e\n\nae\n\nWHITE takes 2 activations. WHITE may move\n\nPolish Political Involvement Track one box.",
+    "bottom_candidate": "WHITE takes 2 activations. WHITE may move\nPolish Political Involvement Track one box."
+  },
+  {
+    "id": "action-white-44",
+    "source_ref": "assets/cards/action/AC-White-44.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "* The Warszawa Initiative *\n\nei\n\ni ba\n\nae:",
+    "body_candidate": "ts ~\n\n@\n\n~\n\n7 > f\n\nVp\n\nat.\n\na\n\nve\n\nAS\n\n\\\n\nSs\n\naN\n\n=\n\n“4\n\nae\n\n\\\n\nor\n\nP<\n\n.\n\n<i\n\n--\n\nMove Polish FCM 1R and Ukraine 1L.\n\nWHITE may move Polish\n\nPolitical Involvement Track one box.",
+    "bottom_candidate": "* » Va oy tea\nMove Polish FCM 1R and Ukraine PCM 1L.\nWHITE may move Polish\nPolitical Involvement Track one box."
+  },
+  {
+    "id": "action-white-45",
+    "source_ref": "assets/cards/action/AC-White-45.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "5",
+    "heading_candidate": "Stiles Army Arives™\n\nPREREQ: W43 (Haller’s Army Prepares)",
+    "body_candidate": "?\n\nMo\n\nwe\n\n¥\n\n\"\n\nWe A\n\n-_ 4\n\n~ oe\n\nyo\n\noS\n\nBy\n\na\n\n*\n\n“2\n\nHaller (L), Haller Armies 1, 2, 3, Cav.\n\nPlace Poland Special Assets.\n\nWHITE may move Polish\n\nPolitical Involvement Track one box.\n\nRoll for RED Levy see rule 8.6",
+    "bottom_candidate": "SLALE FUIAGUY OPCClal LSSCLS.\nWHITE may move Polish\nPolitical Involvement Track one box.\nRoll for RED Levy see rule 8.6"
+  },
+  {
+    "id": "action-white-46",
+    "source_ref": "assets/cards/action/AC-White-46.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "SMsileSertuih Poe?\n\nPREREQ: Polish forces occupy at\n\nleast 2 VC outside of Poland.\n\n_—@e\n\n>»!",
+    "body_candidate": "“\n\n>\n\n“>>\n\n“yy\n\n—<\n\ny/\n\n.*\n\n.\n\n- 4\n\nYY\n\nat\n\nae\n\n4\n\n2\n\n—\n\n“uy\n\nae\n\nSoviet-Polish Peace roll triggered.\n\nConduct each Logistics Phase\n\nSee rule 15.44",
+    "bottom_candidate": "I ( SS OEE eee\"\nSoviet-Polish Peace roll triggered.\nConduct each Logistics Phase.\nSee rule 15.44"
+  },
+  {
+    "id": "action-white-47",
+    "source_ref": "assets/cards/action/AC-White-47.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "Y\n\nbat\n\n>\n\n»\n\nv\n\n-\n\n* RED Leadership Crisis *\n\n.",
+    "body_candidate": "-\n\nRoll a die:\n\n- ~~\n\n— 41-2: Conduct\n\n2 accusations\n\n~\n\nor\n\n& show trials\n\n(see 13.52)\n\n-1 to all\n\nRED leader\n\n—_\n\nratings this\n\n«?\n\n6: Both occur",
+    "bottom_candidate": ". ‘ ratings this"
+  },
+  {
+    "id": "action-white-48",
+    "source_ref": "assets/cards/action/AC-White-48.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "Ke\n\nz Buntarstvo 3 *\n\nPHOT eatin",
+    "body_candidate": "soe * 8\n\nSs)\n\nJS\n\n,\n\n4 Roll a die.\n\nPlace Insurrection\n\nArmies indicated:\n\nPlacement of\n\nArmies on Kronstadt (123)\n\n1-2: Kronstadt Army 1\n\nwhich becomes active\n\n3-4: Kronstadt Army 2\n\n(rule 13.42)\n\n5-6: Both armies placed",
+    "bottom_candidate": "Placement of Armies indicated:\nUe uo apes) 1-2: Kronstadt Army 1\nwhich becomes active 3-4: Kronstadt Army 2\n(rule 13.42) 5-6; Both armies placed"
+  },
+  {
+    "id": "action-white-49",
+    "source_ref": "assets/cards/action/AC-White-49.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "Me\n\n~\n\ninet\n\niy ee\n\n* A Lack af Men *",
+    "body_candidate": "_-\n\nRED may not\n\nspend RS on\n\n~\" Replacements\n\n—\n\nthis turn.\n\nor\n\nRoll a die:\n\n1-2: 1 Act\n\n3-4: 2 Act\n\n5-6: 3 Act\n\n—\n\nDRM: -2 if\n\n<7\n\nIn Fighting\n\naS",
+    "bottom_candidate": "aS : DRM: -2 if\noe In Fighting"
+  },
+  {
+    "id": "action-white-50",
+    "source_ref": "assets/cards/action/AC-White-50.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "4",
+    "heading_candidate": "be\n\ni i\n\nit’\n\nt BZ\n\nAn\n\n=\n\n* Round Up Some Rabble *",
+    "body_candidate": "A ae\n\nImmediately repair (flip to full) any two\n\nfully supplied units. Activate two\n\nspaces not containing repaired units.\n\nrs\n\n.\"e\n\nfez\n\nwe\n\nPhage OF\n\n~ Y\n\nSou\n\nty\n\nLo\n\ni\n\n@ 2\n\nny hr’\n\n~\n\n\\\n\nb/ >\n\n%,\n\n=_~ en\n\n—E",
+    "bottom_candidate": "-ia~.> J\nLs = 5 ee"
+  },
+  {
+    "id": "action-white-51",
+    "source_ref": "assets/cards/action/AC-White-51.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "3",
+    "heading_candidate": "be\n\nDl\n\nVat\n\nre\n\n* Buntarstv\n\nof\n\nap) 3\n\n© ra \\\n\nwe (eat",
+    "body_candidate": "\\\n\na?\n\na.!\n\nil\n\n%\n\nA\n\nof\n\n~~,\n\nerr\n\nee\n\n‘\n\ny,\n\nRoll a die. Place Insurrection Forces indicated:\n\n1-3: Ungern Army\n\nArmy + FE Partisan\n\n6; Ungern Army + 2 FE Partisans\n\nPlacement of Ungern in West Manchuria (906)",
+    "bottom_candidate": "a> VEBMAM SEY\n4-5: Ungern Army + FE Partisan\n\n6; Ungern Army + 2 FE Partisans\n\nPlacement of Ungern in West Manchuria (906)"
+  },
+  {
+    "id": "action-white-52",
+    "source_ref": "assets/cards/action/AC-White-52.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "eg\n\nAi\n\nWei\n\nh.a/\n\nja\n\n* Buntarstvo 5 *\n\n—_",
+    "body_candidate": "stvo 5”\n\nmy\n\n.\n\n7\n\n-\n\n—\n\nco\n\nae)\n\njes\n\n\\s\n\nGd\n\nSs\n\n? <<\n\nRoll a die. Place Insurrection Armies indicated:\n\n1-2; Antonov Army 1\n\n3-4; Antonov\n\n5-6; Place Both and Tokmokav (L)\n\nPlace in 520, 635, 636, 742",
+    "bottom_candidate": "1-2; Antonov Army 1\n\n3-4; Antonov Army 2\n\n5-6: Place Both and Tokmokav (L)\nPlace in 520, 635, 636, 742"
+  },
+  {
+    "id": "action-white-53",
+    "source_ref": "assets/cards/action/AC-White-53.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "",
+    "heading_candidate": "hl\n\nr\n\n&\n\n‘)\n\nFa\n\n* Special Assets *\n\neee",
+    "body_candidate": "OPeClal AASSets\n\n135\n\n_——-\n\nne\n\nge\n\nat\n\nA}\n\nto\n\nee\n\nSn!\n\n~ kt?\n\nA. Lt\n\nWHITE may repair a number of Special Assets\n\nequal to the number of WHITE controlled ports\n\ndivided by 2 (round up). Each asset repaired must\n\nwith a controlled\n\nport in the area they occupy.",
+    "bottom_candidate": "equal to the number of WHITE controlled ports\ndivided by 2 (round up). Each asset repaired must\ncorrespond with a controlled\nport in the area they occupy."
+  },
+  {
+    "id": "action-white-54",
+    "source_ref": "assets/cards/action/AC-White-54.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "1",
+    "heading_candidate": "——\n\n~“\n\n.\n\nLn\n\nViv\n\nBLUFF\n\nMAY ONLY BE UTILIZED DURING",
+    "body_candidate": "MAY ONLY BE UTILIZED DURING\n\nTHE POLITICAL PHASE.\n\nThis Action Card has a value of\n\n1-during the Political Phase:",
+    "bottom_candidate": "This Action Card has a value of\n1-during the Political Phase."
+  },
+  {
+    "id": "action-white-55",
+    "source_ref": "assets/cards/action/AC-White-55.png",
+    "review_status": "unverified_ocr",
+    "value_candidate": "variable",
+    "heading_candidate": "a .\n\nKK\n\nBid (\n\nayant\n\nMAY ONLY BE UTILIZED DURING",
+    "body_candidate": "MAY ONLY BE UTILIZED DURING\n\nTHE POLITICAL PHASE.\n\nVariable Action Card Value\n\nRoll a die:\n\n1-321.card value\n\n4-5: 2 card value\n\n6: 3card value\n\n}\n\nDRMs +1 (each)\n\nDRMs -1 (each)\n\nAhead in VCs\n\nBehind in VCs\n\nAhead in RCs\n\nControl IGSR Train WHITE In Fighting\n\nTear alive\n\nKolchak on map",
+    "bottom_candidate": "| Ahead in VCs _ Behind in VCs |\nControl IGSR Train WHITE In Fighting |\nAhead in RCs Kolchak on map\nTear alive"
+  }
+]

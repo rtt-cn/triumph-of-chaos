@@ -1,0 +1,184 @@
+﻿document,section,heading_as_extracted,pdf_page,text_anchor
+rulebook,3.1,Game Map,4,docs/rules/source-text/rulebook.md#pdf-page-4
+rulebook,3.11,Spaces : The game map includes a series of,5,docs/rules/source-text/rulebook.md#pdf-page-5
+rulebook,3.12,Boxes: Boxes represent larger geographical areas.,5,docs/rules/source-text/rulebook.md#pdf-page-5
+rulebook,3.13,REGIONS,5,docs/rules/source-text/rulebook.md#pdf-page-5
+rulebook,3.14,Victory Cities (VC): Larger spaces marked with a,5,docs/rules/source-text/rulebook.md#pdf-page-5
+rulebook,3.15,Supply Sources: Spaces on the map surrounded by,5,docs/rules/source-text/rulebook.md#pdf-page-5
+rulebook,3.16,"Sea Zones: Baltic, Black, Caspian and",5,docs/rules/source-text/rulebook.md#pdf-page-5
+rulebook,3.17,Ports: Ports permit limited naval operations and,5,docs/rules/source-text/rulebook.md#pdf-page-5
+rulebook,3.18,Resource Centers (RCs):,5,docs/rules/source-text/rulebook.md#pdf-page-5
+rulebook,3.19,Charts on the Game Map,6,docs/rules/source-text/rulebook.md#pdf-page-6
+rulebook,3.2,Forces: Leaders and Units,6,docs/rules/source-text/rulebook.md#pdf-page-6
+rulebook,3.21,Leaders: Leaders represent the key,6,docs/rules/source-text/rulebook.md#pdf-page-6
+rulebook,3.22,Units: represent armies (1 1/2” x ½ “ inch,6,docs/rules/source-text/rulebook.md#pdf-page-6
+rulebook,13.41,for other units that may enter the Far East.,6,docs/rules/source-text/rulebook.md#pdf-page-6
+rulebook,3.23,Types of Units,7,docs/rules/source-text/rulebook.md#pdf-page-7
+rulebook,3.24,RED and WHITE “Camps”,7,docs/rules/source-text/rulebook.md#pdf-page-7
+rulebook,3.4,Political Cards (PCs),8,docs/rules/source-text/rulebook.md#pdf-page-8
+rulebook,3.5,Action Cards (ACs),8,docs/rules/source-text/rulebook.md#pdf-page-8
+rulebook,5.0,Turn Sequence,9,docs/rules/source-text/rulebook.md#pdf-page-9
+rulebook,5.1,Preparation,9,docs/rules/source-text/rulebook.md#pdf-page-9
+rulebook,5.11,Deal Action Cards: ACs are dealt,9,docs/rules/source-text/rulebook.md#pdf-page-9
+rulebook,5.12,Weather Roll (Spring 2 Only). Roll a die,10,docs/rules/source-text/rulebook.md#pdf-page-10
+rulebook,5.13,Draw In-Fighting chits (if triggered).,10,docs/rules/source-text/rulebook.md#pdf-page-10
+rulebook,5.2,Political Phase (Turns 1-9 only),10,docs/rules/source-text/rulebook.md#pdf-page-10
+rulebook,5.3,Action Phase,10,docs/rules/source-text/rulebook.md#pdf-page-10
+rulebook,5.4,Logistics Phase (Follow this order),11,docs/rules/source-text/rulebook.md#pdf-page-11
+rulebook,15.31,(Republics) and 15.41 (Countries),11,docs/rules/source-text/rulebook.md#pdf-page-11
+rulebook,6.0,Action Phase (AP),11,docs/rules/source-text/rulebook.md#pdf-page-11
+rulebook,6.1,Action Phase (AP) Sequence,11,docs/rules/source-text/rulebook.md#pdf-page-11
+rulebook,6.2,Action Cards (ACs),12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,6.21,Sample Card: Each side has its own deck of,12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,6.22,Card Value: The Card Value (CV) of each,12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,6.23,Event and the asterisk: If an AC is played,12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,6.24,Non-sequential: A player may NOT,12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,7.0,Movement,12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,7.1,General Movement Rules,12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,7.11,Utilizing Rail and Road Connections:,12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,7.12,Cost of Movement:,12,docs/rules/source-text/rulebook.md#pdf-page-12
+rulebook,7.13,Exceptions:,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.14,Enemy prevents entry: Friendly forces may,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.15,Entering an enemy space containing only,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.16,Forces may ALWAYS move a minimum,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.2,Activation of Spaces,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.21,Overview: A side places a number of,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.22,Supply state: Supply state for each unit in a,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.23,"Move thru combat: Units may move thru,",13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.24,NO ACT marker: Prevents activation of the,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.25,Activation Restrictions,13,docs/rules/source-text/rulebook.md#pdf-page-13
+rulebook,7.3,Special Action (SA),14,docs/rules/source-text/rulebook.md#pdf-page-14
+rulebook,7.31,One space Activation: (a “1 OPs”) A player,14,docs/rules/source-text/rulebook.md#pdf-page-14
+rulebook,7.32,Unit Repair: Wrangel & Trotsky,14,docs/rules/source-text/rulebook.md#pdf-page-14
+rulebook,7.33,Either Side: Propaganda,14,docs/rules/source-text/rulebook.md#pdf-page-14
+rulebook,7.34,RED Only: Politburo: RED may call for a,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,7.35,Either: Greens! Activation: Roll a die:,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,7.36,Either: Greens Eradication: Assuming a,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,7.4,Stacking Limits (number of units that may,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,7.5,Seasonal Movement Effect,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,7.6,Supply State Movement,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,7.7,Neutral Faction Regions,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,8.0,Combat,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,8.1,General Combat Rules,15,docs/rules/source-text/rulebook.md#pdf-page-15
+rulebook,8.2,Combat Sequence,16,docs/rules/source-text/rulebook.md#pdf-page-16
+rulebook,8.3,Combat Mods & Column Shifts,16,docs/rules/source-text/rulebook.md#pdf-page-16
+rulebook,8.31,Combat Modifiers (CMs),16,docs/rules/source-text/rulebook.md#pdf-page-16
+rulebook,8.311,Combat Modifiers,16,docs/rules/source-text/rulebook.md#pdf-page-16
+rulebook,8.312,Combat die roll modifier (DRM),17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.32,Generating column shifts for combat,17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.33,Supply State Check: The supply state of,17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.4,Combat Resolution,17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.41,"Overview: Each side fires simultaneously,",17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.42,Combat Surprise! There are two,17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.421,Special Asset Surprise:  If an attacker has,17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.422,Cavalry Combat Surprise: An attacker,17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.43,Triggered Combat in Same Space: There,17,docs/rules/source-text/rulebook.md#pdf-page-17
+rulebook,8.5,Taking Losses,18,docs/rules/source-text/rulebook.md#pdf-page-18
+rulebook,8.51,Overview: LFs are satisfied by reducing,18,docs/rules/source-text/rulebook.md#pdf-page-18
+rulebook,8.52,Army Losses: The general rule of thumb is,18,docs/rules/source-text/rulebook.md#pdf-page-18
+rulebook,8.53,Leader Losses: If all of a leader’s,18,docs/rules/source-text/rulebook.md#pdf-page-18
+rulebook,8.6,Retreats,18,docs/rules/source-text/rulebook.md#pdf-page-18
+rulebook,8.7,Advance,19,docs/rules/source-text/rulebook.md#pdf-page-19
+rulebook,8.8,Special Assets,19,docs/rules/source-text/rulebook.md#pdf-page-19
+rulebook,8.9,Seasonal & Supply Combat Effects,20,docs/rules/source-text/rulebook.md#pdf-page-20
+rulebook,9.0,Strategic Redeployment (SR),20,docs/rules/source-text/rulebook.md#pdf-page-20
+rulebook,9.1,General Rules,20,docs/rules/source-text/rulebook.md#pdf-page-20
+rulebook,9.2,On-Map SR: Forces may move an unlimited,20,docs/rules/source-text/rulebook.md#pdf-page-20
+rulebook,9.3,Off-Map SR – The Strategic Reserve,20,docs/rules/source-text/rulebook.md#pdf-page-20
+rulebook,9.31,Into the Strategic Reserve box,20,docs/rules/source-text/rulebook.md#pdf-page-20
+rulebook,9.32,Out of the Strategic Reserve box,20,docs/rules/source-text/rulebook.md#pdf-page-20
+rulebook,10.0,Supply/Attrition,21,docs/rules/source-text/rulebook.md#pdf-page-21
+rulebook,10.1,General Rules,21,docs/rules/source-text/rulebook.md#pdf-page-21
+rulebook,10.2,Supply Sources,21,docs/rules/source-text/rulebook.md#pdf-page-21
+rulebook,10.3,Limited Supply (LS) Effects,21,docs/rules/source-text/rulebook.md#pdf-page-21
+rulebook,10.4,Out of Supply (OOS) Effects,21,docs/rules/source-text/rulebook.md#pdf-page-21
+rulebook,10.5,Control Markers (CMs),21,docs/rules/source-text/rulebook.md#pdf-page-21
+rulebook,10.6,Logistics Phase Attrition Step,21,docs/rules/source-text/rulebook.md#pdf-page-21
+rulebook,11.0,Reinforcements & Replacements,22,docs/rules/source-text/rulebook.md#pdf-page-22
+rulebook,11.1,Principles Governing Reinforcements,22,docs/rules/source-text/rulebook.md#pdf-page-22
+rulebook,11.2,Principles Governing Replacements,22,docs/rules/source-text/rulebook.md#pdf-page-22
+rulebook,11.3,Constraining RS,23,docs/rules/source-text/rulebook.md#pdf-page-23
+rulebook,11.4,Bonus RS,23,docs/rules/source-text/rulebook.md#pdf-page-23
+rulebook,11.5,Spending RS,23,docs/rules/source-text/rulebook.md#pdf-page-23
+rulebook,11.51,General Corruption: Before spending any RS,23,docs/rules/source-text/rulebook.md#pdf-page-23
+rulebook,11.52,"Leaders, Special Assets & IPs: In contrast",23,docs/rules/source-text/rulebook.md#pdf-page-23
+rulebook,11.53,Rebuilding & Repairing Units: After,24,docs/rules/source-text/rulebook.md#pdf-page-24
+rulebook,12.0,Leaders,25,docs/rules/source-text/rulebook.md#pdf-page-25
+rulebook,12.1,Basic Leader Capabilities,25,docs/rules/source-text/rulebook.md#pdf-page-25
+rulebook,12.2,Special Capabilities,25,docs/rules/source-text/rulebook.md#pdf-page-25
+rulebook,12.3,Use of Leader Capabilities,25,docs/rules/source-text/rulebook.md#pdf-page-25
+rulebook,12.4,Leader Purchase & Placement,26,docs/rules/source-text/rulebook.md#pdf-page-26
+rulebook,12.5,Leader Elimination & Removal,26,docs/rules/source-text/rulebook.md#pdf-page-26
+rulebook,12.6,Leader Movement,26,docs/rules/source-text/rulebook.md#pdf-page-26
+rulebook,10.32,OR may move up to 4 spaces (if space is activated,26,docs/rules/source-text/rulebook.md#pdf-page-26
+rulebook,12.7,Leaders: Alternative States and Inactivity,26,docs/rules/source-text/rulebook.md#pdf-page-26
+rulebook,12.71,“Alternate States”: The following leaders’,26,docs/rules/source-text/rulebook.md#pdf-page-26
+rulebook,12.72,Inactivity: Leaders lose ALL leadership,26,docs/rules/source-text/rulebook.md#pdf-page-26
+rulebook,12.73,Returning to Normal State (or the front side,26,docs/rules/source-text/rulebook.md#pdf-page-26
+rulebook,12.8,Leader Cards (Optional rule),27,docs/rules/source-text/rulebook.md#pdf-page-27
+rulebook,13.0,Miscellaneous Rules,27,docs/rules/source-text/rulebook.md#pdf-page-27
+rulebook,13.1,Special WHITE Forces,27,docs/rules/source-text/rulebook.md#pdf-page-27
+rulebook,13.2,Special RED Forces,28,docs/rules/source-text/rulebook.md#pdf-page-28
+rulebook,13.3,Special Other Forces,28,docs/rules/source-text/rulebook.md#pdf-page-28
+rulebook,13.31,Green Units,28,docs/rules/source-text/rulebook.md#pdf-page-28
+rulebook,13.32,Green Peasant Army Revolt,28,docs/rules/source-text/rulebook.md#pdf-page-28
+rulebook,13.33,Insurrection Armies (IAs),28,docs/rules/source-text/rulebook.md#pdf-page-28
+rulebook,13.4,Special Geography Rules,29,docs/rules/source-text/rulebook.md#pdf-page-29
+rulebook,13.42,Other,29,docs/rules/source-text/rulebook.md#pdf-page-29
+rulebook,13.5,In-Fighting,30,docs/rules/source-text/rulebook.md#pdf-page-30
+rulebook,13.51,General Rules,30,docs/rules/source-text/rulebook.md#pdf-page-30
+rulebook,13.52,IF Camps & Counters,31,docs/rules/source-text/rulebook.md#pdf-page-31
+rulebook,13.6,Socialist Revolutionaries,32,docs/rules/source-text/rulebook.md#pdf-page-32
+rulebook,13.7,Miscellaneous Game Mechanics,32,docs/rules/source-text/rulebook.md#pdf-page-32
+rulebook,13.71,Gajda Putsch: When a Gajda Putsch is,32,docs/rules/source-text/rulebook.md#pdf-page-32
+rulebook,13.72,Don Cossack Restriction: Area of,32,docs/rules/source-text/rulebook.md#pdf-page-32
+rulebook,13.73,Imperial Gold & Silver Reserve (IGSR),32,docs/rules/source-text/rulebook.md#pdf-page-32
+rulebook,13.74,Bombing Moskva,32,docs/rules/source-text/rulebook.md#pdf-page-32
+rulebook,13.8,CARD CLARIFICATIONS,33,docs/rules/source-text/rulebook.md#pdf-page-33
+rulebook,13.9,Optional Rules,33,docs/rules/source-text/rulebook.md#pdf-page-33
+supplement,14.0,"Campaign, Scenarios,",3,docs/rules/source-text/supplement.md#pdf-page-3
+supplement,14.1,Campaign Game,3,docs/rules/source-text/supplement.md#pdf-page-3
+supplement,14.2,Intro Scenario: 1918,5,docs/rules/source-text/supplement.md#pdf-page-5
+supplement,14.3,Victory Conditions (Campaign Game),6,docs/rules/source-text/supplement.md#pdf-page-6
+supplement,15.0,Political Phase/Factions,7,docs/rules/source-text/supplement.md#pdf-page-7
+supplement,15.1,Political Phase,7,docs/rules/source-text/supplement.md#pdf-page-7
+supplement,15.12,Political Box Resolution,8,docs/rules/source-text/supplement.md#pdf-page-8
+supplement,15.13,Faction Control Marker (FCM),9,docs/rules/source-text/supplement.md#pdf-page-9
+supplement,15.14,Concluding the Political Phase,11,docs/rules/source-text/supplement.md#pdf-page-11
+supplement,15.15,Putting It All Together!,12,docs/rules/source-text/supplement.md#pdf-page-12
+supplement,15.2,Factions,12,docs/rules/source-text/supplement.md#pdf-page-12
+supplement,15.21,Overview,12,docs/rules/source-text/supplement.md#pdf-page-12
+supplement,15.22,Faction Control Benefits,13,docs/rules/source-text/supplement.md#pdf-page-13
+supplement,15.23,Using Factions,13,docs/rules/source-text/supplement.md#pdf-page-13
+supplement,15.24,Gaining Control of Factions,14,docs/rules/source-text/supplement.md#pdf-page-14
+supplement,15.25,Deploying Newly Controlled,14,docs/rules/source-text/supplement.md#pdf-page-14
+supplement,15.26,Losing Control of Factions:,15,docs/rules/source-text/supplement.md#pdf-page-15
+supplement,15.27,Political Involvement Tracks,15,docs/rules/source-text/supplement.md#pdf-page-15
+supplement,15.28,Turn 9 Uncontrolled Faction,16,docs/rules/source-text/supplement.md#pdf-page-16
+supplement,15.3,Faction: Republics,17,docs/rules/source-text/supplement.md#pdf-page-17
+supplement,15.31,General rules,17,docs/rules/source-text/supplement.md#pdf-page-17
+supplement,15.32,Astrakhan,17,docs/rules/source-text/supplement.md#pdf-page-17
+supplement,15.33,Belarus,17,docs/rules/source-text/supplement.md#pdf-page-17
+supplement,15.34,Khiva,18,docs/rules/source-text/supplement.md#pdf-page-18
+supplement,15.35,Makhno,18,docs/rules/source-text/supplement.md#pdf-page-18
+supplement,15.36,Transcaucasia,18,docs/rules/source-text/supplement.md#pdf-page-18
+supplement,15.37,Turkistan,19,docs/rules/source-text/supplement.md#pdf-page-19
+supplement,15.38,UKRAINE,19,docs/rules/source-text/supplement.md#pdf-page-19
+supplement,13.3,for rules governing GREEN forces.,19,docs/rules/source-text/supplement.md#pdf-page-19
+supplement,15.39,West Ukraine,20,docs/rules/source-text/supplement.md#pdf-page-20
+supplement,15.4,Faction: Countries,21,docs/rules/source-text/supplement.md#pdf-page-21
+supplement,15.41,General rules,21,docs/rules/source-text/supplement.md#pdf-page-21
+supplement,15.42,The Baltics,21,docs/rules/source-text/supplement.md#pdf-page-21
+supplement,15.43,Finland,21,docs/rules/source-text/supplement.md#pdf-page-21
+supplement,15.44,Poland,22,docs/rules/source-text/supplement.md#pdf-page-22
+supplement,15.5,Faction: Major Powers,24,docs/rules/source-text/supplement.md#pdf-page-24
+supplement,15.51,General,24,docs/rules/source-text/supplement.md#pdf-page-24
+supplement,15.52,Great Britain (“Britain”),24,docs/rules/source-text/supplement.md#pdf-page-24
+supplement,15.53,The Central Powers (CP),25,docs/rules/source-text/supplement.md#pdf-page-25
+supplement,15.54,Czech Legion (CL),26,docs/rules/source-text/supplement.md#pdf-page-26
+supplement,15.55,France,27,docs/rules/source-text/supplement.md#pdf-page-27
+supplement,15.56,USA,27,docs/rules/source-text/supplement.md#pdf-page-27
+supplement,15.6,Optional Political Rules,28,docs/rules/source-text/supplement.md#pdf-page-28
+supplement,16.0,Example of Play,28,docs/rules/source-text/supplement.md#pdf-page-28
+supplement,17.0,Designer Notes,30,docs/rules/source-text/supplement.md#pdf-page-30
+supplement,18.0,References,31,docs/rules/source-text/supplement.md#pdf-page-31

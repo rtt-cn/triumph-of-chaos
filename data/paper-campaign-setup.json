@@ -1,0 +1,1116 @@
+{
+  "authority": "supplement_14_1_with_paper_map_and_faq_precedence",
+  "placements": [
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "715",
+      "printedName": "Petrozavodsk",
+      "unitsRaw": "Rc16",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "715 Petrozavodsk – Rc16"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "701",
+      "printedName": "Petrograd",
+      "unitsRaw": "Ra7, Latvian Rifle Corps 1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "701 Petrograd – Ra7, Latvian Rifle Corps 1"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "719",
+      "printedName": "Kem",
+      "unitsRaw": "Rc15",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "719 Kem – Rc15"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "729",
+      "printedName": "Severodvinsk",
+      "unitsRaw": "Rc18",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "729 Severodvinsk – Rc18"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "726",
+      "printedName": "Vologda",
+      "unitsRaw": "Ra6",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "726 Vologda – Ra6"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "742",
+      "printedName": "Balezino",
+      "unitsRaw": "Rc17",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "742 Balezino – Rc17"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "645",
+      "printedName": "Valeriia",
+      "unitsRaw": "Rc19",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "645 Valeriia - Rc19"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "638",
+      "printedName": "Norlinsk",
+      "unitsRaw": "Ra (2)",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "638 Norlinsk – Ra (2)"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "642",
+      "printedName": "N.Novgorod",
+      "unitsRaw": "Rc14",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "642 N.Novgorod – Rc14"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "629",
+      "printedName": "Cheboksary",
+      "unitsRaw": "Ra5, Latvian Rifle Corps 3",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "629 Cheboksary – Ra5, Latvian Rifle Corps 3"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "627",
+      "printedName": "Irena",
+      "unitsRaw": "Rc13",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "627 Irena – Rc13"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "625",
+      "printedName": "Balakovo",
+      "unitsRaw": "Rc9",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "625 Balakovo – Rc9"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "618",
+      "printedName": "Yershov",
+      "unitsRaw": "Rc10",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "618 Yershov – Rc10"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "609",
+      "printedName": "Dzhambeyty",
+      "unitsRaw": "Rc11",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "609 Dzhambeyty – Rc11"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "606",
+      "printedName": "Karabau",
+      "unitsRaw": "Rc12",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "606 Karabau – Rc12"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "615",
+      "printedName": "Kamyshin",
+      "unitsRaw": "Rc7 (note: setup info on counter incorrect)",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "615 Kamyshin – Rc7 (note: setup info on counter incorrect)"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "601",
+      "printedName": "Tsaritsyn",
+      "unitsRaw": "Ra10",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "601 Tsaritsyn – Ra10"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "603",
+      "printedName": "Elton",
+      "unitsRaw": "Rc8",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "603 Elton – Rc8"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "523",
+      "printedName": "Perm",
+      "unitsRaw": "Ra (3)",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "523 Perm – Ra (3)"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "516",
+      "printedName": "Ekaterinburg",
+      "unitsRaw": "Rc20, Tsar (on Arrested! side)",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "516 Ekaterinburg – Rc20, Tsar (on Arrested! side)"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "915",
+      "printedName": "FE Restrict 2",
+      "unitsRaw": "RcFE5",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "915 FE Restrict 2 – RcFE5"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "907",
+      "printedName": "FE Restrict 3",
+      "unitsRaw": "RcFE6",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "907 FE Restrict 3 – RcFE6"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "801",
+      "printedName": "Moskva",
+      "unitsRaw": "Latvian Rifle Corps 2, Lenin (backside – wounded)",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "801 Moskva – Latvian Rifle Corps 2, Lenin (backside –"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "814",
+      "printedName": "Kursk",
+      "unitsRaw": "RcMurv",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "814 Kursk – RcMurv"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "818",
+      "printedName": "Stary Oskol",
+      "unitsRaw": "Rc4",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "818 Stary Oskol – Rc4"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "825",
+      "printedName": "Penza",
+      "unitsRaw": "Ra (1)",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "825 Penza – Ra (1)"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "819",
+      "printedName": "Voronezh",
+      "unitsRaw": "Ra8, Rc5",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "819 Voronezh – Ra8, Rc5"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "822",
+      "printedName": "Balashov",
+      "unitsRaw": "Rc6",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "822 Balashov – Rc6"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "823",
+      "printedName": "Saratov",
+      "unitsRaw": "Ra4, Stalin",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "823 Saratov – Ra4, Stalin"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "330",
+      "printedName": "Millerovo",
+      "unitsRaw": "Rc3",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "330 Millerovo – Rc3"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "326",
+      "printedName": "Belaya Kalitva",
+      "unitsRaw": "Ra9, Rc2, Trotsky",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "326 Belaya Kalitva – Ra9, Rc2, Trotsky"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "321",
+      "printedName": "Gashun",
+      "unitsRaw": "Rc1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "321 Gashun – Rc1"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "317",
+      "printedName": "Svyatoi Krest",
+      "unitsRaw": "Ra11",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "317 Svyatoi Krest – Ra11"
+      }
+    },
+    {
+      "faction": "RED",
+      "controller": "RED",
+      "printedNumber": "316",
+      "printedName": "Kizlyar",
+      "unitsRaw": "Ra12",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 3,
+        "section": "14.1 Units on Map",
+        "printedLine": "316 Kizlyar – Ra12"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "507",
+      "printedName": "Orenburg",
+      "unitsRaw": "Si Oren a (1)",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "507 Orenburg: Si Oren a (1)"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "510",
+      "printedName": "Sterlitamak",
+      "unitsRaw": "Si c4",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "510 Sterlitamak: Si c4"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "504",
+      "printedName": "Orsk",
+      "unitsRaw": "Si Cos c1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "504 Orsk: Si Cos c1"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "501",
+      "printedName": "Emba",
+      "unitsRaw": "Si Cos Cav c1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "501 Emba: Si Cos Cav c1"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "518",
+      "printedName": "Kurgan",
+      "unitsRaw": "Si c3",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "518 Kurgan: Si c3"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "526",
+      "printedName": "Ishim",
+      "unitsRaw": "Si a (1), Si c1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "526 Ishim: Si a (1), Si c1"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "528",
+      "printedName": "Omsk",
+      "unitsRaw": "Si a (2), Si c2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "528 Omsk: Si a (2), Si c2"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "607",
+      "printedName": "Karatobe",
+      "unitsRaw": "Si Cos 3",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "607 Karatobe: Si Cos 3"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "608",
+      "printedName": "Lebedevka",
+      "unitsRaw": "Si Cos 2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "608 Lebedevka: Si Cos 2"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "910",
+      "printedName": "Chita",
+      "unitsRaw": "W FE c4",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "910 Chita: W FE c4"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "905",
+      "printedName": "Svobodny",
+      "unitsRaw": "W FE c5",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "905 Svobodny: W FE c5"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "908",
+      "printedName": "Skovorodino",
+      "unitsRaw": "W FE c6",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "908 Skovorodino: W FE c6"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "329",
+      "printedName": "Kamemsk-Shakhtinsky",
+      "unitsRaw": "Don South Army",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "329 Kamemsk-Shakhtinsky: Don South Army"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "324",
+      "printedName": "Rostov",
+      "unitsRaw": "Don Cavalry Army, Don c1, Krasnov",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "324 Rostov: Don Cavalry Army, Don c1, Krasnov"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "325",
+      "printedName": "Novocherkassk",
+      "unitsRaw": "Don North Army",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "325 Novocherkassk: Don North Army"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "322",
+      "printedName": "Velikokniazh",
+      "unitsRaw": "Volunteer a1, AFSR elite c2, Denikin",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "322 Velikokniazh: Volunteer a1, AFSR elite c2, Denikin"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "301",
+      "printedName": "Sevastopol",
+      "unitsRaw": "AFSR c1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "301 Sevastopol: AFSR c1"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "319",
+      "printedName": "Petrovskoye",
+      "unitsRaw": "Volunteer a2, AFSR elite c1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "319 Petrovskoye: Volunteer a2, AFSR elite c1"
+      }
+    },
+    {
+      "faction": "WHITE",
+      "controller": "WHITE",
+      "printedNumber": "315",
+      "printedName": "Pyatigorsk",
+      "unitsRaw": "Volunteer a3, AFSR c2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "315 Pyatigorsk: Volunteer a3, AFSR c2"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "122",
+      "printedName": "Narva",
+      "unitsRaw": "German c1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "122 Narva: German c1"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "119",
+      "printedName": "Daugavpils",
+      "unitsRaw": "German Army a8A, 8B",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "119 Daugavpils: German Army a8A, 8B"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "114",
+      "printedName": "Ulena",
+      "unitsRaw": "German c2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "114 Ulena: German c2"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "241",
+      "printedName": "Minsk",
+      "unitsRaw": "German Army a9A, a9B",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "241 Minsk: German Army a9A, a9B"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "238",
+      "printedName": "Homel",
+      "unitsRaw": "German c3",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "238 Homel: German c3"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "218",
+      "printedName": "Kyiv",
+      "unitsRaw": "German cShock",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "218 Kyiv: German cShock"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "220",
+      "printedName": "Shostka",
+      "unitsRaw": "German c4",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "220 Shostka: German c4"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "222",
+      "printedName": "Sumy",
+      "unitsRaw": "German a Group Kyiv, Eichorn",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "222 Sumy: German a Group Kyiv, Eichorn"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "223",
+      "printedName": "Akhtyrka",
+      "unitsRaw": "German c5",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "223 Akhtyrka: German c5"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "224",
+      "printedName": "Kharkiv",
+      "unitsRaw": "German Army a10A, a10B",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "224 Kharkiv: German Army a10A, a10B"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "225",
+      "printedName": "Lugansk",
+      "unitsRaw": "Austrian c1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "225 Lugansk: Austrian c1"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "226",
+      "printedName": "Donetsk",
+      "unitsRaw": "Austrian Army a2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "226 Donetsk: Austrian Army a2"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "303",
+      "printedName": "Dzhankoy",
+      "unitsRaw": "Austrian c2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "303 Dzhankoy: Austrian c2"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "401",
+      "printedName": "Baku",
+      "unitsRaw": "Turkish Army",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "401 Baku: Turkish Army"
+      }
+    },
+    {
+      "faction": "CENTRAL_POWERS",
+      "controller": null,
+      "printedNumber": "404",
+      "printedName": "Batum",
+      "unitsRaw": "Turkish c1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "404 Batum: Turkish c1"
+      }
+    },
+    {
+      "faction": "CZECH_LEGION",
+      "controller": "WHITE",
+      "printedNumber": "643",
+      "printedName": "Oktyabrskiy",
+      "unitsRaw": "Czech Legion corps c2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "643 Oktyabrskiy: Czech Legion corps c2"
+      }
+    },
+    {
+      "faction": "CZECH_LEGION",
+      "controller": "WHITE",
+      "printedNumber": "633",
+      "printedName": "Buguruslan",
+      "unitsRaw": "Czech Legion a1, c1, Syrovy",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "633 Buguruslan: Czech Legion a1, c1, Syrovy"
+      }
+    },
+    {
+      "faction": "CZECH_LEGION",
+      "controller": "WHITE",
+      "printedNumber": "511",
+      "printedName": "Ufa",
+      "unitsRaw": "Czech Legion a2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "511 Ufa: Czech Legion a2"
+      }
+    },
+    {
+      "faction": "CZECH_LEGION",
+      "controller": "WHITE",
+      "printedNumber": "513",
+      "printedName": "Chelyabinsk",
+      "unitsRaw": "Czech Legion a3",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "513 Chelyabinsk: Czech Legion a3"
+      }
+    },
+    {
+      "faction": "CZECH_LEGION",
+      "controller": "WHITE",
+      "printedNumber": "916",
+      "printedName": "Krasnoyarsk",
+      "unitsRaw": "Czech Legion c3",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "916 Krasnoyarsk: Czech Legion c3"
+      }
+    },
+    {
+      "faction": "CZECH_LEGION",
+      "controller": "WHITE",
+      "printedNumber": "918",
+      "printedName": "Irkutsk",
+      "unitsRaw": "Czech Legion c5",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "918 Irkutsk: Czech Legion c5"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "520",
+      "printedName": "Kungur",
+      "unitsRaw": "SR cBakhir",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "520 Kungur: SR cBakhir"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "913",
+      "printedName": "Novosibirsk",
+      "unitsRaw": "SR c3",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "913 Novosibirsk: SR c3"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "914",
+      "printedName": "Tayshet",
+      "unitsRaw": "SR c4",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "914 Tayshet: SR c4"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "635",
+      "printedName": "Izhevsk",
+      "unitsRaw": "SR aURR",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "635 Izhevsk: SR aURR"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "637",
+      "printedName": "Vyatskiye Polyany",
+      "unitsRaw": "SR c2",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "637 Vyatskiye Polyany: SR c2"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "630",
+      "printedName": "Kazan",
+      "unitsRaw": "SR aKU2, IGSR TRAIN (WHITE side)",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "630 Kazan: SR aKU2, IGSR TRAIN (WHITE side)"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "632",
+      "printedName": "Borovka",
+      "unitsRaw": "SR cCAV",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "632 Borovka: SR cCAV"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "623",
+      "printedName": "Samara",
+      "unitsRaw": "SR aKU1, Kappel",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "623 Samara: SR aKU1, Kappel"
+      }
+    },
+    {
+      "faction": "SOCIALIST_REVOLUTIONARIES",
+      "controller": "WHITE",
+      "printedNumber": "624",
+      "printedName": "Syzran",
+      "unitsRaw": "SRc1",
+      "source": {
+        "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+        "pdfPage": 4,
+        "section": "14.1 Units on Map",
+        "printedLine": "624 Syzran: SRc1"
+      }
+    }
+  ],
+  "strategicReserve": {
+    "RED": [
+      "Red Elite corps 1",
+      "Red Elite corps 2",
+      "Red corps 21",
+      "Red corps 22",
+      "Red corps 23"
+    ],
+    "WHITE": [
+      "AFSRc3",
+      "AFSRc4",
+      "Don elite c1",
+      "Don c2",
+      "Don c3",
+      "Don CAV c1",
+      "Si c5",
+      "Si elite c1",
+      "Si Cos c4"
+    ],
+    "CZECH_LEGION": [
+      "Czech Legion c4",
+      "Czech Legion elite c1",
+      "Czech Legion elite c2"
+    ],
+    "CENTRAL_POWERS": [],
+    "SOCIALIST_REVOLUTIONARIES": []
+  },
+  "reserveSource": {
+    "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+    "pdfPage": 4,
+    "section": "14.1 Units in Strategic Reserve"
+  }
+}

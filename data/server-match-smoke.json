@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "gameId": 1,
+  "accounts": {
+    "WHITE": "ToCWhite_f99b7b50",
+    "RED": "ToCRed_f99b7b50"
+  },
+  "actions": [
+    {
+      "role": "WHITE",
+      "action": "bid"
+    },
+    {
+      "role": "RED",
+      "action": "bid"
+    },
+    {
+      "role": "WHITE",
+      "action": "bid"
+    },
+    {
+      "role": "RED",
+      "action": "bid"
+    },
+    {
+      "role": "WHITE",
+      "action": "bid"
+    },
+    {
+      "role": "RED",
+      "action": "bid"
+    },
+    {
+      "role": "RED",
+      "action": "select_pc"
+    },
+    {
+      "role": "RED",
+      "action": "select_pc"
+    },
+    {
+      "role": "WHITE",
+      "action": "event"
+    },
+    {
+      "role": "RED",
+      "action": "event"
+    },
+    {
+      "role": "WHITE",
+      "action": "ops"
+    },
+    {
+      "role": "WHITE",
+      "action": "activate_move"
+    },
+    {
+      "role": "WHITE",
+      "action": "move"
+    },
+    {
+      "role": "WHITE",
+      "action": "done"
+    },
+    {
+      "role": "RED",
+      "action": "pass"
+    }
+  ],
+  "playedCards": {
+    "RED": {
+      "action-red-05": "event"
+    },
+    "WHITE": {
+      "action-white-03": "event",
+      "action-white-12": "ops"
+    }
+  },
+  "finalActive": "WHITE",
+  "finalPhase": "action",
+  "actionRound": 3,
+  "databasePath": "E:\\work\\boardgame\\toc\\data\\server-match-a25177b7-934f-4996-abed-e432b43fa86d.sqlite"
+}

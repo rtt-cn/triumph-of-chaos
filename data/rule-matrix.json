@@ -1,0 +1,324 @@
+{
+  "authorities": {
+    "errata": "FAQ",
+    "map": "paper_map",
+    "cards": "card_face_except_faq"
+  },
+  "sources": [
+    {
+      "kind": "rulebook",
+      "file": "ToCv2 Rulebook MAY 2020 v2.3.pdf",
+      "authoritative": true
+    },
+    {
+      "kind": "supplement",
+      "file": "ToCv2 Supplement MAY 2020 v2.3p.pdf",
+      "authoritative": true
+    },
+    {
+      "kind": "faq",
+      "file": "ToCv2 Errata FAQ MAY 2020 v2.3p.pdf",
+      "authoritative": true
+    },
+    {
+      "kind": "paper_map",
+      "file": "assets/maps/",
+      "authoritative": true
+    },
+    {
+      "kind": "card_face",
+      "file": "assets/cards/",
+      "authoritative": true
+    },
+    {
+      "kind": "vassal",
+      "file": "TofC_v2.1_r2/",
+      "authoritative": false
+    },
+    {
+      "kind": "ocr",
+      "file": "docs/cards/ocr-candidates.md",
+      "authoritative": false
+    }
+  ],
+  "rules": [
+    {
+      "id": "campaign_setup",
+      "phase": "preparation",
+      "source_pdf_page": "ToCv2 Supplement MAY 2020 v2.3p.pdf#page=3",
+      "source_section": "14.1",
+      "test_case_id": "campaign: opening has paper-map setup, 8/7 RC and 9/10 VC markers",
+      "implementation": "rules.js:paperOpening/setup"
+    },
+    {
+      "id": "turn_schedule",
+      "phase": "preparation",
+      "source_pdf_page": "ToCv2 Supplement MAY 2020 v2.3p.pdf#page=3",
+      "source_section": "14.1",
+      "test_case_id": "campaign: exact 16-turn season, hand, round and politics schedule",
+      "implementation": "data.js:turns"
+    },
+    {
+      "id": "map_routes",
+      "phase": "action",
+      "source_pdf_page": "ToCv2 Rulebook MAY 2020 v2.3.pdf#page=5",
+      "source_section": "3.11",
+      "test_case_id": "map: only confirmed connections permit movement",
+      "implementation": "lib/map.js"
+    },
+    {
+      "id": "political_bidding",
+      "phase": "politics",
+      "source_pdf_page": "ToCv2 Supplement MAY 2020 v2.3p.pdf#page=7",
+      "source_section": "15.1",
+      "test_case_id": "politics: bid boxes and hidden information",
+      "implementation": "lib/politics.js"
+    },
+    {
+      "id": "faction_control",
+      "phase": "politics",
+      "source_pdf_page": "ToCv2 Supplement MAY 2020 v2.3p.pdf#page=7",
+      "source_section": "15.1",
+      "test_case_id": "factions: control marker progression",
+      "implementation": "lib/factions.js"
+    },
+    {
+      "id": "card_cycle",
+      "phase": "action",
+      "source_pdf_page": "ToCv2 Rulebook MAY 2020 v2.3.pdf#page=9",
+      "source_section": "5.0",
+      "test_case_id": "cards: 1919 and 1920 cards enter on turns 4 and 10",
+      "implementation": "lib/cards.js"
+    },
+    {
+      "id": "combat_crt",
+      "phase": "action",
+      "source_pdf_page": "ToCv2 Rulebook MAY 2020 v2.3.pdf#page=15",
+      "source_section": "8.0",
+      "test_case_id": "combat: CRT lookup",
+      "implementation": "lib/combat.js"
+    },
+    {
+      "id": "supply",
+      "phase": "logistics",
+      "source_pdf_page": "ToCv2 Rulebook MAY 2020 v2.3.pdf#page=21",
+      "source_section": "10.0",
+      "test_case_id": "logistics: supply trace",
+      "implementation": "lib/logistics.js"
+    },
+    {
+      "id": "victory",
+      "phase": "logistics",
+      "source_pdf_page": "ToCv2 Supplement MAY 2020 v2.3p.pdf#page=6",
+      "source_section": "14.3",
+      "test_case_id": "victory: turn 16 RED needs Poland, both Ukrainian VCs, Omsk and Sevastopol",
+      "implementation": "lib/victory.js"
+    },
+    {
+      "id": "optional_modules",
+      "phase": "preparation",
+      "source_pdf_page": "ToCv2 Rulebook MAY 2020 v2.3.pdf#page=33",
+      "source_section": "13.9",
+      "test_case_id": "options: every declared option has default and serializable setup",
+      "implementation": "lib/options.js"
+    },
+    {
+      "id": "faq_cp_withdrawal",
+      "phase": "logistics",
+      "source_pdf_page": "ToCv2 Errata FAQ MAY 2020 v2.3p.pdf#page=6",
+      "source_section": "15.53",
+      "test_case_id": "data: tables and complete-campaign setup are materialized",
+      "implementation": "data.js:tables.cp_withdrawal"
+    },
+    {
+      "id": "faq_pc1_pc47",
+      "phase": "politics",
+      "source_pdf_page": "ToCv2 Errata FAQ MAY 2020 v2.3p.pdf#page=7",
+      "source_section": "PC1/PC47",
+      "test_case_id": "cards: FAQ PC1 and PC47 override generic printed interpretations",
+      "implementation": "lib/cards.js:resolvePoliticalEvent"
+    }
+  ],
+  "faqCorrections": [
+    {
+      "id": "opening_resources",
+      "pdf_page": 1,
+      "rule_ids": [
+        "campaign_setup"
+      ],
+      "test_ids": [
+        "campaign: opening has paper-map setup, 8/7 RC and 9/10 VC markers"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "leader_recovery_and_krasnov",
+      "pdf_page": 1,
+      "rule_ids": [
+        "faction_control"
+      ],
+      "test_ids": [
+        "FAQ p1: Krasnov is a cavalry leader and recovery uses natural 1 or 6"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "white_linkup_activation",
+      "pdf_page": 1,
+      "rule_ids": [
+        "map_routes"
+      ],
+      "test_ids": [
+        "FAQ p1: WHITE may activate multiple spaces in one region before link-up, but not in two"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "attrition_supply",
+      "pdf_page": 1,
+      "rule_ids": [
+        "supply"
+      ],
+      "test_ids": [
+        "FAQ p1: attrition supply saves a unit from elimination without restoring full-supply privileges"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "far_east_wrapup",
+      "pdf_page": 1,
+      "rule_ids": [
+        "supply"
+      ],
+      "test_ids": [
+        "FAQ p1: 1920 Far East withdrawal and individual Green/insurrection checks"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "tula_322_327",
+      "pdf_page": 3,
+      "rule_ids": [
+        "campaign_setup"
+      ],
+      "test_ids": [
+        "FAQ p3: paper setup uses Tula, WHITE 322 and no phantom 327"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "pit_no_backslide",
+      "pdf_page": 5,
+      "rule_ids": [
+        "political_bidding"
+      ],
+      "test_ids": [
+        "FAQ p5: involvement milestones lock after reaching Limited/Co-op or Ukraine Only"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "republic_home_regions",
+      "pdf_page": 5,
+      "rule_ids": [
+        "faction_control",
+        "supply"
+      ],
+      "test_ids": [
+        "FAQ p5: republic home-region check exempts Makhno, Turkistan and Khiva by identity"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "ukraine_cooperation",
+      "pdf_page": 5,
+      "rule_ids": [
+        "faction_control"
+      ],
+      "test_ids": [
+        "FAQ p5: Ukrainian non-cooperation applies to RED and WHITE and Peasants are insurrection forces"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "finland_baltics",
+      "pdf_page": 5,
+      "rule_ids": [
+        "map_routes",
+        "card_cycle"
+      ],
+      "test_ids": [
+        "FAQ p5: Finnish forces ignore Road 2; Baltic reinforcements need control but no die"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "polish_peace",
+      "pdf_page": 5,
+      "rule_ids": [
+        "victory",
+        "faction_control"
+      ],
+      "test_ids": [
+        "FAQ pp5-6: WHITE Polish peace checks occupied external VCs and awards a capped one-time VP",
+        "FAQ p6: RED Polish peace has automatic two-VC trigger and withdrawal, repair and VP consequences"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "cp_repair_withdrawal",
+      "pdf_page": 6,
+      "rule_ids": [
+        "faq_cp_withdrawal",
+        "supply"
+      ],
+      "test_ids": [
+        "FAQ p6: Central Powers may repair a dotted unit for exactly two RS but never rebuild it",
+        "FAQ p4: each SR unit on CP withdrawal resolves individually; Kappel always joins WHITE"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "pc1_pc47",
+      "pdf_page": 7,
+      "rule_ids": [
+        "faq_pc1_pc47"
+      ],
+      "test_ids": [
+        "cards: FAQ PC1 and PC47 override generic printed interpretations"
+      ],
+      "status": "resolved"
+    },
+    {
+      "id": "ac_event_corrections",
+      "pdf_page": 7,
+      "rule_ids": [
+        "card_cycle"
+      ],
+      "test_ids": [
+        "FAQ p7: correction provenance identifies W26 forced attack despite printed FAQ W25 typo"
+      ],
+      "status": "resolved"
+    }
+  ],
+  "unresolvedMapObservations": [
+    {
+      "zone_id": "zone-067",
+      "second_pass": true,
+      "runtime_edge": false,
+      "reason": "No visually confirmed ordinary edge; sea transit requires a separate rule."
+    },
+    {
+      "zone_id": "zone-300",
+      "second_pass": true,
+      "runtime_edge": false,
+      "reason": "No visually confirmed ordinary edge; sea transit requires a separate rule."
+    },
+    {
+      "zone_id": "zone-307",
+      "second_pass": true,
+      "runtime_edge": false,
+      "reason": "No visually confirmed ordinary edge; sea transit requires a separate rule."
+    }
+  ]
+}

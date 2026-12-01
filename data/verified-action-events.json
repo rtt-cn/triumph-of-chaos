@@ -1,0 +1,70 @@
+{
+  "action-red-01": {
+    "title": "Home Front or Near Abroad?",
+    "text_review_status": "verified_visual",
+    "remove_after_event": true,
+    "event_effect": "Enables R24 (Ukrainian Forces/FCM). Choose: permit Ukraine FCM to move to RED control during the Political Phase and roll 1–4 UKR FCM 1L, 5 no effect, 6 POL FCM 1R; OR place People's Armies 1 and 2.",
+    "event_branches": [
+      { "kind": "political_fcm", "faction": "Ukraine", "eligible_control": "RED", "roll": { "1-4": "UKR FCM 1L", "5": "No effect", "6": "POL FCM 1R" } },
+      { "kind": "place_units", "units": ["People's Army 1", "People's Army 2"], "blocks_next_event": "action-red-24" }
+    ],
+    "enables": ["action-red-24"],
+    "faq_refs": ["FAQ p.7: R1,R2,R3 next-event restriction"],
+    "source_ref": "assets/cards/action/AC-Red-1.png",
+    "implementation_status": "pending_handler"
+  },
+  "action-red-02": {
+    "title": "Home Front or Near Abroad?",
+    "text_review_status": "verified_visual",
+    "remove_after_event": true,
+    "printed_text": "Enables R44 (Polish FCM move). Choose: permit Poland FCM to move to RED control during the Political Phase and roll 1–3 POL FCM 1L, 4–5 no effect, 6 UKR FCM 1R; OR place People's Armies 3 and 4.",
+    "event_effect": "FAQ-corrected: choose the Poland FCM political branch with roll 1 POL FCM 1L, 2–4 no effect, 5–6 UKR FCM 1R; OR place People's Armies 3 and 4.",
+    "event_branches": [
+      { "kind": "political_fcm", "faction": "Poland", "eligible_control": "RED", "roll": { "1": "POL FCM 1L", "2-4": "No effect", "5-6": "UKR FCM 1R" } },
+      { "kind": "place_units", "units": ["People's Army 3", "People's Army 4"], "blocks_next_event": "action-red-44" }
+    ],
+    "enables": ["action-red-44"],
+    "faq_refs": ["FAQ p.7: R2 die table", "FAQ p.7: R1,R2,R3 next-event restriction"],
+    "source_ref": "assets/cards/action/AC-Red-2.png",
+    "implementation_status": "pending_handler"
+  },
+  "action-red-03": {
+    "title": "Home Front or Near Abroad?",
+    "text_review_status": "verified_visual",
+    "remove_after_event": true,
+    "event_effect": "Enables R20 (Baltic Forces/Finland FCM). Choose: permit Estonia, Lithuania and Latvia FCMs to move to RED control during the Political Phase and roll separately for each Baltic country: 1–3 FCM 1L, 4–5 no effect, 6 FCM 1R; OR place People's Armies 5 and 6.",
+    "event_branches": [
+      { "kind": "political_fcm", "factions": ["Estonia", "Lithuania", "Latvia"], "eligible_control": "RED", "roll_each": { "1-3": "FCM 1L", "4-5": "No effect", "6": "FCM 1R" } },
+      { "kind": "place_units", "units": ["People's Army 5", "People's Army 6"], "blocks_next_event": "action-red-20" }
+    ],
+    "enables": ["action-red-20"],
+    "faq_refs": ["FAQ p.7: R1,R2,R3 next-event restriction"],
+    "source_ref": "assets/cards/action/AC-Red-3.png",
+    "implementation_status": "pending_handler"
+  },
+  "action-red-45": {
+    "title": "WHITE Leadership Crisis",
+    "text_review_status": "verified_visual",
+    "remove_after_event": false,
+    "event_effect": "All WHITE leader ratings are reduced by 1 this game turn. Take 1 activation.",
+    "event_steps": [
+      { "kind": "leader_rating_modifier", "side": "WHITE", "delta": -1, "duration": "current_turn" },
+      { "kind": "extra_activation", "side": "RED", "count": 1 }
+    ],
+    "rule_refs": ["Rulebook §12.8 for optional leader-card ratings"],
+    "source_ref": "assets/cards/action/AC-Red-45.png",
+    "implementation_status": "pending_handler"
+  },
+  "action-white-01": {
+    "title": "Kolchak's Coup",
+    "text_review_status": "verified_visual",
+    "remove_after_event": true,
+    "printed_text": "Enables W21 (army) and W31 (RS bonus). Precludes W2 (Siberian Autonomy), W6 (Soc Rev), W22 (Siberian Surge). Place Siberian Army 3, Siberian Elite Corps 2, Siberian Corps 6 and Kolchak. Flip Siberian Armies 1 and 2 to full. Roll: 1–2 move Czech and Soc Rev 2L and eliminate Gajda; 3–4 move both 1L; 5–6 no effect; -1 DRM each if W2 or W6 played. May now activate Western Allies. Trigger non-cooperation with Czechs. Add SIB in-fighting pool chit and draw one extra in-fighting chit next turn. Printed card also says shift Soc Rev and RED Far East recruitment 1L.",
+    "event_effect": "Apply printed Kolchak's Coup effects except the Soc Rev / RED Far East recruitment 1L shift. Additionally grant 1 RS per turn for each of Britain, France and USA under WHITE control.",
+    "enables": ["action-white-21", "action-white-31"],
+    "precludes": ["action-white-02", "action-white-06", "action-white-22"],
+    "faq_refs": ["FAQ p.7: W1 deletion and Western Allies RS addition", "FAQ p.7: W4 locks Czech Legion FCM"],
+    "source_ref": "assets/cards/action/AC-White-1.png",
+    "implementation_status": "pending_handler"
+  }
+}

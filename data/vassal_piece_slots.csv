@@ -1,0 +1,518 @@
+﻿vassal_name,gpid,images,source
+Krasnov,1548,DonCos-L-Krasnov-F.png|DonCos-L-Krasnov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Bogayevsky,1549,DonCos-L-Bogayevsky-F.png|DonCos-L-Bogayevsky.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC Don Central Army,1550,DonCos-A-DonCen-F.png|DonCos-A-DonCen.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC Don North Army,1551,DonCos-A-DonNorth-F.png|DonCos-A-DonNorth.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC Don South Army,1552,DonCos-A-DonSo-F.png|DonCos-A-DonSo.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC Don Cavalry Army,1553,DonCos-A-DonCav-F.png|DonCos-A-DonCav.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC 1st Elite Corps,1554,W-DC-Corps-Elite1-F.png|W-Don-C-Elite1.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC 1st Corps,1555,W-DC-Corps-1-F.png|W-Don-C-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC 2nd Corps,1556,W-DC-Corps-2-F.png|W-Don-C-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC 3rd Corps,1557,W-DC-Corps-3-F.png|W-Don-C-3.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC 4th Corps,1558,W-DC-Corps-4-F.png|W-Don-C-4.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC 5th Corps,1559,W-DC-Corps-5-F.png|W-Don-C-5.png,TofC_v2.1_r2/buildFile:PieceSlot
+DC 1st Cav Corps,1560,W-DC-Corps-C1-F.png|W-Don-C-cav1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Kolchak,1561,Sib-L-Kolchak-F.png|Sib-L-Kolchak.png,TofC_v2.1_r2/buildFile:PieceSlot
+Gadja,1562,Sib-L-Gadja-F.png|Sib-L-Gadja.png,TofC_v2.1_r2/buildFile:PieceSlot
+Koshelev,1563,Koshelev copy.png|Sib-L-Koshelev .png|Sib-L-Koshelev-F2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 1st Siberian Army,1564,Sib-A-Sib1-F.png|Sib-A-Sib1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 2nd Siberian Army,1565,Sib-A-Sib2-F.png|Sib-A-Sib2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 3rd Siberian Army,1566,Sib-A-Sib3-F.png|Sib-A-Sib3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 4th Siberian Army,1567,Sib-A-Sib4-F.png|Sib-A-Sib4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib Urals Army,1568,Sib-A-Urals-F.png|Sib-A-Urals.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib West Army,1569,Sib-A-West-F.png|Sib-A-West.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 1st Corps,1570,W-Sib-C-1.png|W-Sib-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 2nd Corps,1571,W-Sib-C-2.png|W-Sib-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 3rd Corps,1572,W-Sib-C-3.png|W-Sib-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 4th Corps,1573,W-Sib-C-4.png|W-Sib-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 5th Corps,1574,W-Sib-C-5.png|W-Sib-Corps-5-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib 6th Corps,1575,W-Sib-C-6.png|W-Sib-Corps-6-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib Elite 1st Corps,1576,W-Sib-Corps-E1-F.png|W-Sib-Elite-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Sib Elite 2nd Corps,1577,W-Sib-Corps-E2-F.png|W-Sib-Elite-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Reenov,1578,SibCos-L-Reenov-F.png|SibCos-L-Reenov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Khanzhin,1579,SibCos-L-Khanzhin-F.png|SibCos-L-Khanzhin.png,TofC_v2.1_r2/buildFile:PieceSlot
+Dutov,1580,SibCos-L-Dutov-F.png|SibCos-L-Dutov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 1st Orenberg Army,1581,SibCos-A-Oren1-F.png|SibCos-A-Oren1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 2nd Orenberg Army,1582,SibCos-A-Oren2-F.png|SibCos-A-Oren2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 3rd Orenberg Army,1583,SibCos-A-Oren3-F.png|SibCos-A-Oren3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos Cossack Cav Army,1584,SibCos-A-CosCav-F.png|SibCos-A-CosCav.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 1st Corps,1585,W-SiCos-Corps-1-F.png|W-SibCos-C-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 2nd Corps,1586,W-SiCos-Corps-2-F.png|W-SibCos-C-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 3rd Corps,1587,W-SiCos-Corps-3-F.png|W-SibCos-C-3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 4th Corps,1588,W-SiCos-Corps-4-F.png|W-SibCos-C-4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 1st Cav Corps,1589,W-SiCos-Corps-Cav1-F.png|W-SibCos-Cav-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Si Cos 2nd Cav Corps,1590,W-SiCos-Corps-Cav2-F.png|W-SibCos-Cav-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Denikin,1591,AFSR-L-Denikin copy.png|AFSR-L-Denikin-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Mai-Maevski,1592,AFSR-L-MaiMaevsky copy.png|MaiMaevski copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+Wrangel,1593,AFSR-L-Wrangel copy.png|AFSR-L-Wrangel-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 1st Volunteer Army,1594,AFSR-A-Vol1-F.png|AFSR-A-Vol1.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 2nd Volunteer Army,1595,AFSR-A-Vol2-F.png|AFSR-A-Vol2.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 3rd Volunteer Army,1596,AFSR-A-Vol3-F.png|AFSR-A-Vol3.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 4th Volunteer Army,1597,AFSR-A-Vol4-F.png|AFSR-A-Vol4.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 1st Cavalry Army,1598,AFSR-A-Cav1-F.png|AFSR-A-Cav1.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 2nd Cavalry Army,1599,AFSR-A-Cav2-F.png|AFSR-A-Cav2.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR Elite 1st Corps,1600,W-AFSR-C-e1.png|W-AFSR-Corps-e1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR Elite 2nd Corps,1601,W-AFSR-C-e2.png|W-AFSR-Corps-e2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR Shock Corps,1602,W-AFSR-Corps-Shock-F.png|W-AFSR-Shock.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR Shkuro 1st Corps,1603,W-AFSR-Corps-Shkuro1-F.png|W-AFSR-Shkuro-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR Shkuro 2nd Corps,1604,W-AFSR-Corps-Shkuro2-F.png|W-AFSR-Shkuro-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 1st Corps,1605,SR-C-1.png|SR-Corps-1-F.png|W-AFSR-C-1.png|W-AFSR-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 2nd Corps,1606,SR-C-2.png|SR-Corps-2-F.png|W-AFSR-C-2.png|W-AFSR-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 3rd Corps,1607,SR-C-3.png|W-AFSR-C-3.png|W-AFSR-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 4th Corps,1608,SR-C-4.png|W-AFSR-C-4.png|W-AFSR-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 5th Corps,1609,W-AFSR-C-5.png|W-AFSR-Corps-5-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 1st Cav Corps,2533,W-AFSR-Cav-1.png|W-AFSR-Corps-cav1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+AFSR 2nd Cav Corps,2534,W-AFSR-Cav-2.png|W-AFSR-Corps-cav2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+White AF,1610,Mkr-White-Plane-F.png|Mkr-White-Plane.png,TofC_v2.1_r2/buildFile:PieceSlot
+White Tank,1611,Mkr-White-Armor-F.png|Mkr-White-Armor.png,TofC_v2.1_r2/buildFile:PieceSlot
+White Arm Train,1612,Mkr-White-ArmTrain-F.png|Mkr-White-ArmTrain.png,TofC_v2.1_r2/buildFile:PieceSlot
+White Arty,1613,Mkr-White-Arty-F.png|Mkr-White-Arty.png,TofC_v2.1_r2/buildFile:PieceSlot
+Yudenich,1614,NW-L-Yudenitch-F.png|NW-L-Yudenitch.png,TofC_v2.1_r2/buildFile:PieceSlot
+Belsky,1615,Belskey copy.png|NW-L-Belsky-F.png|NW-L-Belsky-F2.png|NW-L-Belsky.png,TofC_v2.1_r2/buildFile:PieceSlot
+NW 1st Northwest Army,1616,NW-A-NW1-F.png|NW-A-NW1.png,TofC_v2.1_r2/buildFile:PieceSlot
+NW 2nd Northwest Army,1617,NW-A-NW2-F.png|NW-A-NW2.png,TofC_v2.1_r2/buildFile:PieceSlot
+NW 1st Corps,1618,W-NW-C-1.png|W-NW-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+NW 2nd Corps,1619,W-NW-C-2.png|W-NW-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Tsar,1620,W-Rom-L-Tsar-A .png|W-Rom-L-Tsar-R .png,TofC_v2.1_r2/buildFile:PieceSlot
+Rom 1st  Army,1621,W-Rom-Army-1-F.png|W-Rom-Army-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Rom 2nd  Army,1622,W-Rom-Army-2-F.png|W-Rom-Army-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Rom 3rd  Army,1623,W-Rom-Army-3-F.png|W-Rom-Army-3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Tokmakov,1624,IA-L-Tokmakov-F.png|IA-L-Tokmakov.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA Karelia Army,1625,IA-A-Karelia copy.png|IA-A-Karelia-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA Sib Izhevsk Army,1626,Sib-A-IA-Izhevsk-F.png|Sib-A-IA-Izhevsk.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA Kronstadt 1st Army,1627,Kron-A-Kron1-F.png|Kron-A-Kron1.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA Kronstadt 2nd Army,1628,Kron-A-Kron2 copy.png|Kron-A-Kron2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA Bermondt Army,1629,Misc-A-Berm copy.png|Misc-A-Berm-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA Sib 1st Antonov Army,1630,Sib-A-IA-Ant1-F.png|Sib-A-IA-Ant1.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA Sib 2nd Antonov Army,1631,Sib-A-IA-Ant2-F.png|Sib-A-IA-Ant2.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA Ungern Army,1632,FE-Ungern-A-F.png|FE-Ungern-A.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA AFSR Prometheus Army,1633,AFSR-A-Prom1-F.png|AFSR-A-Prom1.png,TofC_v2.1_r2/buildFile:PieceSlot
+von der Goltz,1634,NW-L-vdGoltz .png|NW-L-vdGoltz-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA vdGoltz 1 Army,1635,W-NW-vdG-Army-1-F.png|W-NW-vdG-Army-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA vdGoltz 2 Army,1636,W-NW-vdG-Army-2-F.png|W-NW-vdG-Army-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA vdGoltz 1st Corps,1637,NW-vdG-Corps-1-F.png|W-NW-C-VDG1.png,TofC_v2.1_r2/buildFile:PieceSlot
+IA vdGoltz 2nd Corps,1638,NW-vdG-Corps-2-F.png|W-NW-C-VDG2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Chinese 1st Army,1811,FE-Chin-Army-F.png|FE-Chin-Army.png,TofC_v2.1_r2/buildFile:PieceSlot
+FE White 1st Corps,2519,FE Grn-Corps-1-F.png|Grn-Corps-1-F.png|W-FE-C-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+FE White 2nd Corps,2520,FE Grn-Corps-2-F.png|Grn-Corps-2-F.png|W-FE-C-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+FE White 3rd Corps,2521,FE Grn-Corps-3-F.png|Grn-Corps-3-F.png|W-FE-C-3.png,TofC_v2.1_r2/buildFile:PieceSlot
+FE White 4th Corps,2522,FE Grn-Corps-4-F.png|Grn-Corps-4-F.png|W-FE-C-4.png,TofC_v2.1_r2/buildFile:PieceSlot
+FE White 5th Corps,2523,FE Grn-Corps-5-F.png|Grn-Corps-5-F.png|W-FE-C-5.png,TofC_v2.1_r2/buildFile:PieceSlot
+FE White 6th Corps,2524,FE Grn-Corps-6-F.png|W-FE-C-6.png,TofC_v2.1_r2/buildFile:PieceSlot
+Armored Unit,2525,Mkr-White-Armor-F.png|Mkr-White-Armor.png,TofC_v2.1_r2/buildFile:PieceSlot
+Armored Train,2526,Mkr-White-ArmTrain-F.png|Mkr-White-ArmTrain.png,TofC_v2.1_r2/buildFile:PieceSlot
+Artillery Unit,2527,Mkr-White-Arty-F.png|Mkr-White-Arty.png,TofC_v2.1_r2/buildFile:PieceSlot
+Air Unit,2528,Mkr-White-Plane-F.png|Mkr-White-Plane.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lenin,1112,Red-L-Lenin-F.png|Red-L-Lenin.png,TofC_v2.1_r2/buildFile:PieceSlot
+Trotsky,1113,Red-L-Trotsky-F.png|Red-L-Trotsky.png,TofC_v2.1_r2/buildFile:PieceSlot
+Stalin,1114,Red-L-Stalin-F.png|Red-L-Stalin.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 1st Army,1076,Red-A-1-F.png|Red-A-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 2nd Army,1077,Red-A-2-F.png|Red-A-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 3rd Army,1078,Red-A-3-F.png|Red-A-3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 4th Army,1079,Red-A-4-F.png|Red-A-4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 5th Army,1080,Red-A-5-F.png|Red-A-5.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 6th Army,1081,Red-A-6-F.png|Red-A-6.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 7th Army,1082,Red-A-7-F.png|Red-A-7.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 8th Army,1083,Red-A-8-F.png|Red-A-8.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 9th Army,1084,Red-A-9-F.png|Red-A-9.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 10th Army,1085,Red-A-10-F.png|Red-A-10.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 11th Army,1086,Red-A-11-F.png|Red-A-11.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 12th Army,1087,Red-A-12-F.png|Red-A-12.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Murv Corps,1135,Red-C-Murv.png|Red-Corps-Murv-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 1st Corps,1136,Red-C-1.png|Red-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 2nd Corps,1137,Red-C-2.png|Red-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 3rd Corps,1138,Red-C-3.png|Red-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 4th Corps,1139,Red-C-4.png|Red-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 5th Corps,1140,Red-C-5.png|Red-Corps-5-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 6th Corps,1141,Red-C-6.png|Red-Corps-6-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 7th Corps,1142,Red-C-7.png|Red-Corps-7-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 8th Corps,1143,Red-C-8.png|Red-Corps-8-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 9th Corps,1144,Red-C-9.png|Red-Corps-9-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 10th Corps,1145,Red-C-10.png|Red-Corps-10-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 11th Corps,1146,Red-C-11.png|Red-Corps-11-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 12th Corps,1147,Red-C-12.png|Red-Corps-12-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 13th Corps,1148,Red-C-13.png|Red-Corps-13-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 14th Corps,1149,Red-C-14.png|Red-Corps-14-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 15th Corps,1150,Red-C-15.png|Red-Corps-15-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 16th Corps,1151,Red-C-16.png|Red-Corps-16-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 17th Corps,1152,Red-C-17.png|Red-Corps-17-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 18th Corps,1153,Red-C-18.png|Red-Corps-18-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 19th Corps,1154,Red-C-19.png|Red-Corps-19-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 20th Corps,1155,Red-C-20.png|Red-Corps-20-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 1st Latvian Rifles,1194,Red-C-Lat1.png|Red-Corps-Lat1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 2nd Latvian Rifles,1195,Red-C-Lat 2.png|Red-Corps-Lat2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 3rd Latvian Rifles,1196,Red-C-Lat 3.png|Red-Corps-Lat3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 21st Corps,233,Red-C-21.png|Red-Corps-21-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 22nd Corps,946,Red-C-22.png|Red-Corps-22-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 23rd Corps,947,Red-C-23.png|Red-Corps-23-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Elite 1st Corps,948,Red-C-Elite 1.png|Red-Corps-E1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Elite 2nd Corps,949,Red-C-Elite 2.png|Red-Corps-E2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Egorov,1117,Red-L-Egorova-F.png|Red-L-Egorova.png,TofC_v2.1_r2/buildFile:PieceSlot
+Vatzetis,1119,Red-L-Vatzetis-F.png|Red-L-Vatzetis.png,TofC_v2.1_r2/buildFile:PieceSlot
+Frunze,1118,Red-L-Frunze-F.png|Red-L-Frunze.png,TofC_v2.1_r2/buildFile:PieceSlot
+Brusilov,1116,Red-L-Brusilov-F.png|Red-L-Brusilov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Tukhachevsky,1115,Red-L-Tukachevsky-F.png|Red-L-Tukachevsky.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Belarus Army,206,Red-A-Belarus-F.png|Red-A-Belarus.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red CPBu Army,203,Red-A-CPBu-F.png|Red-A-CPBu.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Trans Cauc Army,1179,Red-A-TransCauc2-F.png|Red-A-TransCauc2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Turkistan Army,198,Red-A-Turk-F.png|Red-A-Turk.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Polish Corps,1197,Red-C-Pol.png|Red-Pol-Corps-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Voroshilov,593,Red-L-Voroshilov-F.png|Red-L-Voroshilov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Antonov,215,Red-L-Antonov-F.png|Red-L-Antonov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 13th Army,253,Red-A-13-F.png|Red-A-13.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 16th Army,254,Red-A-16-F.png|Red-A-16.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 1st Peoples Army ,255,Red-A-PA1-F.png|Red-A-PA1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 2nd Peoples Army ,256,Red-A-PA2-F.png|Red-A-PA2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 3rd Peoples Army ,257,Red-A-PA3-F.png|Red-A-PA3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 4th Peoples Army ,258,Red-A-PA4-F.png|Red-A-PA4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 5th Peoples Army ,579,Red-A-PA5-F.png|Red-A-PA5.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 6th Peoples Army ,580,Red-A-PA6-F.png|Red-A-PA6.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Cheka 1st Corps,951,Red-Cheka-1.png|Red-Corps-Cheka1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 1st Cav Corps,1186,Red-C-Cav1.png|Red-Corps-Cav1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 2nd Cav Corps,1188,Red-C-Cav 2.png|Red-Corps-Cav2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 24th Corps,2530,Red-C-24.png|Red-Corps-24-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 25th Corps,2531,Red-C-25.png|Red-Corps-25-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 26th Corps,2532,Red-C-26.png|Red-Corps-26-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Zhukov,205,Red-L-Zhukov-F.png|Red-L-Zhukov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ghai-Khan,181,Red-L-GaiKhan-F.png|Red-L-GaiKhan.png,TofC_v2.1_r2/buildFile:PieceSlot
+Budyenny,173,Red-L-Budyenny-F.png|Red-L-Budyenny.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 14th Army,171,Red-A-14-F.png|Red-A-14.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 3rd Cav Army,175,Red-A-Cav3-F.png|Red-A-Cav3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 4th Cav Army,176,Red-A-Cav4-F.png|Red-A-Cav4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Cheka Army,178,Red-A-Cheka-F.png|Red-A-Cheka1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 1st Koniiarmia ,189,Red-A-Kon1-F.png|Red-A-Kon1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 2nd Koniiarmia ,190,Red-A-Kon2-F.png|Red-A-Kon2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Moskva Army,193,Red-A-Moskva-F.png|Red-A-Moskva.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Petrograd Army,194,Red-A-Petro-F.png|Red-A-Petro.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Ukraine 1st Army,200,Red-A-Ukr1-F.png|Red-A-Ukr1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Ukraine 2nd Army,201,Red-A-Ukr2-F.png|Red-A-Ukr2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Ukraine 3rd Army,202,Red-A-Ukr3-F.png|Red-A-Ukr3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 1st Baltic Army,581,Red-A-Balt1-F.png|Red-A-Balt1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 2nd Baltic Army,582,Red-A-Balt2-F.png|Red-A-Balt2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 1st Republic Army,586,Red-A-Repub1-F.png|Red-A-Repub1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 2nd Republic Army,587,Red-A-Repub2-F.png|Red-A-Repub2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 3rd Republic Army,588,Red-A-Repub3-F.png|Red-A-Repub3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 4th Republic Army,589,Red-A-Repub4-F.png|Red-A-Repub4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 51 Div,170,Red-C-51st.png|Red-Corps-51st-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Konii Inf Corps,183,Red-C-KonInf .png|Red-Corps-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Latvian 1st Corps,192,Red-C-Lat1.png|Red-Corps-Lat1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Latvian 2nd Corps,1032,Red-C-Lat 2.png|Red-Corps-Lat2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Latvian 3rd Corps,1033,Red-C-Lat 3.png|Red-Corps-Lat3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Steel Div,196,Red-C-Steel.png|Red-Corps-Steel-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Cheka 2nd Corps,177,Red-Cheka-2.png|Red-Corps-Cheka2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Cheka 3rd Corps,950,Red-Cheka-3.png|Red-Corps-Cheka3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 3rd Cav Corps,1189,Red-C-Cav 3.png|Red-Corps-Cav3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Konii 1st Corps,1191,Red-C-Kon Cav 1.png|Red-Corps-KON1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Konii 2nd Corps,1192,Red-C-Kon Cav 2.png|Red-Corps-KON2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Konii 3rd Corps,1193,Red-C-Kon Cav 3.png|Red-Corps-KON3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red 15th Army,259,Red-A-15-F.png|Red-A-15.png,TofC_v2.1_r2/buildFile:PieceSlot
+Mongolian Red Army,1001,Mong-A-Red1-F.png|Mong-A-Red1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Western Army,204,Red-A-West-F.png|Red-A-West.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red AF,1028,Mkr-Red-Air Unit-F.png|Mkr-Red-Air Unit.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Arm Train,1029,Mkr-Red-Arm Train-F.png|Mkr-Red-Arm Train.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Tank,1030,Mkr-Red-Armor-F.png|Mkr-Red-Armor.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Arty,1031,Mkr-Red-Arty Unit-F.png|Mkr-Red-Arty Unit.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red FE 1st Div,1035,FE Red-Corps-1-F.png|Red-C-FE1.png|Red-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red FE 2nd Div,1036,FE Red-Corps-2-F.png|Red-C-FE2.png|Red-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red FE 3rd Div,1037,FE Red-Corps-3-F.png|Red-C-FE3.png|Red-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red FE 4th Div,1038,FE Red-Corps-4-F.png|Red-C-FE4.png|Red-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red FE 5th Div,1039,FE Red-Corps-5-F.png|Red-C-FE5.png|Red-Corps-5-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red FE 6th Div,1040,FE Red-Corps-6-F.png|Red-C-FE6.png|Red-Corps-6-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Blyukher,590,Red-IL-A-Blyukher-F.png|Red-IL-A-Blyukher.png,TofC_v2.1_r2/buildFile:PieceSlot
+Mironov,591,Red-IL-A-Mironov-F.png|Red-IL-A-Mironov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red IA Far East,1176,Red-A-IA-FarEast.png|Red-IA-Army-FarEast-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red IA Kubano,1177,Red-A-IA-Kubano.png|Red-IA-Army-Kubano-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red IA South Urals,1178,Red-A-IA-SUrals.png|Red-IA-Army-SUrals-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pilsudski,1639,Pilsudski.png|Pol-L-Pilsudski-F.png|Pol-L-Pilsudski.png,TofC_v2.1_r2/buildFile:PieceSlot
+Haller,1640,Pol-L-Haller-F.png|Pol-L-Haller.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Legion Army,1641,Pol-A-Legion-F.png|Pol-A-Legion.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 1st Army,1642,Pol-A-Pol1-F.png|Pol-A-Pol1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 2nd Army,1643,Pol-A-Pol2-F.png|Pol-A-Pol2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 3rd Army,1644,Pol-A-Pol3-F.png|Pol-A-Pol3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 4th Army,1645,Pol-A-Pol4-F.png|Pol-A-Pol4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 5th Army,1646,Pol-A-Pol5-F.png|Pol-A-Pol5.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 6th Army,1647,Pol-A-Pol6-F.png|Pol-A-Pol6.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Pol-Ukr Army,1648,Pol-A-PolUkr-F.png|Pol-A-PolUkr.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 1st Cav Army,1649,Pol-A-Cav1-F.png|Pol-A-Cav1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 1st Garr Army,1650,Pol-A-Gar1-F.png|Pol-A-Gar1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 2nd Garr Army,1651,Pol-A-Gar2-F.png|Pol-A-Gar2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 1st Haller Army,1652,Pol-A-Hal1-F.png|Pol-A-Hal1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 2nd Haller Army,1653,Pol-A-Hal2-F.png|Pol-A-Hal2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 3rd Haller Army,1654,Pol-A-Hal3-F.png|Pol-A-Hal3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Haller Cav Army,1655,Pol-A-HalCav-F.png|Pol-A-HalCav.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Mtn Corps,1656,Pol-C-Mountain.png|Pol-Corps-Mountain-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Priests Corps,1657,Pol-C-Priests.png|Pol-Corps-Priests-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 1st Corps,1658,Pol-C-1.png|Pol-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 2nd Corps,1659,Pol-C-2.png|Pol-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 3rd Corps,1660,Pol-C-3.png|Pol-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 4th Corps,1661,Pol-C-4.png|Pol-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 5th Corps,1662,Pol-C-5.png|Pol-Corps-5-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 6th Corps,1663,Pol-C-6.png|Pol-Corps-6-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 7th Corps,1664,Pol-C-7.png|Pol-Corps-7-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Elite 1st Corps,1665,Pol-C-E1.png|Pol-Corps-elite1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Elite 2nd Corps,1666,Pol-C-E2.png|Pol-Corps-elite2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Elite 3rd Corps,1667,Pol-C-E3.png|Pol-Corps-elite3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 1st Cav Corps,1668,Pol-C-Cav1.png|Pol-Corps-Cav1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol 2nd Cav Corps,1669,Pol-C-Cav2.png|Pol-Corps-Cav2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Tank,1670,Mkr-Tank-Poland-F.png|Mkr-Tank-Poland.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol AF,1671,Mkr-Plane-Poland-F.png|Mkr-Plane-Poland.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pol Arty,1672,Mkr-Arty-Poland-F.png|Mkr-Arty-Poland.png,TofC_v2.1_r2/buildFile:PieceSlot
+AH 2nd Army,1673,CP-Aus-A-Aus1-F.png|CP-Aus-A-Aus1.png,TofC_v2.1_r2/buildFile:PieceSlot
+AH 1st Corps,1674,CP-AH-Corps1-F.png|CP-AH-c1.png,TofC_v2.1_r2/buildFile:PieceSlot
+AH 2nd Corps,1675,CP-AH-Corps2-F.png|CP-AH-c2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Eichhorn,1676,CP-Ge-L-Eichhorn-F.png|CP-Ge-L-Eichhorn.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 8A Army,1677,CP-Ge-A-8A-F.png|CP-Ge-A-8A.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 8B Army,1678,CP-Ge-A-8B-F.png|CP-Ge-A-8B.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 9A Army,1679,CP-Ge-A-9A-F.png|CP-Ge-A-9A.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 9B Army,1680,CP-Ge-A-9B-F.png|CP-Ge-A-9B.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 10A Army,1681,CP-Ge-A-10A-F.png|CP-Ge-A-10A.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 10B Army,1682,CP-Ge-A-10B-F.png|CP-Ge-A-10B.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge Mutiny Army,1683,CP-Ge-A-Mutiny-F.png|CP-Ge-A-Mutiny.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge Groupe Kyiv,1684,CP-Ge-A-GrpKyv-F.png|CP-Ge-A-GrpKyv.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge Shock Corps,1685,CP-GE-C-Shock.png|CP-GE-Shock-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 1st Corps,1686,CP-GE-Corps-1-F.png|CP-GE-c1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 2nd Corps,1687,CP-GE-Corps-2-F.png|CP-GE-c2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 3rd Corps,1688,CP-GE-Corps-3-F.png|CP-GE-c3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 4th Corps,1689,CP-GE-Corps-4-F.png|CP-GE-c4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ge 5th Corps,1690,CP-GE-Corps-5-F.png|CP-GE-c5.png,TofC_v2.1_r2/buildFile:PieceSlot
+Tu 1st Army,1691,CP-Tur-A-Tur1-F.png|CP-Tur-A-Tur1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Tu 1st Corps,1692,CP-TU-Corps-1-F.png|CP-TU-c1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Syrovy,1693,CL-L-Syrovy-F2.png|CL-L-Syrovy.png|Syrovy copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 1st Army,1694,CL-A-CZ1-F.png|CL-A-CZ1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 2nd Army,1695,CL-A-CZ2-F.png|CL-A-CZ2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 3rd Army,1696,CL-A-CZ3-F.png|CL-A-CZ3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 4th Army,1697,CL-A-CZ4-F.png|CL-A-CZ4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg Elite 1st Corps,1698,CL-C-Elite 1.png|CL-Corps-Elite1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg Elite 2nd Corps,1699,CL-C-Elite 2.png|CL-Corps-Elite2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 1st Corps,1700,CL-C-1.png|CL-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 2nd Corps,1701,CL-C-2.png|CL-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 3rd Corps,1702,CL-C-3.png|CL-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 4th Corps,1703,CL-C-4.png|CL-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Cz Leg 5th Corps,1704,CL-C-5.png|CL-Corps-5-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Grogoriev Army,1705,SwSd-A-Grogor-F.png|SwSd-A-Grogor.png,TofC_v2.1_r2/buildFile:PieceSlot
+Grogoriev Corps,1706,SwSd-C-Grogoriev c1.png|SwSd-Corps-Grogoriev-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+W Ukr Army,1707,SwSd-A-WU.png|SwSd-A-WU.png-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+W Galicia Corps,1708,SwSd-C-WG1.png|SwSd-Corps-WGalacia1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Bulak Army,1709,SwSd-A-Bulak-F.png|SwSd-A-Bulak.png,TofC_v2.1_r2/buildFile:PieceSlot
+Bulak Corps,1710,SwSd-C-Bulak.png|SwSd-Corps-Bulak-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Green 1st Army,1711,Grn-A-Grn1-F.png|Grn-A-Grn1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Green 2nd Army,1712,Grn-A-Grn2-F.png|Grn-A-Grn2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Green 1st Corps,1713,Grn-C-1.png|Grn-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Green 2nd Corps,1714,Grn-C-2.png|Grn-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Green 3rd Corps,1715,Grn-C-3.png|Grn-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Green 4th Corps,1716,Grn-C-4.png|Grn-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Green 5th Corps,1717,Grn-C-5.png|Grn-Corps-5-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lat 1st Army,1718,Balt-Lat-A-1-F.png|Latv-A-Latv1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lat 2nd Army,1719,Balt-Lat-A-2-F.png|Balt-Latv-A-Latv2.png|Latv-A-Latv2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lat 1st Corps,1720,Balt-Lat-C-1.png|Balt-Lat-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lat 2nd Corps,1721,Balt-Lat-C-2.png|Balt-Lat-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lith 1st Army,1722,Balt-Lith-A-1-F.png|Lith-A-Lith1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lith 2nd Army,1723,Balt-Lith-A-2-F.png|Balt-Lith-A-Lith2.png|Lith-A-Lith2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lith 1st Corps,1724,Balt-Lith-C-1.png|Balt-Lith-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lith 2nd Corps,1725,Balt-Lith-C-2.png|Balt-Lith-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Est 1st Army,1726,Balt-Est-A-1-F.png|Est-A-Est1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Est 2nd Army,1727,Balt-Est-A-2-F.png|Balt-Est-A-Est2.png|Est-A-Est2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Est 1st Corps,1728,Balt-Est-C-1.png|Balt-Est-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Est 2nd Corps,1729,Balt-Est-C-2.png|Balt-Est-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Astrakhan Army,1730,FR-A-Astrak.png|FR-Astrak-Army-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Astrakhan Corps,1731,FR-Astrak-Corps-1-F.png|Rep-Astrak-C-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Belarus Army,1732,RR-Bel-A-Bel-F.png|RR-Bel-A-Bel.png,TofC_v2.1_r2/buildFile:PieceSlot
+Belarus Corps,1733,RR-Bel-C-1.png|RR-Belarus-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Khiva Army,1734,FR-A-Khiva.png|FR-Khiva-Army-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Khiva Corps,1735,FR-Khiva-Corps-1-F.png|Rep-Khiva-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Transcauc Army,1736,FR-A-TransC.png|FR-TransCauc-Army-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Transcauc Corps,1737,FR-TransCauc-Corps-1-F.png|Rep-TransC-C-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Turk 1st Army,1738,RR-Turk-A-Turk1-F.png|RR-Turk-A-Turk1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Turk 2nd Army,1739,RR-Turk-A-Turk2-F.png|RR-Turk-A-Turk2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Turk 3rd Army,1740,RR-Turk-A-Turk3-F.png|RR-Turk-A-Turk3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Turk 4th Army,1741,RR-Turk-A-Turk4-F.png|RR-Turk-A-Turk4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Turkistan 1st Corps,1742,RR-Turk-C-1.png|RR-Turk-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Turkistan 2nd Corps,1743,RR-Turk-C-2.png|RR-Turk-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Mannerheim,1744,Fin-L-Mannerheim-F.png|Fin-L-Mannerheim.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn 1st Army,1745,Fin-A-Fin1-F.png|Fin-A-Fin1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn 2nd Army,1746,Fin-A-Fin2-F.png|Fin-A-Fin2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn 3rd Army,1747,Fin-A-Fin3-F.png|Fin-A-Fin3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn 4th Army,1748,Fin-A-Fin4-F.png|Fin-A-Fin4.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn 1st Corps,1749,Fin-C-1.png|Fin-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn 2nd Corps,1750,Fin-C-2.png|Fin-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn 3rd Corps,1751,Fin-C-3.png|Fin-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn 4th Corps,1752,Fin-C-4.png|Fin-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn Tank,1753,Mkr-Tank-Finland-F.png|Mkr-Tank-Finland.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finn Plane,1754,Mkr-Plane-Finland-F.png|Mkr-Plane-Finland.png,TofC_v2.1_r2/buildFile:PieceSlot
+Petliura,1755,Ukr-L-Petlura-F.png|Ukr-L-Petlura.png,TofC_v2.1_r2/buildFile:PieceSlot
+Archduke,1756,Ukr-L-Archduke-F.png|Ukr-L-Archduke.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Sich 1st Army,1757,Ukr-A-Sich1-F.png|Ukr-A-Sich1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Republic Army,1758,Ukr-A-Repub-F.png|Ukr-A-Repub.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Pavlnko Army,1759,Ukr-A-Pavel-F.png|Ukr-A-Pavlnk.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Intervention Army,1760,Ukr-A-Interv-F.png|Ukr-A-Interv.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Peas 1st Army,1761,Ukr-A-Peas1-F.png|Ukr-A-Peas1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Peas 2nd Army,1762,Ukr-A-Peas2-F.png|Ukr-A-Peas2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Peas 3rd Army,1763,Ukr-A-Peas3-F.png|Ukr-A-Peas3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Patrt 1st Army,1764,Ukr-A-Patr1-F.png|Ukr-A-Patr1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr Patrt 2nd Army,1765,Ukr-A-Patr2-F.png|Ukr-A-Patr2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr 1st Corps,1766,Ukr-C-1.png|Ukr-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr 2nd Corps,1767,Ukr-C-2.png|Ukr-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr 3rd Corps,1768,Ukr-C-3.png|Ukr-Corps-3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr 4th Corps,1769,Ukr-C-4.png|Ukr-Corps-4-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr 5th Corps,1770,Ukr-C-5.png|Ukr-Corps-5-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukr 6th Corps,1771,Ukr-C-6.png|Ukr-Corps-6-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pavlenko,1772,WUkr-L-Pavlenko.png|WUkr-L-Pavlenko_F.png,TofC_v2.1_r2/buildFile:PieceSlot
+WUkr 1st Army,1773,WUkr-A-WUkr1-F.png|WUkr-A-WUkr1.png,TofC_v2.1_r2/buildFile:PieceSlot
+WUkr 2nd Army,1774,WUkr-A-WUkr2-F.png|WUkr-A-WUkr2.png,TofC_v2.1_r2/buildFile:PieceSlot
+WUkr 3rd Army,1775,WUkr-A-WUkr3-F.png|WUkr-A-WUkr3.png,TofC_v2.1_r2/buildFile:PieceSlot
+WUkr 1st Corps,1776,Ukr-C-1.png|Ukr-Corps-1-F.png|WUkr-C-1.png|WUkr-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+WUkr 2nd Corps,1777,Ukr-C-2.png|Ukr-Corps-2-F.png|WUkr-C-2.png|WUkr-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+WUkr AF,1778,Mkr-Plane-WUkr-F.png|Mkr-Plane-WUkr.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno,1779,Mak-L-Mak-F.png|Mak-L-Mak.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno 1st Army,1780,Mak-A-Mak1-F.png|Mak-A-Mak1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno 2nd Army,1781,Mak-A-Mak2-F.png|Mak-A-Mak2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno 3rd Army,1782,Mak-A-Mak3-F.png|Mak-A-Mak3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno Elite Corps,1783,Mak-C-e1.png|Makhno-Corps-E1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno Black Guards,1784,Grn-Corps-BlkGds-F.png|Mak-C-Black Guards.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno 1st Corps,1785,Mak-C-1.png|Makhno-Corps-1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno 2nd Corps,1786,Mak-C-2.png|Makhno-Corps-2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Graves,1787,WP-US-L-Graves-F.png|WP-US-L-Graves.png,TofC_v2.1_r2/buildFile:PieceSlot
+US AET 1st Army,1788,WP-US-A-AEF1.png|WP-USA-Army-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+US PB 1st Corps,1789,WP-USA-C-1.png|WP-USA-Corps-PB1-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+US PB 2nd Corps,1790,WP-USA-C-2.png|WP-USA-Corps-PB2-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+US PB 3rd Corps,1791,WP-USA-C-3.png|WP-USA-Corps-PB3-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ironside,1792,WP-Brit-L-Ironside-F.png|WP-Brit-L-Ironside.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br RBEF 1st Army,1793,WP-Brit-A-RBEF1-F.png|WP-Brit-A-RBEF1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br RBEF 2nd Army,1794,WP-Brit-A-RBEF2-F.png|WP-Brit-A-RBEF2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br Serbo-Brit Legion,1795,WP-Brit-A-SBL-F.png|WP-Brit-A-SBL.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br NRRF Army,1796,WP-Brit-A-NRRF-F.png|WP-Brit-A-NRRF.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br Arkhangel Corps,1797,WP-Brit-C-Arkhangelsk.png|WP-Brit-Corps-Arkh-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br Common Corps,1798,WP-Brit-C-Commonwealth.png|WP-Brit-Corps-Comm-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br Murmansk Corps,1799,WP-Brit-C-Murmansk.png|WP-Brit-Corps-Murm-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br RBEF Res Corps,1800,WP-Brit-C-RBEF R1.png|WP-Brit-Corps-RBEF RES-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Br Slavo-Brit Corps,1801,WP-Brit-C-Slavo-Brit.png|WP-Brit-Corps-Slavo-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Brit Tank,1802,Mkr-Tank-Brit-F.png|Mkr-Tank-Brit.png,TofC_v2.1_r2/buildFile:PieceSlot
+Brit Plane,1803,Mkr-Plane-Brit-F.png|Mkr-Plane-Brit.png,TofC_v2.1_r2/buildFile:PieceSlot
+d'Anselme,1804,WP-Fra-L-Anselme-F.png|WP-Fra-L-Anselme.png,TofC_v2.1_r2/buildFile:PieceSlot
+Fr 1st Army,1805,WP-Fra-A-Fra1-F.png|WP-Fra-A-Fra1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Fr 2nd Army,1806,WP-Fra-A-Fra2-F.png|WP-Fra-A-Fra2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Fr 1st Corps,1807,Fr-Corps-1-F.png|Fra-C-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Fr 2nd Corps,1808,Fr-Corps-2-F.png|Fra-C-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Serbian 1st Army,1809,Balk-Serb-A-Serb1-F.png|Balk-Serb-A-Serb1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Greek 1st Army,1810,Balk-Grk-A-Grk1-F.png|Balk-Grk-A-Grk1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Jap EF 1st Army,1812,Jap-A-EF1-F.png|Jap-A-EF1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Jap EF 2nd Army,1813,Jap-A-EF2-F.png|Jap-A-EF2.png,TofC_v2.1_r2/buildFile:PieceSlot
+Jap EF 3rd Army,1814,Jap-A-EF3-F.png|Jap-A-EF3.png,TofC_v2.1_r2/buildFile:PieceSlot
+Kappel,1815,SR-L-Kappel-F.png|SR-L-Kappel.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR Ku1 Army,1816,SR-A-KU1-White-F.png|SR-A-KU1-White.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR Ku2 Army,1817,SR-A-KU2-Red.png|SR-A-KU2-White.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR URR Army,1818,SR-A-URR-Red.png|SR-A-URR-White.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR 1st Corps,1819,SR-C-1-W.png|SR-C-1.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR 2nd Corps,1820,SR-C-2-W.png|SR-C-2.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR 3rd Corps,1821,SR-C-3-W.png|SR-C-3.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR 4th Corps,1822,SR-C-4-W.png|SR-C-4.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR Cav 1 Corps,1823,SR-C-Cav 1-W.png|SR-C-Cav 1.png,TofC_v2.1_r2/buildFile:PieceSlot
+SR Bakhir Corps,1824,SR-C-Bakhir-W.png|SR-C-Bakhir.png,TofC_v2.1_r2/buildFile:PieceSlot
+IGSR Train,1825,Mkr-IGSR copy.png|Mkr-IGSR-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+Round,2270,Mkr-Red-Round.png|Mkr-White-Round.png,TofC_v2.1_r2/buildFile:PieceSlot
+Turn,2286,Mkr-Turn copy.png|Mkr-Weather.png,TofC_v2.1_r2/buildFile:PieceSlot
+Control,2540,Mkr-Contrl-Red.png|Mkr-Contrl-White copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+Move/Fight,2541,Mkr-Combat.png|Mkr-Move copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red VCx1,2272,Mkr-VC-Red-x1 copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red VCx10,2273,Mkr-VC-Red-x10.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red REPs,2275,Mkr-Red-Reps.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red SR,2536,Mkr-Red-SR.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Fact x1,2537,Mkr-Red-Factx1.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red Fact x10,2538,Mkr-Red-Factx10.png,TofC_v2.1_r2/buildFile:PieceSlot
+White VPx1,2276,Mkr-VP-Redx1.png|Mkr-VP-White-x1 copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+White VPx10,2277,Mkr-VP-Redx10.png|Mkr-VP-White-x10 copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+White VCx1,2280,Mkr-White-VCx1.png,TofC_v2.1_r2/buildFile:PieceSlot
+White VCx10,2281,Mkr-White-VCx10.png,TofC_v2.1_r2/buildFile:PieceSlot
+White Fact x1,2549,Mkr-White-Factx1.png,TofC_v2.1_r2/buildFile:PieceSlot
+White Fact x10,2550,Mkr-White-Factx10.png,TofC_v2.1_r2/buildFile:PieceSlot
+White SR,2539,Mkr-White-SR.png,TofC_v2.1_r2/buildFile:PieceSlot
+White REPs,2283,Mkr-White-Reps.png,TofC_v2.1_r2/buildFile:PieceSlot
+PIT Ukraine,2542,Mkr-White-PIT-Ukr-F.png|Mkr-White-PIT-Ukr.png,TofC_v2.1_r2/buildFile:PieceSlot
+PIT Soc Rev,2543,Mkr-White-PIT-SR.png|Mkr-White-PIT-Ukr-F.png,TofC_v2.1_r2/buildFile:PieceSlot
+PIT Poland,2544,Mkr-White-PIT-Poland-F.png|Mkr-White-PIT-Poland.png,TofC_v2.1_r2/buildFile:PieceSlot
+PIT Japan,2545,Mkr-White-PIT-Jap-F.png|Mkr-White-PIT-Jap.png,TofC_v2.1_r2/buildFile:PieceSlot
+3 IPs,2588,Mkr-2IP-Red.png|Mkr-2IP-White.png|Mkr-3IP-Red.png|Mkr-3IP-White.png,TofC_v2.1_r2/buildFile:PieceSlot
+2 IPs,2589,Mkr-2IP-Red.png|Mkr-2IP-White.png|Mkr-3IP-Red.png|Mkr-3IP-White.png,TofC_v2.1_r2/buildFile:PieceSlot
+OOS,2591,Mkr-OOS-Red.png|Mkr-OOS-White.png,TofC_v2.1_r2/buildFile:PieceSlot
+No Act,2592,Mkr-No Act-Red.png|Mkr-No Act-White.png,TofC_v2.1_r2/buildFile:PieceSlot
+VC Control,2956,Mkr-VC-Neutral copy.png|Mkr-VC-Red copy.png|Mkr-VC-White copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+RC Control,2973,Mkr-RC-Neutral copy.png|Mkr-RC-Red copy.png|Mkr-RC-White copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+Red VC,3005,Mkr-VC-Red copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+White VC,3006,Mkr-VC-White copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+Neutral VC,3007,Mkr-VC-Neutral copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+"No VC, -4VP",3152,Mkr-InFight-White copy.png|Mkr-InFight-White-NoVC-4VP.png,TofC_v2.1_r2/buildFile:PieceSlot
+Astrakhan,2292,Mkr-Pol-Astrak-F.png|Mkr-Pol-Astrak.png,TofC_v2.1_r2/buildFile:PieceSlot
+Belarus,2293,Mkr-Pol-Belarus-.png|Mkr-Pol-belarus.png,TofC_v2.1_r2/buildFile:PieceSlot
+Britain,2294,Mkr-Pol-Britain-F.png|Mkr-Pol-Britain.png,TofC_v2.1_r2/buildFile:PieceSlot
+Central Powers,2295,Mkr-Pol-CP-F.png|Mkr-Pol-CP.png,TofC_v2.1_r2/buildFile:PieceSlot
+Czech Legion,2296,Mkr-Pol-CzLeg-F.png|Mkr-Pol-CzLeg.png,TofC_v2.1_r2/buildFile:PieceSlot
+Estonia,2297,Mkr-Pol-Estonia-F.png|Mkr-Pol-Estonia.png,TofC_v2.1_r2/buildFile:PieceSlot
+Finland,2298,Mkr-Pol-Finland-F.png|Mkr-Pol-Finland.png,TofC_v2.1_r2/buildFile:PieceSlot
+France,2299,Mkr-Pol-France-F.png|Mkr-Pol-France.png,TofC_v2.1_r2/buildFile:PieceSlot
+Khiva,2300,Mkr-Pol-Khiva-F.png|Mkr-Pol-Khiva.png,TofC_v2.1_r2/buildFile:PieceSlot
+Latvia,2301,Mkr-Pol-Latvia-F.png|Mkr-Pol-Latvia.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lithuania,2302,Mkr-Pol-Lithuania-F.png|Mkr-Pol-Lithuania.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno,2303,Mkr-Pol-Makhno-F.png|Mkr-Pol-Makhno.png,TofC_v2.1_r2/buildFile:PieceSlot
+Poland,2304,Mkr-Pol-Poland-F.png|Mkr-Pol-Poland.png,TofC_v2.1_r2/buildFile:PieceSlot
+Transcaucasus,2305,Mkr-Pol-TransCauc-F.png|Mkr-Pol-TransCauc.png,TofC_v2.1_r2/buildFile:PieceSlot
+Turkistan,2306,Mkr-Pol-Turk-F.png|Mkr-Pol-Turk.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ukraine,2307,Mkr-Pol-Ukraine-F.png|Mkr-Pol-Ukraine.png,TofC_v2.1_r2/buildFile:PieceSlot
+USA,2308,Mkr-Pol-USA-F.png|Mkr-Pol-USA.png,TofC_v2.1_r2/buildFile:PieceSlot
+West Ukraine,2309,Mkr-Pol-WUkr-F.png|Mkr-Pol-WUkr.png,TofC_v2.1_r2/buildFile:PieceSlot
+Antonov,2832,LC-Red-Antonov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Blyukher,2833,LC-Red-Blyukher.png,TofC_v2.1_r2/buildFile:PieceSlot
+Brusilov,2834,LC-Red-Brusilov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Budyenny,2836,LC-Red-Budyenny.png,TofC_v2.1_r2/buildFile:PieceSlot
+Egorov,2837,LC-Red-Egorov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Frunze,2838,LC-Red-Frunze.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ghai-Khan,2881,LC-Red-GaiKhan.png,TofC_v2.1_r2/buildFile:PieceSlot
+Lenin,2882,LC-Red-Lenin.png,TofC_v2.1_r2/buildFile:PieceSlot
+Mironov,2883,LC-Red-Mironov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Stalin,2884,LC-Red-Satlin.png,TofC_v2.1_r2/buildFile:PieceSlot
+Zhukov,2885,LC-Red-Stalin.png,TofC_v2.1_r2/buildFile:PieceSlot
+Trotsky,2886,LC-Red-Trotsky.png,TofC_v2.1_r2/buildFile:PieceSlot
+Tukhachevsky,2887,LC-Red-Tuhkachevsky.png,TofC_v2.1_r2/buildFile:PieceSlot
+Vatzetis,2888,LC-Red-Vatzetis.png,TofC_v2.1_r2/buildFile:PieceSlot
+Voroshilov,2889,LC-Red-Voroshilov.png,TofC_v2.1_r2/buildFile:PieceSlot
+d'Anselme,2890,LC-Brn-Anselme.png,TofC_v2.1_r2/buildFile:PieceSlot
+Eichhorn,2891,LC-Brn-Eichhorn.png,TofC_v2.1_r2/buildFile:PieceSlot
+Graves,2892,LC-Brn-Graves.png,TofC_v2.1_r2/buildFile:PieceSlot
+Haller,2893,LC-Brn-Haller.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ironside,2894,LC-Brn-Ironside.png,TofC_v2.1_r2/buildFile:PieceSlot
+Kappel,2895,LC-Brn-Kappel.png,TofC_v2.1_r2/buildFile:PieceSlot
+Makhno,2896,LC-Brn-Makhno.png,TofC_v2.1_r2/buildFile:PieceSlot
+Mannerheim,2897,LC-Brn-Mannerheim.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pavlenko,2898,LC-Brn-Pavlenko.png,TofC_v2.1_r2/buildFile:PieceSlot
+Petliura,2899,LC-Brn-Petliura.png,TofC_v2.1_r2/buildFile:PieceSlot
+Pilsudski,2900,LC-Brn-Pilsudski.png|Pilsudski.png,TofC_v2.1_r2/buildFile:PieceSlot
+Syrovy,2901,LC-Brn-Syrovy.png,TofC_v2.1_r2/buildFile:PieceSlot
+von der Goltz,2902,LC-Brn-vdGoltz.png,TofC_v2.1_r2/buildFile:PieceSlot
+Archduke Wilhelm,2934,LC-Brn-Archduke.png,TofC_v2.1_r2/buildFile:PieceSlot
+Yudenich,2905,LC-Wh-Yudenich.png,TofC_v2.1_r2/buildFile:PieceSlot
+Wrangel,2935,LC-Wh-Wrangel.png,TofC_v2.1_r2/buildFile:PieceSlot
+Tsar,2936,LC-Wh-Tsar.png,TofC_v2.1_r2/buildFile:PieceSlot
+Tokmakav,2937,LC-Wh-Tokmakov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Ivano-Reenov,2938,LC-Wh-Reenov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Mai-Maevsky,2939,LC-Wh-MMaevski.png,TofC_v2.1_r2/buildFile:PieceSlot
+Krasnov,2940,LC-Wh-Krasnov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Koshelev,2941,LC-Wh-Koshelev.png,TofC_v2.1_r2/buildFile:PieceSlot
+Kolchak,2942,LC-Wh-Kolchak.png,TofC_v2.1_r2/buildFile:PieceSlot
+Khanzin,2943,LC-Wh-Khanzin.png,TofC_v2.1_r2/buildFile:PieceSlot
+Gadja,2944,LC-Wh-Gadja.png,TofC_v2.1_r2/buildFile:PieceSlot
+Dutov,2945,LC-Wh-Dutov.png,TofC_v2.1_r2/buildFile:PieceSlot
+Denikin,2946,LC-Wh-Denikin.png,TofC_v2.1_r2/buildFile:PieceSlot
+Bogayevsky,2947,LC-Wh-Bogo.png,TofC_v2.1_r2/buildFile:PieceSlot
+Belsky,2948,LC-Wh-Belsky.png,TofC_v2.1_r2/buildFile:PieceSlot
+Archduke Wilhelm,2949,LC-Wh-Archduke.png,TofC_v2.1_r2/buildFile:PieceSlot
+WhiteRC,3142,,TofC_v2.1_r2/buildFile:PieceSlot
+RedRC,3143,,TofC_v2.1_r2/buildFile:PieceSlot
+RedVC,3119,,TofC_v2.1_r2/buildFile:PieceSlot
+WhiteVC,3117,,TofC_v2.1_r2/buildFile:PieceSlot
+VCHotspot,2991,Mkr-VC-Neutral copy.png|Mkr-VC-Red copy.png|Mkr-VC-White copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+RCHotspot,3121,Mkr-RC-Neutral copy.png|Mkr-RC-Red copy.png|Mkr-RC-White copy.png,TofC_v2.1_r2/buildFile:PieceSlot
+WhiteVPs,3154,white v2 card back3.png,TofC_v2.1_r2/buildFile:PieceSlot
+RedVPs,3155,red v2 card back3.png,TofC_v2.1_r2/buildFile:PieceSlot
+WhiteRepls,3156,white repls.png,TofC_v2.1_r2/buildFile:PieceSlot
+RedRepls,3157,red repls.png,TofC_v2.1_r2/buildFile:PieceSlot
+Zero Counters,3160,Remove CM Icon.png,TofC_v2.1_r2/buildFile:PieceSlot
+3LineMrkr,3158,100 yellow box.jpg,TofC_v2.1_r2/buildFile:PieceSlot

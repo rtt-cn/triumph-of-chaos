@@ -1,0 +1,111 @@
+# code|effect kind|primary target|choice|d6|minimum quantity|predicted event effect
+R01|place_unit|People's Army 1|armies|1|1|Choose People's Armies 1 and 2 rather than the Ukraine FCM branch; R24 cannot be next event.
+R02|place_unit|People's Army 3|armies|1|1|Choose People's Armies 3 and 4; FAQ replaces the alternative Poland FCM die table and bars R44 next event.
+R03|place_unit|People's Army 5|armies|1|1|Choose People's Armies 5 and 6 rather than separate Baltic FCM rolls; R20 cannot be next event.
+R04|switch_side|enemy army||1|1|One adjacent eligible enemy army becomes Switch Side army and corps; exclude FAQ protected factions.
+R05|shift_pit|Socialist Revolutionaries||1|1|Roll to shift Soc Rev involvement; on 1 move one box right.
+R06|place_green|selected region||1|4|Place four Greens in the chosen region on a roll of 1.
+R07|place_unit|Cavalry corps 1||1|1|Place RED cavalry corps 1 and 2 and South Urals insurrection army; roll for insurrection leader.
+R08|repair_unit|fully supplied unit||1|2|Immediately flip two fully supplied units to full.
+R09|shift_pit|Socialist Revolutionaries||1|1|Move Soc Rev involvement right; trigger CP withdrawal at turn end and roll FCM/IP/RS effects.
+R10|shift_reinforcement_track|RED||1|1|FAQ changes printed WHITE track to RED 1R; place Army 13 and roll Soc Rev, add Trotsky IF chit.
+R11|shift_reinforcement_track|RED||1|1|FAQ changes printed WHITE track to RED 1R; place Army 16 and roll Soc Rev, add Stalin IF chit.
+R12|start_in_fighting|WHITE||1|1|WHITE in-fighting begins next turn and RED takes one activation.
+R13|place_unit|CHEKA corps 1||1|1|Place RED corps 24-26, CHEKA corps 1 and leaders; shift Soc Rev and add No Effect IF chit.
+R14|place_partisan|RED Far East||1|3|Choose die branch: place three RED Far East partisans on 1, or instead activate three Far East spaces.
+R15|permit_fcm_control|West Ukraine||1|1|West Ukraine, Astrakhan and Transcaucasia FCMs may move to RED control in Political Phase; take one activation.
+R16|place_unit|Konarmiia Army 1||1|1|Place Konarmiia Army 1, corps 1, 51st Division and Budyenny.
+R17|place_unit|Konarmiia Army 2||1|1|Place Konarmiia Army 2, infantry brigade and cavalry corps 2 and 3.
+R18|place_unit|Cavalry Army 3||1|1|After R7 place Cavalry Armies 3 and 4, Cavalry corps 3 and Ghai-Khan.
+R19|force_attack|WHITE||1|1|WHITE discards a card, then must attack from two marked spaces on die 1-2; RED receives two activations.
+R20|place_unit|Zhukov||1|1|After R3 place Zhukov, Steel Division and eligible Baltic armies; allow Finland FCM political control.
+R21|place_unit|Republic Army||1|1|Place one Republic Army per RED-controlled republic and one extra if Ukraine is RED.
+R22|place_unit|CHEKA RES||1|1|After R13 place CHEKA RES, 14th Army and CHEKA corps 2/3; peasant revolt uses corrected §13.3.
+R23|place_insurrection|Kuban army||1|1|Place Kuban insurrection army in Kuban and roll for RED insurrection leader.
+R24|place_unit|RED Ukraine Army 1|armies|1|1|After R1's Ukraine branch and RED Ukraine control place three Ukraine armies, or choose political FCM/PIT shifts.
+R25|change_control|von der Goltz forces||1|1|After R9 flip in-play VDG forces Green; if absent roll for Green placement.
+R26|discard_random|WHITE hand||1|1|Roll 1-3 to discard one random WHITE action card; other rolls reveal or add IF draw.
+R27|place_unit|Moskva Army||1|1|Place Moskva and Petrograd armies; RED may place armies within three spaces of either city.
+R28|place_unit|Turkistan Army 3||1|1|If Turkistan is RED-controlled place Turkistan Armies 3 and 4.
+R29|switch_side|enemy army||1|1|Switch an adjacent eligible enemy army; FAQ protected faction exclusions apply.
+R30|force_attack|WHITE||1|1|After WHITE random discard force attack from two marked spaces on die 1-2; exclude uncontrolled Czech/Soc Rev.
+R31|grant_activation|RED||1|4|Activate up to four adjacent spaces with +1 combat modifier; repair one attacker after combat.
+R32|grant_activation|RED||1|5|Take five activations, pay one RS at Action Phase end, +1 combat modifier and repair one attacker.
+R33|grant_activation|RED||1|5|Take five activations, pay two RS at Action Phase end, +2 combat modifier and repair two attackers.
+R34|restrict_activation|Major Powers||1|1|Major Power spaces cannot be activated without FAQ 1-2 WHITE exception; -1 withdrawal and W31 bonus nullified.
+R35|flip_green|Far East WHITE unit|partisans|1|3|Choose roll branch to flip three Far East WHITE units Green, or roll for Ungern to go Green.
+R36|enter_war|Japan||1|1|Japan enters war under Rulebook §§13.41 and 15.27.
+R37|gain_special_asset|RED||1|1|Roll asset multiplier and multiply by RED-controlled WHITE home-region VCs, capped at nine.
+R38|restrict_activation|Major Powers||1|1|If W38 unplayed, block Major Power activation subject to FAQ exception and remove WHITE Western Allies RS bonus.
+R39|end_in_fighting|WHITE||1|1|Despite title mentioning RED, printed effect attempts to end WHITE in-fighting; activation count uses relative VCs.
+R40|restrict_activation|WHITE factions||1|1|WHITE factions cannot activate outside home region, Major Powers cannot activate subject to FAQ exception, no faction RS.
+R41|place_green|selected region||1|4|Place four Greens on die 1; possible Far East WHITE conversion if Bermondt in play.
+R42|open_region|Southeast| |1|1|RED armies may enter Southeast and place a RED Turkistan army if Turkistan is RED-controlled.
+R43|gain_ip|RED republics||1|2|Roll separately for each republic: die 1-2 grants two RED IPs; add IF draw next turn.
+R44|shift_fcm|Poland||1|-1|After Polish option and while Poland is not WHITE-controlled shift Polish FCM 1L and Ukraine FCM 1R.
+R45|modify_leader_rating|WHITE||1|-1|Reduce all WHITE leader ratings by one for this turn and take one RED activation.
+R46|place_unit|Army 15||1|1|Place Army 15 and RED Far East Army in eligible eastern VC; roll for insurrection leader.
+R47|place_unit|Western Army||1|1|Place Western Army and receive a die-roll number of replacement steps, maximum five.
+R48|place_unit|RED Mongolian Army||1|1|Place RED Mongolian Army, allow WHITE Chinese Army and roll additional Far East partisans.
+R49|repair_special_asset|RED||1|1|Repair assets equal to RED-controlled republic count plus one.
+R50|repair_unit|fully supplied unit||1|2|Repair two supplied units and activate two different spaces.
+R51|damage_unit|adjacent WHITE stack||1|1|On die 1-3 every unit in one adjacent enemy space loses a step, with elite DRM.
+R52|damage_unit|adjacent WHITE stack||1|1|Typhoid damages adjacent enemy space on low roll and may chain to another adjacent space.
+R53|block_replacements|WHITE||1|1|WHITE cannot spend RS on replacements this turn; RED activation count comes from die with IF DRM.
+R54|political_bid|RED bluff||1|1|Bluff may be used only in Political Phase and bids card value one.
+R55|political_bid|RED influence||1|1|Influence may be used only in Political Phase; die 1-3 gives base card value one plus printed DRMs.
+W01|place_unit|Siberian Army 3||1|1|Kolchak coup places Siberian units and Kolchak, flips armies, changes IF and Allies; FAQ adds Allied RS and deletes printed left shift.
+W02|shift_pit|Socialist Revolutionaries||1|1|Siberian Autonomy shifts Soc Rev right, places Siberian Cossacks, rolls Far East partisan Green and adds SIB IF chit.
+W03|shift_reinforcement_track|WHITE||1|1|Improved Training shifts WHITE reinforcement track one right.
+W04|shift_fcm|Finland|finland|1|1|Choose Finland branch to shift FCM right and allow WHITE political control; Czech branch locks Czech FCM instead.
+W05|shift_fcm|Ukraine|kyiv|1|1|Choose Kyiv branch to shift Ukraine FCM right and allow WHITE political control; Cossack branch places units.
+W06|shift_pit|Socialist Revolutionaries||1|-1|Roll 1 to shift Soc Rev one left; FAQ deletes the printed W2 +1 DRM.
+W07|shift_fcm|Estonia|yudenich|1|1|Yudenich branch shifts Estonia right; VDG branch shifts Lithuania left; Central Powers influence/neutral satisfies FAQ VDG gate.
+W08|permit_activation|Western Allies||1|1|Foreign Intervention lets WHITE activate Western Allies and locks Allied FCMs; modifies withdrawal and RS/IP/IF.
+W09|shift_reinforcement_track|WHITE||1|1|Improved Training shifts WHITE reinforcement track one right.
+W10|permit_fcm_control|West Ukraine||1|1|West Ukraine, Astrakhan and Transcaucasia FCMs may move to WHITE control; take two activations.
+W11|place_unit|Wrangel||1|1|If one listed southern city is WHITE-controlled place Wrangel; with two place VOL Army 4; all three add three RS.
+W12|repair_unit|fully supplied unit||1|2|Immediately flip two fully supplied WHITE units to full.
+W13|place_green|selected region||1|4|Roll 1 to place four Greens; cannot use VC or occupied spaces.
+W14|start_in_fighting|RED||1|1|RED in-fighting begins next turn; WHITE activations depend on relative VC count.
+W15|switch_side|enemy army||1|1|Switch an adjacent eligible RED army; FAQ protected faction exclusions apply.
+W16|place_unit|Khanzhin||1|1|With Britain and USA under WHITE control place Khanzhin, Urals Army and West Army.
+W17|shift_fcm|Ukraine|kyiv|1|1|Choose Kyiv branch to shift Ukraine FCM right and PIT, or Cossack branch to place cavalry.
+W18|place_unit|VOL Cavalry Army 2||1|1|Place VOL Cavalry Army 2 and AFSR Cavalry Corps 2.
+W19|place_unit|Shock Division||1|1|Place Shock Division, Mai-Maevski and Shkuro Wolves cavalry corps.
+W20|place_insurrection|Izhevsk Army||1|1|Buntarstvo 1 roll 1 places Izhevsk insurrection army at 635 or 636.
+W21|place_unit|Siberian Army 4||1|1|After W1 place Siberian Army 4, shift Soc Rev/Japanese tracks and add SIB COS IF chit.
+W22|place_unit|Siberian Cossack Oren Army 2||1|1|After W2 place Oren Armies 2 and 3; W1 precludes this event.
+W23|place_insurrection|Prometheus 1||1|1|Buntarstvo 2 roll 1-5 places Prometheus 1 at 705 with IF/VC modifiers; printed §16.3 means §13.3.
+W24|place_unit|Finnish Army 3||1|1|FAQ gate is R34 unplayed and Kolchak absent, no W4 gate; place Finnish 3/4 and special assets, enable Finland control.
+W25|place_partisan|WHITE Far East||1|3|Far East Recruitment roll 1-2 places three WHITE Far East partisans; the FAQ's W25 forced-attack reference appears misnumbered.
+W26|force_attack|RED||1|1|RED random discard then forced attack from marked spaces; inferred target of FAQ's misnumbered W25 restriction.
+W27|place_unit|NW Army 1||1|1|After W7 and Britain control place NW Armies 1/2, corps 1/2 and Yudenich via Baltic Sea.
+W28|place_unit|NREF Army||1|1|After W8 and Britain control place NREF/SBL armies, Ironside and air/tank assets; enables W38.
+W29|place_unit|VDG Army 1||1|1|After W7 or R9 place VDG armies 1/2, leader and corps 1/2; FAQ removes nonexistent elite unit.
+W30|gain_special_asset|WHITE||1|1|Roll asset multiplier times WHITE-controlled Allied Major Powers, capped at nine and tied to controlled ports.
+W31|resource_bonus|WHITE Allied RS||1|1|After W1 or W8 grant one extra RS per phase per WHITE-controlled Britain and USA; R34 negates.
+W32|grant_activation|WHITE||1|5|Take five activations, pay one RS at Action Phase end, +1 combat modifier and repair one attacker.
+W33|grant_activation|WHITE||1|5|Take five activations, pay two RS at Action Phase end, +2 combat modifier and repair two attackers.
+W34|open_border|Finland-Russia||1|1|After W24, WHITE Finland control and R34 unplayed open border and roll WHITE IPs for Baltic countries.
+W35|discard_random|RED hand||1|1|Roll 1-3 to discard one random RED action card; other rolls reveal hand or add IF draw.
+W36|enter_war|Japan||1|1|Japan enters war under Rulebook §§13.41 and 15.27.
+W37|place_unit|Estonia 2nd Army||1|1|After W27 and Britain control place second armies in each WHITE-controlled Baltic faction.
+W38|place_unit|RBEF Army 1||1|1|FAQ gates W28, Britain, Astrakhan or Transcaucasia, WHITE VC lead and R38 unplayed; place RBEF forces and assets.
+W39|end_in_fighting|WHITE||1|1|Possible end of WHITE in-fighting; activations depend on relative VCs.
+W40|switch_side|enemy army||1|1|Switch an adjacent eligible enemy army; FAQ protected faction exclusions apply.
+W41|change_control|Makhno forces||1|1|Roll 1-3 to make Makhno WHITE for this Action Phase; 4-5 Green; blocked in last two rounds.
+W42|open_region|Southeast||1|1|WHITE armies may enter Southeast and WHITE takes two activations.
+W43|grant_activation|WHITE||1|2|With Britain or France control take two activations and optionally shift Polish involvement; enables W45.
+W44|shift_fcm|Poland||1|1|Shift Polish FCM 1R and Ukraine FCM 1L; move Polish involvement one box.
+W45|place_unit|Haller Army 1||1|1|After W43 place Haller, three armies, cavalry and Polish assets; FAQ deletes Polish Levy roll.
+W46|trigger_peace|Soviet-Polish||1|1|If Polish units occupy two outside VCs trigger recurring Logistics Phase peace rolls.
+W47|modify_leader_rating|RED|rating|3|-1|Die 3-5 reduces RED leader ratings by one; die 1-2 triggers accusations, 6 both.
+W48|place_insurrection|Kronstadt Army 1||1|1|Buntarstvo 3 roll 1-2 places Kronstadt Army 1, 3-4 Army 2, 5-6 both.
+W49|block_replacements|RED||1|1|RED cannot spend RS on replacements this turn; WHITE activation count uses die and IF DRM.
+W50|repair_unit|fully supplied unit||1|2|Repair two supplied units and activate two different spaces.
+W51|place_insurrection|Ungern Army||1|1|Buntarstvo 4 roll 1-3 places Ungern Army at West Manchuria; higher rolls add partisans.
+W52|place_insurrection|Antonov Army 1||1|1|Buntarstvo 5 roll 1-2 places Antonov Army 1; higher rolls place Army 2 or both with Tokmakov.
+W53|repair_special_asset|WHITE||1|1|Repair assets equal to half of WHITE-controlled ports rounded up, matched to ports in their areas.
+W54|political_bid|WHITE bluff||1|1|Bluff may be used only in Political Phase and bids card value one.
+W55|political_bid|WHITE influence||1|1|Influence may be used only in Political Phase; die 1-3 gives base card value one plus printed DRMs.

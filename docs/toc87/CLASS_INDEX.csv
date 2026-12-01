@@ -1,0 +1,319 @@
+class,parent,group,responsibility,confidence
+a,Button,界面,通用按钮与点击回调,高
+a0,-,战斗,战斗流程控制：奇袭、火力、损失、反击、撤退、推进,高
+a1,a0,战斗,a0 的战斗结算与结果展示变体,中
+a2,a0,战斗,a0 的特殊/同地战斗与撤退变体,中
+a3,-,状态,派系替补步数等数值轨道标记,高
+a4,-,行动牌,行动牌基类：牌值、年份、牌堆状态与事件接口,高
+a5,a4,行动牌,旧版RED AC #10《Blustering in the Baltics》的卡面数据与事件处理,高
+a6,a4,行动牌,旧版RED AC #11《RED Army Reorganizes》的卡面数据与事件处理,高
+a7,a4,行动牌,旧版RED AC #12《WHITE In-Fighting》的卡面数据与事件处理,高
+a8,a4,行动牌,旧版RED AC #13《Fear of Teutonic Expansion》的卡面数据与事件处理,高
+a9,a4,行动牌,旧版RED AC #14《Diplomatic Posturing with Republics》的卡面数据与事件处理,高
+a_,a4,行动牌,旧版RED AC #15《WHITE's One Russia Policy》的卡面数据与事件处理,高
+aa,-,联机,Socket 连接与消息收发基类,高
+ab,aa,联机,aa 的连接会话变体,中
+ac,-,界面,棋盘/侧栏视图基类,中
+ad,ac,局面,一方的棋盘状态、卡牌、部队与资源容器,高
+ae,ad,局面,中立/绿色势力状态,高
+af,ad,局面,红方棋盘状态及行动牌初始化,高
+ag,ad,局面,白方棋盘状态及行动牌初始化,高
+ah,-,基础,布尔状态接口,高
+ai,-,地图,二维坐标及标签值对象,高
+aj,-,基础,字符串消息队列,高
+ak,-,基础,消息队列节点,高
+al,-,联机,单条网络连接与流管理,高
+am,-,地图,地图节点通用基类,高
+an,am,地图,六角网格格点,高
+ao,am,地图,方格网格格点,高
+ap,am,地图,具体地图空间：编号、区域、标志、坐标与占领状态,高
+aq,ap,地图,特殊地图空间子型,中
+ar,ap,地图,临时空间节点，供同地处理或移动拆分,中
+as,-,基础,三个布尔值与整数的状态值对象,高
+at,-,界面,带颜色和样式的文本项,高
+au,-,基础,分层操作状态栈,中
+av,-,基础,操作状态栈中的布尔标志,高
+aw,-,基础,提供名称的接口,高
+ax,-,基础,带数量与可见性的集合接口,中
+ay,-,基础,字符串包装项,高
+az,-,战斗,战后推进的选兵、路径和占领处理,高
+b,a,界面,退出/取消按钮子型,高
+b0,a4,行动牌,旧版RED AC #51《Mutiny》的卡面数据与事件处理,高
+b1,b0,行动牌,旧版WHITE AC #51《Mutiny》的卡面数据与事件处理,高
+b2,a4,行动牌,旧版RED AC #52《Germ Warfare: Typhoid》的卡面数据与事件处理,高
+b3,a4,行动牌,旧版RED AC #53《Bluff Card》的卡面数据与事件处理,高
+b4,a4,行动牌,旧版RED AC #54《Influence Card》的卡面数据与事件处理,高
+b5,a4,行动牌,旧版RED AC #06《Green Uprising》的卡面数据与事件处理,高
+b6,b5,行动牌,旧版WHITE AC #06《Green Uprising》的卡面数据与事件处理,高
+b7,a4,行动牌,旧版RED AC #07《Concentration》的卡面数据与事件处理,高
+b8,a4,行动牌,旧版RED AC #08《Cheka Treachery》的卡面数据与事件处理,高
+b9,a4,行动牌,旧版RED AC #09《Faction Passivity》的卡面数据与事件处理,高
+b_,a4,行动牌,带增援/单位部署流程的行动牌共用基类,高
+ba,a4,行动牌,旧版RED AC #26《Lord Curzon & Mr. Lansing》的卡面数据与事件处理,高
+bb,a4,行动牌,旧版RED AC #29《Partisans》的卡面数据与事件处理,高
+bc,bb,行动牌,旧版WHITE AC #29《Partisans》的卡面数据与事件处理,高
+bd,a4,行动牌,旧版RED AC #30《Faction REPs-4》的卡面数据与事件处理,高
+be,a4,行动牌,旧版RED AC #31《Concentration》的卡面数据与事件处理,高
+bf,a4,行动牌,旧版RED AC #32《Offensive》的卡面数据与事件处理,高
+bg,a4,行动牌,旧版RED AC #33《Grand Offensive》的卡面数据与事件处理,高
+bh,a4,行动牌,旧版RED AC #34《A Slip of the Tongue》的卡面数据与事件处理,高
+bi,bh,行动牌,旧版WHITE AC #34《A Slip of the Tongue》的卡面数据与事件处理,高
+bj,a4,行动牌,旧版RED AC #35《Intelligence Coup》的卡面数据与事件处理,高
+bk,a4,行动牌,旧版RED AC #37《Ukraine's Violation》的卡面数据与事件处理,高
+bl,a4,行动牌,旧版RED AC #38《Surprise Attack》的卡面数据与事件处理,高
+bm,a4,行动牌,旧版RED AC #39《End of In-Fighting?》的卡面数据与事件处理,高
+bn,a4,行动牌,旧版RED AC #04《Switch Sides》的卡面数据与事件处理,高
+bo,bn,行动牌,旧版WHITE AC #04《Switch Sides》的卡面数据与事件处理,高
+bp,a4,行动牌,旧版RED AC #40《Faction Inaction》的卡面数据与事件处理,高
+bq,a4,行动牌,旧版RED AC #41《Caseyovich's Second Chance》的卡面数据与事件处理,高
+br,a4,行动牌,旧版RED AC #42《Diplomatic Posturing in Southeast》的卡面数据与事件处理,高
+bs,a4,行动牌,旧版RED AC #43《Russian Nationalism》的卡面数据与事件处理,高
+bt,a4,行动牌,旧版RED AC #44《Influence in Poland》的卡面数据与事件处理,高
+bu,a4,行动牌,旧版RED AC #45《Infiltration》的卡面数据与事件处理,高
+bv,a4,行动牌,旧版RED AC #46《Peace with Poland》的卡面数据与事件处理,高
+bw,a4,行动牌,旧版RED AC #48《RED Mech》的卡面数据与事件处理,高
+bx,a4,行动牌,旧版RED AC #49《Concentration》的卡面数据与事件处理,高
+by,a4,行动牌,旧版RED AC #05《Faction REPs-2》的卡面数据与事件处理,高
+bz,a4,行动牌,旧版RED AC #50《Round up Some Rabble》的卡面数据与事件处理,高
+c,a,界面,关闭对话框按钮子型,高
+c0,b_,行动牌,旧版WHITE AC #24《'...vanguard of Nazism...'》的卡面数据与事件处理,高
+c1,b_,行动牌,旧版WHITE AC #25《Hero of the Caucasus Moves North》的卡面数据与事件处理,高
+c2,b_,行动牌,旧版WHITE AC #26《Northern Lights》的卡面数据与事件处理,高
+c3,b_,行动牌,旧版WHITE AC #27《Mr. Churchill's War》的卡面数据与事件处理,高
+c4,b_,行动牌,旧版WHITE AC #28《Faction Reinforcements》的卡面数据与事件处理,高
+c5,b_,行动牌,旧版WHITE AC #03《Don Caucasus or Influence Ukraine》的卡面数据与事件处理,高
+c6,b_,行动牌,旧版WHITE AC #37《Recruits in Siberia》的卡面数据与事件处理,高
+c7,b_,行动牌,旧版WHITE AC #47《Buntarstvo-2》的卡面数据与事件处理,高
+c8,b_,行动牌,旧版WHITE AC #52《Haller's Army Arrives》的卡面数据与事件处理,高
+c9,b_,行动牌,旧版WHITE AC #09《Czech Legion Commits》的卡面数据与事件处理,高
+c_,a4,行动牌,旧版WHITE AC #10《RED In-Fighting》的卡面数据与事件处理,高
+ca,b_,行动牌,旧版RED AC #01《Recruits or Influence Ukraine》的卡面数据与事件处理,高
+cb,b_,行动牌,旧版RED AC #16《Tartar Blitzkrieg-1》的卡面数据与事件处理,高
+cc,b_,行动牌,旧版RED AC #17《Tartar Blitzkrieg-2》的卡面数据与事件处理,高
+cd,b_,行动牌,"旧版RED AC #18《Horse, Guns and Shock》的卡面数据与事件处理",高
+ce,b_,行动牌,旧版RED AC #19《Turkistan Recruitment》的卡面数据与事件处理,高
+cf,b_,行动牌,旧版RED AC #02《To the Barricades-1》的卡面数据与事件处理,高
+cg,b_,行动牌,旧版RED AC #20《The Baltic Front》的卡面数据与事件处理,高
+ch,b_,行动牌,旧版RED AC #21《A Change in Doctrine》的卡面数据与事件处理,高
+ci,b_,行动牌,旧版RED AC #22《Terror of the Cheka》的卡面数据与事件处理,高
+cj,b_,行动牌,旧版RED AC #23《RED Insurrection》的卡面数据与事件处理,高
+ck,b_,行动牌,旧版RED AC #24《Sovietization of Ukraine-1》的卡面数据与事件处理,高
+cl,b_,行动牌,旧版RED AC #25《Sovietization of Ukraine-2》的卡面数据与事件处理,高
+cm,b_,行动牌,旧版RED AC #27《Last Defense of the Revolution》的卡面数据与事件处理,高
+cn,b_,行动牌,旧版RED AC #28《Faction Reinforcements》的卡面数据与事件处理,高
+co,b_,行动牌,旧版RED AC #03《To the Barricades-2》的卡面数据与事件处理,高
+cp,b_,行动牌,旧版RED AC #36《Subjugation Armies》的卡面数据与事件处理,高
+cq,b_,行动牌,旧版RED AC #47《Special Tools for the Revolution》的卡面数据与事件处理,高
+cr,b_,行动牌,旧版WHITE AC #01《Kolchak's Coup》的卡面数据与事件处理,高
+cs,b_,行动牌,旧版WHITE AC #16《Dutov Arrives》的卡面数据与事件处理,高
+ct,b_,行动牌,旧版WHITE AC #18《Cossacks from Orenburg-1》的卡面数据与事件处理,高
+cu,b_,行动牌,旧版WHITE AC #19《Cossacks from Orenburg-2》的卡面数据与事件处理,高
+cv,b_,行动牌,"旧版WHITE AC #02《Poles, Finns or Cossacks》的卡面数据与事件处理",高
+cw,b_,行动牌,旧版WHITE AC #20《Of What Might Have Been》的卡面数据与事件处理,高
+cx,b_,行动牌,旧版WHITE AC #21《Diplomatic Initiative: East or West》的卡面数据与事件处理,高
+cy,b_,行动牌,旧版WHITE AC #22《Wolves on the Loose》的卡面数据与事件处理,高
+cz,b_,行动牌,旧版WHITE AC #23《Buntarstvo-1》的卡面数据与事件处理,高
+d,Checkbox,界面,复选框控件,高
+d0,a4,行动牌,旧版WHITE AC #53《Bluff Card》的卡面数据与事件处理,高
+d1,a4,行动牌,旧版WHITE AC #54《Influence Card》的卡面数据与事件处理,高
+d2,a4,行动牌,旧版WHITE AC #07《Concentration》的卡面数据与事件处理,高
+d3,a4,行动牌,旧版WHITE AC #08《Infiltration》的卡面数据与事件处理,高
+d4,-,局面,地图空间控制权的临时覆盖与恢复,高
+d5,-,局面,有回合和阵营的状态事件记录,中
+d6,-,派系,内斗/后勤事件标记基类,高
+d7,d6,派系,旧版内斗事件《Accusation》的处理类,中
+d8,d6,派系,旧版内斗事件《Defeatism》的处理类,中
+d9,d6,派系,旧版内斗事件《Trotsky》的处理类,中
+d_,d6,派系,旧版内斗事件《Desertion》的处理类,中
+da,a4,行动牌,旧版WHITE AC #11《Support for Yudenich》的卡面数据与事件处理,高
+db,a4,行动牌,旧版WHITE AC #12《Appeal for Foreign Intervention》的卡面数据与事件处理,高
+dc,a4,行动牌,旧版WHITE AC #13《Support for von der Goltz》的卡面数据与事件处理,高
+dd,a4,行动牌,旧版WHITE AC #14《Diplomatic Posturing with Republics》的卡面数据与事件处理,高
+de,a4,行动牌,旧版WHITE AC #15《Russian Political Council》的卡面数据与事件处理,高
+df,a4,行动牌,旧版WHITE AC #17《Sleeves from Their Vests》的卡面数据与事件处理,高
+dg,a4,行动牌,旧版WHITE AC #30《Faction REPs-3》的卡面数据与事件处理,高
+dh,a4,行动牌,旧版WHITE AC #31《Concentration》的卡面数据与事件处理,高
+di,a4,行动牌,旧版WHITE AC #32《Offensive》的卡面数据与事件处理,高
+dj,a4,行动牌,旧版WHITE AC #33《Grand Offensive》的卡面数据与事件处理,高
+dk,a4,行动牌,旧版WHITE AC #35《Intelligence Coup》的卡面数据与事件处理,高
+dl,a4,行动牌,旧版WHITE AC #36《Preparations for Haller's Army》的卡面数据与事件处理,高
+dm,a4,行动牌,旧版WHITE AC #38《Surprise Attack》的卡面数据与事件处理,高
+dn,a4,行动牌,旧版WHITE AC #39《Makhno's Treachery》的卡面数据与事件处理,高
+dp,a4,行动牌,旧版WHITE AC #40《A Lack of Men》的卡面数据与事件处理,高
+dq,a4,行动牌,旧版WHITE AC #41《End of In-Fighting?》的卡面数据与事件处理,高
+dr,a4,行动牌,旧版WHITE AC #42《Diplomatic Posturing in Southeast》的卡面数据与事件处理,高
+ds,a4,行动牌,旧版WHITE AC #43《WHITE - Finnish Cooperation》的卡面数据与事件处理,高
+dt,a4,行动牌,旧版WHITE AC #44《WHITE Eagle Fights-1》的卡面数据与事件处理,高
+du,a4,行动牌,旧版WHITE AC #45《Surprise Attack》的卡面数据与事件处理,高
+dv,a4,行动牌,旧版WHITE AC #46《WHITE Eagle Fights-2》的卡面数据与事件处理,高
+dw,a4,行动牌,旧版WHITE AC #48《Tachanka》的卡面数据与事件处理,高
+dx,a4,行动牌,旧版WHITE AC #49《Concentration》的卡面数据与事件处理,高
+dy,a4,行动牌,旧版WHITE AC #05《Faction REPs-2》的卡面数据与事件处理,高
+dz,a4,行动牌,旧版WHITE AC #50《Round up Some Rabble》的卡面数据与事件处理,高
+e,Dialog,界面,通用选择对话框,高
+e0,ew,政治牌,旧版 PC #12《Malczewski's Secret Discussions》的 IP/特殊效果定义,高
+e1,ew,政治牌,旧版 PC #13《RED's Attention to Borderlands》的 IP/特殊效果定义,高
+e2,ew,政治牌,旧版 PC #14《Congress of Far East Peoples》的 IP/特殊效果定义,高
+e3,ew,政治牌,旧版 PC #15《RED Support for Transcaucasia》的 IP/特殊效果定义,高
+e4,ew,政治牌,旧版 PC #16《RED Diplomatic Initiative in Southeast》的 IP/特殊效果定义,高
+e5,ew,政治牌,旧版 PC #17《Support for Ukraine People's Rupublic》的 IP/特殊效果定义,高
+e6,ew,政治牌,旧版 PC #18《RED-Blsck Negotiations》的 IP/特殊效果定义,高
+e7,ew,政治牌,旧版 PC #19《Cossack Independence》的 IP/特殊效果定义,高
+e8,ew,政治牌,旧版 PC #02《Party Congress》的 IP/特殊效果定义,高
+e9,ew,政治牌,旧版 PC #20《Red Terror in the Republics》的 IP/特殊效果定义,高
+e_,ew,政治牌,旧版 PC #21《Another Party Congress》的 IP/特殊效果定义,高
+ea,d6,派系,旧版内斗事件《Don Cossacks》的处理类,中
+eb,d6,派系,旧版内斗事件《Lenin》的处理类,中
+ec,d6,派系,旧版内斗事件《VC→FCM》的处理类,中
+ed,d6,派系,旧版内斗事件《Mutiny》的处理类,中
+ee,d6,派系,旧版内斗事件《No Effect》的处理类,中
+ef,d6,派系,旧版内斗事件《No VC→VP》的处理类,中
+eg,d6,派系,旧版内斗事件《One Russia》的处理类,中
+eh,d6,派系,旧版内斗事件《Other》的处理类,中
+ei,d6,派系,旧版内斗事件《Siberian》的处理类,中
+ej,d6,派系,旧版内斗事件《Siberian Cossacks》的处理类,中
+ek,d6,派系,旧版内斗事件《Stalin》的处理类,中
+el,d6,派系,旧版内斗事件《Trotsky》的处理类,中
+em,-,移动,选定部队的移动与控制权变化,高
+en,-,移动,单段路径、道路掷骰与领袖撤离,高
+eo,-,移动,移动阶段的选兵、撤销和结束控制,高
+ep,-,政治,派系影响/FCM 数值标记,高
+eq,-,棋子,棋子通用基类：位置、阵营、状态和绘制,高
+er,eq,棋子,领袖棋子及能力状态,高
+es,eq,棋子,军队棋子通用基类与战斗数值,高
+et,es,棋子,带下属单位集合的军级棋子,中
+eu,es,棋子,军团/小型部队棋子,中
+ev,eu,棋子,起义军的特化部队,高
+ew,-,政治牌,政治牌基类：IP、盒别、特殊牌和绘制,高
+ex,ew,政治牌,旧版 PC #01《Kill the Whole Lot》的 IP/特殊效果定义,高
+ey,ew,政治牌,旧版 PC #10《Aid to Baltic Bolsheviks》的 IP/特殊效果定义,高
+ez,ew,政治牌,旧版 PC #11《Finnish-Bolshevik Discussions》的 IP/特殊效果定义,高
+f,e,界面,列表选择对话框,高
+f0,ew,政治牌,旧版 PC #46《War Fatigue》的 IP/特殊效果定义,高
+f1,ew,政治牌,旧版 PC #47《Allied Fear of German Expansion》的 IP/特殊效果定义,高
+f2,ew,政治牌,旧版 PC #48《Allies Have Second Thoughts》的 IP/特殊效果定义,高
+f3,ew,政治牌,旧版 PC #49《Ukranian National Rada of Galicia》的 IP/特殊效果定义,高
+f4,ew,政治牌,旧版 PC #05《Osvag》的 IP/特殊效果定义,高
+f5,ew,政治牌,旧版 PC #50《Ukranian Rada Declares Independence》的 IP/特殊效果定义,高
+f6,ew,政治牌,旧版 PC #51《Kyiv Arsenal Uprising》的 IP/特殊效果定义,高
+f7,ew,政治牌,旧版 PC #52《RED Ultimatum to Kyiv》的 IP/特殊效果定义,高
+f8,ew,政治牌,旧版 PC #53《Lenin Calls for Reign of Terror》的 IP/特殊效果定义,高
+f9,ew,政治牌,旧版 PC #54《Chelyabinsk Incident》的 IP/特殊效果定义,高
+f_,ew,政治牌,旧版 PC #55《Litbel Proclaimed》的 IP/特殊效果定义,高
+fa,ew,政治牌,旧版 PC #22《Land Reform》的 IP/特殊效果定义,高
+fb,ew,政治牌,旧版 PC #23《Ukranian People's Republic》的 IP/特殊效果定义,高
+fc,ew,政治牌,旧版 PC #24《Ukranian Galician Army-Denikei Agreement》的 IP/特殊效果定义,高
+fd,ew,政治牌,旧版 PC #25《Support for Finland's Mannerheim》的 IP/特殊效果定义,高
+fe,ew,政治牌,旧版 PC #26《WHITE's One Russia Policy》的 IP/特殊效果定义,高
+ff,ew,政治牌,旧版 PC #27《Denikin's Russian Nationalism》的 IP/特殊效果定义,高
+fg,ew,政治牌,旧版 PC #28《Volunteer Army Political Center》的 IP/特殊效果定义,高
+fh,ew,政治牌,旧版 PC #29《The Legend of the Ice March》的 IP/特殊效果定义,高
+fi,ew,政治牌,旧版 PC #03《Food Dictatorship Declared 》的 IP/特殊效果定义,高
+fj,ew,政治牌,旧版 PC #30《Petliura and Pilsudski》的 IP/特殊效果定义,高
+fk,ew,政治牌,旧版 PC #31《The Ghost of Kerensky》的 IP/特殊效果定义,高
+fl,ew,政治牌,旧版 PC #32《Gajda's Anti-Kolchak Efforts》的 IP/特殊效果定义,高
+fm,ew,政治牌,旧版 PC #33《Kolchak-Allied Unified Policy》的 IP/特殊效果定义,高
+fn,ew,政治牌,旧版 PC #34《Request for Additional Aid from Allies》的 IP/特殊效果定义,高
+fo,ew,政治牌,旧版 PC #35《British Caspian Oil Interests》的 IP/特殊效果定义,高
+fp,ew,政治牌,旧版 PC #36《Central Power Diplomatic Initiative》的 IP/特殊效果定义,高
+fq,ew,政治牌,旧版 PC #37《Request for German Assistance》的 IP/特殊效果定义,高
+fr,ew,政治牌,旧版 PC #38《Support for Latvia's Schiemann》的 IP/特殊效果定义,高
+fs,ew,政治牌,旧版 PC #39《Support for Baltischen Vertrauensrat》的 IP/特殊效果定义,高
+ft,ew,政治牌,旧版 PC #04《Extraordinary Tax》的 IP/特殊效果定义,高
+fu,ew,政治牌,旧版 PC #40《WHITE Support for Transcaucasia》的 IP/特殊效果定义,高
+fv,ew,政治牌,旧版 PC #41《WHITE Support for Astrakhan》的 IP/特殊效果定义,高
+fw,ew,政治牌,旧版 PC #42《Churchill》的 IP/特殊效果定义,高
+fx,ew,政治牌,旧版 PC #43《Murmansk Expedition Preparations》的 IP/特殊效果定义,高
+fy,ew,政治牌,旧版 PC #44《Potatoes and Guns》的 IP/特殊效果定义,高
+fz,ew,政治牌,旧版 PC #45《Polish Expansion》的 IP/特殊效果定义,高
+g,e,界面,卡牌/项目下拉选择对话框,高
+g0,gr,派系,Finland 派系控制与特殊限制,高
+g1,gr,派系,Khiva 派系控制与特殊限制,高
+g2,gr,派系,Latvia 派系控制与特殊限制,高
+g3,gr,派系,Lithuania 派系控制与特殊限制,高
+g4,gr,派系,Makhno 派系控制与特殊限制,高
+g5,gr,派系,Poland 派系控制与特殊限制,高
+g6,gr,派系,Transcaucasia 派系控制与特殊限制,高
+g7,gr,派系,Turkistan 派系控制与特殊限制,高
+g8,gr,派系,Ukraine 派系控制与特殊限制,高
+g9,gr,派系,West Ukraine 派系控制与特殊限制,高
+g_,-,战斗,撤退路径与目的地记录,高
+ga,ew,政治牌,旧版 PC #56《Estonia Toilers' Commune》的 IP/特殊效果定义,高
+gb,ew,政治牌,旧版 PC #57《A Girl a Gun》的 IP/特殊效果定义,高
+gc,ew,政治牌,旧版 PC #58《Article 12》的 IP/特殊效果定义,高
+gd,ew,政治牌,旧版 PC #59《Versailles Recognizes WHITE Government》的 IP/特殊效果定义,高
+ge,ew,政治牌,旧版 PC #06《RED's Self Determination Policy》的 IP/特殊效果定义,高
+gf,ew,政治牌,旧版 PC #60《Clemenceau Urges Action》的 IP/特殊效果定义,高
+gg,ew,政治牌,旧版 PC #61《Lloyd George Expresses Reservations》的 IP/特殊效果定义,高
+gh,ew,政治牌,旧版 PC #62《Wilson's Mess of Pottage》的 IP/特殊效果定义,高
+gi,ew,政治牌,旧版 PC #63《Russian Roulette》的 IP/特殊效果定义,高
+gj,ew,政治牌,旧版 PC #64《A Nest of Spies》的 IP/特殊效果定义,高
+gk,ew,政治牌,旧版 PC #65《Independence Movement in the Republics》的 IP/特殊效果定义,高
+gl,ew,政治牌,旧版 PC #66《Anarchy in Russia》的 IP/特殊效果定义,高
+gm,ew,政治牌,旧版 PC #07《RED's Central Powers Initiative》的 IP/特殊效果定义,高
+gn,ew,政治牌,旧版 PC #08《German-Bolshevik Trade Agreement》的 IP/特殊效果定义,高
+go,ew,政治牌,旧版 PC #09《Soviet Trade Offensive》的 IP/特殊效果定义,高
+gp,-,政治,政治牌对阵营、派系或轨道的效果目标,高
+gq,-,后勤,替补修复候选单位及花费状态,高
+gr,-,派系,派系控制标记 FCM、影响点和限制规则的通用模型,高
+gs,gr,派系,外国势力共用规则 派系控制与特殊限制,中
+gt,gs,派系,Britain 派系控制与特殊限制,高
+gu,gs,派系,Central Powers 派系控制与特殊限制,高
+gv,gs,派系,Czech Legion 派系控制与特殊限制,高
+gw,gs,派系,France 派系控制与特殊限制,高
+gx,gs,派系,USA 派系控制与特殊限制,高
+gy,gr,派系,Belarus 派系控制与特殊限制,高
+gz,gr,派系,Estonia 派系控制与特殊限制,高
+h,Frame,界面,桌面主窗体基类,高
+h0,hp,集合,地图空间的类型化列表,高
+h1,hp,集合,部队堆栈与战力/损失计算,高
+h2,h1,集合,已消灭单位盒,高
+h3,h1,集合,永久消灭单位盒,高
+h4,h1,集合,预备队盒与替换单位,高
+h5,h1,集合,回合轨上的单位集合,中
+h6,hp,集合,临时地图空间列表,高
+ha,-,移动,预备队进入地图的部署事务,中
+hb,Thread,联机,客户端网络线程,高
+hc,Thread,联机,接收网络数据的线程,高
+hd,Vector,界面,彩色文本日志的存储与绘制,高
+he,Vector,集合,Vector 形式的通用集合及选择方法,高
+hf,he,地图,地图边/连接的类型化列表,高
+hg,he,集合,可洗牌的卡组基类,高
+hh,hg,卡牌,行动牌卡组、弃牌与移除区,高
+hi,hg,政治,66 张政治牌目录与抽牌/显示容器,高
+hj,he,地图,地图节点目录和边索引,高
+hk,hj,地图,六角格网目录,高
+hl,hj,地图,方格网目录,高
+hm,hj,地图,静态地图区域、旗标、像素坐标及连线构造,高
+hn,he,集合,字符串列表,高
+ho,hn,界面,待显示消息的批量日志缓冲,高
+hp,he,集合,ToC 对象的通用类型化集合,高
+hq,hp,战斗,战后推进事务列表,高
+hr,hp,卡牌,行动牌的手牌/牌堆/弃牌列表,高
+hs,hp,派系,内斗事件标记列表,高
+ht,hp,移动,移动路径步骤栈,高
+hu,hp,政治,派系影响点标记列表,高
+hv,hp,政治,政治牌效果目标列表,高
+hw,hp,后勤,可修复部队和替补能力统计,高
+hx,hp,派系,派系模型的目录和查询,高
+hy,hp,战斗,撤退路径段列表,高
+hz,hp,集合,部队状态/堆叠统计列表,中
+i,h,界面,ToC 主窗体与缩放/绘制,高
+j,MenuItem,界面,菜单项控件,高
+k,Panel,界面,地图和卡牌画布，读取 jpg 图像绘制,高
+l,PopupMenu,界面,弹出菜单控件,高
+m,TextField,界面,文本输入控件,高
+n,File,存档,存档文件读写包装,高
+o,-,基础,整数与文本组合值对象,高
+p,-,界面,弹窗选择结果包装,高
+q,-,卡牌,卡牌统一操作接口,高
+r,-,基础,无参操作回调接口,高
+s,-,地图,两端地图节点的一般连接边,高
+t,s,地图,路线边：铁路、道路/特殊线及附加限制标志,高
+toc,-,启动,main 入口，创建 y 并启动桌面游戏,高
+u,-,基础,四个布尔值的选项值对象,高
+v,-,基础,两个字符串的配对值对象,高
+w,-,存档,存档文件扩展名筛选器,高
+x,-,框架,桌面程序通用框架：界面、存档、联机和日志,高
+y,x,局面,ToC 战役主控制器：回合、阶段、政治、后勤、胜负,高
+z,-,地图,矩形边界/屏幕区域几何值对象,高

@@ -1,0 +1,510 @@
+{
+  "political-red-01": {
+    "title": "Kill the Whole Lot",
+    "event_effect": "Britain 2W; France 2W; USA 2W; Ukraine 1W; Transcaucasia 1W; Khiva 1W; Makhno 2R; West Ukraine 1R; Belarus 1R; Astrakhan 1R; Turkistan 1R. FAQ p.7: playing this card does not kill the Tsar.",
+    "review_status": "verified",
+    "errata_refs": "ToCv2 Errata FAQ MAY 2020 v2.3p.pdf#page=7",
+    "influence": [
+      { "faction": "Britain", "side": "WHITE", "ip": 2 },
+      { "faction": "France", "side": "WHITE", "ip": 2 },
+      { "faction": "USA", "side": "WHITE", "ip": 2 },
+      { "faction": "Ukraine", "side": "WHITE", "ip": 1 },
+      { "faction": "Transcaucasia", "side": "WHITE", "ip": 1 },
+      { "faction": "Khiva", "side": "WHITE", "ip": 1 },
+      { "faction": "Makhno", "side": "RED", "ip": 2 },
+      { "faction": "West Ukraine", "side": "RED", "ip": 1 },
+      { "faction": "Belarus", "side": "RED", "ip": 1 },
+      { "faction": "Astrakhan", "side": "RED", "ip": 1 },
+      { "faction": "Turkistan", "side": "RED", "ip": 1 }
+    ]
+  },
+  "political-red-02": {
+    "title": "Party Congress",
+    "event_effect": "Estonia 1W; Latvia 1W; Lithuania 1W; Makhno 1R; West Ukraine 1W; Belarus 1W; Finland 1R; Poland 1R; Transcaucasia 2R; Astrakhan 2W; Czech Legion 2R; Turkistan 1W.",
+    "review_status": "verified",
+    "influence": [
+      { "faction": "Estonia", "side": "WHITE", "ip": 1 },
+      { "faction": "Latvia", "side": "WHITE", "ip": 1 },
+      { "faction": "Lithuania", "side": "WHITE", "ip": 1 },
+      { "faction": "Makhno", "side": "RED", "ip": 1 },
+      { "faction": "West Ukraine", "side": "WHITE", "ip": 1 },
+      { "faction": "Belarus", "side": "WHITE", "ip": 1 },
+      { "faction": "Finland", "side": "RED", "ip": 1 },
+      { "faction": "Poland", "side": "RED", "ip": 1 },
+      { "faction": "Transcaucasia", "side": "RED", "ip": 2 },
+      { "faction": "Astrakhan", "side": "WHITE", "ip": 2 },
+      { "faction": "Czech Legion", "side": "RED", "ip": 2 },
+      { "faction": "Turkistan", "side": "WHITE", "ip": 1 }
+    ]
+  },
+  "political-red-03": {
+    "title": "Food Dictatorship Declared",
+    "event_effect": "WHITE gains 2 RS; Britain 1R; France 1R; USA 1R; Ukraine 2W; Makhno 2W; West Ukraine 1W; Transcaucasia 1W; Khiva 1W; Czech Legion 2W.",
+    "review_status": "verified",
+    "replacement_steps": { "WHITE": 2 },
+    "influence": [
+      { "faction": "Britain", "side": "RED", "ip": 1 },
+      { "faction": "France", "side": "RED", "ip": 1 },
+      { "faction": "USA", "side": "RED", "ip": 1 },
+      { "faction": "Ukraine", "side": "WHITE", "ip": 2 },
+      { "faction": "Makhno", "side": "WHITE", "ip": 2 },
+      { "faction": "West Ukraine", "side": "WHITE", "ip": 1 },
+      { "faction": "Transcaucasia", "side": "WHITE", "ip": 1 },
+      { "faction": "Khiva", "side": "WHITE", "ip": 1 },
+      { "faction": "Czech Legion", "side": "WHITE", "ip": 2 }
+    ]
+  },
+  "political-red-04": {
+    "title": "Extraordinary Tax",
+    "event_effect": "WHITE gains 2 RS; Ukraine 1W; West Ukraine 1W; Belarus 1W; Transcaucasia 1W; Astrakhan 1W; Turkistan 1W.",
+    "review_status": "verified",
+    "replacement_steps": { "WHITE": 2 },
+    "influence": [
+      { "faction": "Ukraine", "side": "WHITE", "ip": 1 },
+      { "faction": "West Ukraine", "side": "WHITE", "ip": 1 },
+      { "faction": "Belarus", "side": "WHITE", "ip": 1 },
+      { "faction": "Transcaucasia", "side": "WHITE", "ip": 1 },
+      { "faction": "Astrakhan", "side": "WHITE", "ip": 1 },
+      { "faction": "Turkistan", "side": "WHITE", "ip": 1 }
+    ]
+  },
+  "political-red-05": {
+    "title": "Osvag",
+    "event_effect": "Latvia 1R; Lithuania 1R; Ukraine 1R; Makhno 2R; West Ukraine 1W; Finland 1W; Transcaucasia 1R; Astrakhan 1W; Turkistan 1W.",
+    "review_status": "verified",
+    "influence": [
+      { "faction": "Latvia", "side": "RED", "ip": 1 },
+      { "faction": "Lithuania", "side": "RED", "ip": 1 },
+      { "faction": "Ukraine", "side": "RED", "ip": 1 },
+      { "faction": "Makhno", "side": "RED", "ip": 2 },
+      { "faction": "West Ukraine", "side": "WHITE", "ip": 1 },
+      { "faction": "Finland", "side": "WHITE", "ip": 1 },
+      { "faction": "Transcaucasia", "side": "RED", "ip": 1 },
+      { "faction": "Astrakhan", "side": "WHITE", "ip": 1 },
+      { "faction": "Turkistan", "side": "WHITE", "ip": 1 }
+    ]
+  },
+  "political-red-06": {
+    "title": "RED's Self-Determination Policy",
+    "event_effect": "RED gains 2 RS; Estonia 1R; Latvia 1R; Lithuania 1R; Makhno 1R; West Ukraine 1R; Belarus 1R; Poland 1W; Central Powers 1W; Khiva 1R; Czech Legion 2R.",
+    "review_status": "verified",
+    "replacement_steps": { "RED": 2 },
+    "ip_line": "Estonia 1R; Latvia 1R; Lithuania 1R; Makhno 1R; West Ukraine 1R; Belarus 1R; Poland 1W; Central Powers 1W; Khiva 1R; Czech Legion 2R"
+  },
+  "political-red-07": {
+    "title": "RED's Central Power Initiative",
+    "event_effect": "Latvia 1W; Ukraine 2W; West Ukraine 1R; Poland 1W; Britain 1W; France 1W; USA 1W; Transcaucasia 2W; Central Powers 2R; Astrakhan 2R; Czech Legion 1R; Turkistan 1R.",
+    "review_status": "verified",
+    "ip_line": "Latvia 1W; Ukraine 2W; West Ukraine 1R; Poland 1W; Britain 1W; France 1W; USA 1W; Transcaucasia 2W; Central Powers 2R; Astrakhan 2R; Czech Legion 1R; Turkistan 1R"
+  },
+  "political-red-08": {
+    "title": "German-Bolshevik Trade Agreement",
+    "event_effect": "Estonia 1R; Lithuania 1R; Britain 1W; France 1W; USA 1W; Transcaucasia 1R; Central Powers 2R; Czech Legion 1W.",
+    "review_status": "verified",
+    "ip_line": "Estonia 1R; Lithuania 1R; Britain 1W; France 1W; USA 1W; Transcaucasia 1R; Central Powers 2R; Czech Legion 1W"
+  },
+  "political-red-09": {
+    "title": "Soviet Trade Offensive",
+    "event_effect": "RED gains 1 RS; Estonia 1R; Latvia 1W; Lithuania 1W; West Ukraine 1R; Belarus 1R; Finland 1W; Britain 1R; France 2R; USA 1R; Transcaucasia 1R; Central Powers 1W; Khiva 1R.",
+    "review_status": "verified",
+    "replacement_steps": { "RED": 1 },
+    "ip_line": "Estonia 1R; Latvia 1W; Lithuania 1W; West Ukraine 1R; Belarus 1R; Finland 1W; Britain 1R; France 2R; USA 1R; Transcaucasia 1R; Central Powers 1W; Khiva 1R"
+  },
+  "political-red-10": {
+    "title": "Aid to Baltic Bolsheviks",
+    "event_effect": "One faction RS for each RED controlled Baltic country; Estonia 2R; Latvia 2R; Lithuania 2R; Belarus 1R; Finland 2W; Central Powers 1W.",
+    "review_status": "verified",
+    "faction_replacements": "one_per_red_controlled_baltic",
+    "ip_line": "Estonia 2R; Latvia 2R; Lithuania 2R; Belarus 1R; Finland 2W; Central Powers 1W"
+  },
+  "political-red-11": {
+    "title": "Finnish-Bolshevik Discussions",
+    "event_effect": "RED controlled Finland gains 2 RS; Estonia 2R; Ukraine 1W; Finland 2R; Poland 1W; Britain 1W; USA 1W; Astrakhan 1W.",
+    "review_status": "verified",
+    "faction_replacement_conditional": { "faction": "Finland", "requires_control": "RED", "count": 2 },
+    "ip_line": "Estonia 2R; Ukraine 1W; Finland 2R; Poland 1W; Britain 1W; USA 1W; Astrakhan 1W"
+  },
+  "political-red-12": {
+    "title": "Malczewski's Secret Discussions",
+    "event_effect": "If active, move Polish Political Involvement Track 1L; Lithuania 2R; Ukraine 1W; Makhno 1W; West Ukraine 1W; Belarus 2R; Poland 2R; Britain 1W; USA 1W; Khiva 1W; Turkistan 1W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Polish", "delta": -1, "requires_active": true },
+    "ip_line": "Lithuania 2R; Ukraine 1W; Makhno 1W; West Ukraine 1W; Belarus 2R; Poland 2R; Britain 1W; USA 1W; Khiva 1W; Turkistan 1W"
+  },
+  "political-red-13": {
+    "title": "RED's Attention to Borderlands",
+    "event_effect": "RED gains 1 RS; Ukraine 1R; West Ukraine 1W; Belarus 2R; Finland 1R; Poland 2W; Turkistan 2R.",
+    "review_status": "verified",
+    "replacement_steps": { "RED": 1 },
+    "ip_line": "Ukraine 1R; West Ukraine 1W; Belarus 2R; Finland 1R; Poland 2W; Turkistan 2R"
+  },
+  "political-red-14": {
+    "title": "Congress of Far East Peoples",
+    "event_effect": "If active, move Japanese Political Involvement Track 2L; Estonia 1W; Transcaucasia 1W; Khiva 2R; Astrakhan 1R; Czech Legion 2W; Turkistan 2R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Japanese", "delta": -2, "requires_active": true },
+    "ip_line": "Estonia 1W; Transcaucasia 1W; Khiva 2R; Astrakhan 1R; Czech Legion 2W; Turkistan 2R"
+  },
+  "political-red-15": {
+    "title": "RED Support for Transcaucasia",
+    "event_effect": "If active, move Japanese Political Involvement Track 2R; Britain 2W; Transcaucasia 2R; Khiva 2W; Astrakhan 1W; Turkistan 2R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Japanese", "delta": 2, "requires_active": true },
+    "ip_line": "Britain 2W; Transcaucasia 2R; Khiva 2W; Astrakhan 1W; Turkistan 2R"
+  },
+  "political-red-16": {
+    "title": "RED Diplomatic Initiative in Southeast",
+    "event_effect": "Belarus 1W; USA 1W; Transcaucasia 1W; Khiva 1R; Astrakhan 1R; Turkistan 1W.",
+    "review_status": "verified",
+    "ip_line": "Belarus 1W; USA 1W; Transcaucasia 1W; Khiva 1R; Astrakhan 1R; Turkistan 1W"
+  },
+  "political-red-17": {
+    "title": "Support for Ukraine Peoples' Republic",
+    "event_effect": "RED controlled Ukraine gains 2 faction RS; Estonia 1W; Ukraine 2R; Makhno 1W; West Ukraine 1W; Belarus 1W; Poland 1R; Britain 1R; USA 1R; Central Powers 1W.",
+    "review_status": "verified",
+    "faction_replacement_conditional": { "faction": "Ukraine", "requires_control": "RED", "count": 2 },
+    "ip_line": "Estonia 1W; Ukraine 2R; Makhno 1W; West Ukraine 1W; Belarus 1W; Poland 1R; Britain 1R; USA 1R; Central Powers 1W"
+  },
+  "political-red-18": {
+    "title": "RED-Black Negotiations",
+    "event_effect": "RED controlled Makhno gains 1 faction RS; Makhno 2R; Poland 1W; Transcaucasia 1W; Khiva 2W; Astrakhan 1W; Turkistan 1R.",
+    "review_status": "verified",
+    "faction_replacement_conditional": { "faction": "Makhno", "requires_control": "RED", "count": 1 },
+    "ip_line": "Makhno 2R; Poland 1W; Transcaucasia 1W; Khiva 2W; Astrakhan 1W; Turkistan 1R"
+  },
+  "political-red-19": {
+    "title": "Cossack Independence",
+    "event_effect": "If selected by RED, Don Cossack leaders cannot use leadership capabilities this turn; Ukraine 1R; Makhno 1R; Transcaucasia 2R; Astrakhan 2R.",
+    "review_status": "verified",
+    "selection_restriction": { "selected_by": "RED", "key": "donCossackLeaderAbilitiesBlocked" },
+    "ip_line": "Ukraine 1R; Makhno 1R; Transcaucasia 2R; Astrakhan 2R"
+  },
+  "political-red-20": {
+    "title": "RED Terror in the Republics",
+    "event_effect": "If selected by WHITE, RED receives no faction replacement steps this turn; Ukraine 2W; Makhno 1R; Transcaucasia 2W; Khiva 1W; Astrakhan 2W.",
+    "review_status": "verified",
+    "selection_restriction": { "selected_by": "WHITE", "key": "redFactionRSBlocked" },
+    "ip_line": "Ukraine 2W; Makhno 1R; Transcaucasia 2W; Khiva 1W; Astrakhan 2W"
+  },
+  "political-red-21": {
+    "title": "Just Another Party Congress",
+    "event_effect": "If active, move Ukrainian Political Involvement Track 1R; Estonia 1R; Latvia 1R; Lithuania 1R; Ukraine 1W; Makhno 2W; Belarus 1W; Finland 1W; Khiva 1R; Czech Legion 1R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Ukrainian", "delta": 1, "requires_active": true },
+    "ip_line": "Estonia 1R; Latvia 1R; Lithuania 1R; Ukraine 1W; Makhno 2W; Belarus 1W; Finland 1W; Khiva 1R; Czech Legion 1R"
+  },
+  "political-red-22": {
+    "title": "Land Reform",
+    "event_effect": "RED gains 2 RS; Estonia 1W; Latvia 1W; Lithuania 1W; Ukraine 2R; Belarus 1R; Finland 1R; Czech Legion 1W.",
+    "review_status": "verified",
+    "replacement_steps": { "RED": 2 },
+    "ip_line": "Estonia 1W; Latvia 1W; Lithuania 1W; Ukraine 2R; Belarus 1R; Finland 1R; Czech Legion 1W"
+  },
+  "political-green-23": {
+    "title": "Ukrainian Peoples' Republic",
+    "event_effect": "If active, Ukrainian Political Involvement Track 1L; WHITE controlled Ukraine gains 1 faction RS; Ukraine 2W; Makhno 1R; West Ukraine 1R; Belarus 1R; Poland 2R; Britain 1W; France 2R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Ukrainian", "delta": -1, "requires_active": true },
+    "faction_replacement_conditional": { "faction": "Ukraine", "requires_control": "WHITE", "count": 1 },
+    "ip_line": "Ukraine 2W; Makhno 1R; West Ukraine 1R; Belarus 1R; Poland 2R; Britain 1W; France 2R"
+  },
+  "political-green-24": {
+    "title": "Ukrainian Galician Army-Denikin Agreement",
+    "event_effect": "WHITE controlled West Ukraine gains 1 faction RS; Ukraine 1R; Makhno 2W; West Ukraine 2W; Poland 1R.",
+    "review_status": "verified",
+    "faction_replacement_conditional": { "faction": "West Ukraine", "requires_control": "WHITE", "count": 1 },
+    "ip_line": "Ukraine 1R; Makhno 2W; West Ukraine 2W; Poland 1R"
+  },
+  "political-green-25": {
+    "title": "Support for Finland's Mannerheim",
+    "event_effect": "WHITE controlled Finland gains 1 faction RS; Estonia 2W; Latvia 1R; Lithuania 1W; Makhno 1R; Finland 2W; Poland 1R; Khiva 1W; Czech Legion 1R.",
+    "review_status": "verified",
+    "faction_replacement_conditional": { "faction": "Finland", "requires_control": "WHITE", "count": 1 },
+    "ip_line": "Estonia 2W; Latvia 1R; Lithuania 1W; Makhno 1R; Finland 2W; Poland 1R; Khiva 1W; Czech Legion 1R"
+  },
+  "political-green-26": {
+    "title": "WHITE's One Russia Policy",
+    "event_effect": "WHITE gains 0.5 RS for each RED controlled Republic on the Faction Control Table, maximum 3 RS and rounded up; Britain 2W; France 2W; USA 2W; Ukraine 2R; Makhno 1W; West Ukraine 1R; Belarus 1R; Transcaucasia 1R; Khiva 1R; Astrakhan 2R; Turkistan 2R.",
+    "review_status": "verified",
+    "special_replacement_rule": "white_half_per_red_republic_cap3",
+    "ip_line": "Britain 2W; France 2W; USA 2W; Ukraine 2R; Makhno 1W; West Ukraine 1R; Belarus 1R; Transcaucasia 1R; Khiva 1R; Astrakhan 2R; Turkistan 2R"
+  },
+  "political-green-27": {
+    "title": "Denikin's Russian Nationalism",
+    "event_effect": "If WHITE controls Britain, France and USA, WHITE gains 2 RS; Estonia 1W; Latvia 1W; Lithuania 1W; Ukraine 2R; Makhno 1R; West Ukraine 2R; Belarus 1R; Transcaucasia 1R; Central Powers 1R; Khiva 1W; Astrakhan 1R.",
+    "review_status": "verified",
+    "special_replacement_rule": "white_all_western_allies_2",
+    "ip_line": "Estonia 1W; Latvia 1W; Lithuania 1W; Ukraine 2R; Makhno 1R; West Ukraine 2R; Belarus 1R; Transcaucasia 1R; Central Powers 1R; Khiva 1W; Astrakhan 1R"
+  },
+  "political-green-28": {
+    "title": "Volunteer Army Political Center",
+    "event_effect": "RED may place NO ACT on any WHITE space without a leader or elite unit; Latvia 1R; Lithuania 1R; Ukraine 1R; Makhno 1R; West Ukraine 2R; Poland 2W.",
+    "review_status": "verified",
+    "pending_no_act": { "actor": "RED", "target": "WHITE", "exclude": ["leader", "elite"] },
+    "ip_line": "Latvia 1R; Lithuania 1R; Ukraine 1R; Makhno 1R; West Ukraine 2R; Poland 2W"
+  },
+  "political-green-29": {
+    "title": "The Legend of the Ice March",
+    "event_effect": "WHITE gains 2 RS; Lithuania 2W; Finland 1W; Britain 1W; France 1W; Khiva 1W; Astrakhan 1W; Czech Legion 2W.",
+    "review_status": "verified",
+    "replacement_steps": { "WHITE": 2 },
+    "ip_line": "Lithuania 2W; Finland 1W; Britain 1W; France 1W; Khiva 1W; Astrakhan 1W; Czech Legion 2W"
+  },
+  "political-green-30": {
+    "title": "Petliura and Pilsudski",
+    "event_effect": "If active, Ukrainian and Polish Political Involvement Tracks each move 1R; Lithuania 2R; Ukraine 2W; Makhno 2R; West Ukraine 2R; Belarus 2R; Poland 2W; Britain 1W; France 1W; Astrakhan 2W.",
+    "review_status": "verified",
+    "pit_shifts": [
+      { "track": "Ukrainian", "delta": 1, "requires_active": true },
+      { "track": "Polish", "delta": 1, "requires_active": true }
+    ],
+    "ip_line": "Lithuania 2R; Ukraine 2W; Makhno 2R; West Ukraine 2R; Belarus 2R; Poland 2W; Britain 1W; France 1W; Astrakhan 2W"
+  },
+  "political-green-31": {
+    "title": "The Ghost of Kerensky",
+    "event_effect": "If active, Socialist Revolutionaries Political Involvement Track 1L; Lithuania 1W; Ukraine 1R; Makhno 1W; West Ukraine 1W; Britain 1R; France 1R; USA 2R; Turkistan 2W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Socialist Revolutionaries", "delta": -1, "requires_active": true },
+    "ip_line": "Lithuania 1W; Ukraine 1R; Makhno 1W; West Ukraine 1W; Britain 1R; France 1R; USA 2R; Turkistan 2W"
+  },
+  "political-green-32": {
+    "title": "Gajda's Anti-Kolchak Efforts",
+    "event_effect": "If active, Socialist Revolutionaries Political Involvement Track 1R; Ukraine 1R; Belarus 2W; USA 2W; Transcaucasia 2R; Khiva 2R; Czech Legion 2R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Socialist Revolutionaries", "delta": 1, "requires_active": true },
+    "ip_line": "Ukraine 1R; Belarus 2W; USA 2W; Transcaucasia 2R; Khiva 2R; Czech Legion 2R"
+  },
+  "political-green-33": {
+    "title": "Kolchak-Allied Unified Policy",
+    "event_effect": "Lithuania 1W; Makhno 1W; West Ukraine 1W; Poland 2R; Transcaucasia 2W; Khiva 2W; Astrakhan 2R; Czech Legion 2W; Turkistan 2R.",
+    "review_status": "verified",
+    "ip_line": "Lithuania 1W; Makhno 1W; West Ukraine 1W; Poland 2R; Transcaucasia 2W; Khiva 2W; Astrakhan 2R; Czech Legion 2W; Turkistan 2R"
+  },
+  "political-green-34": {
+    "title": "Request More Allied Aid",
+    "event_effect": "Roll a die: 1–3 place 1 RED IP on each Republic and WHITE receives 2 RS; 4–6 no special effect. Ukraine 1W; Makhno 1R; Belarus 1R; Britain 1W; France 1W; USA 1W; Czech Legion 2W.",
+    "review_status": "verified",
+    "random_rule": "red_ip_each_republic_and_white_2rs_on_1_to_3",
+    "ip_line": "Ukraine 1W; Makhno 1R; Belarus 1R; Britain 1W; France 1W; USA 1W; Czech Legion 2W"
+  },
+  "political-green-35": {
+    "title": "British Caspian Oil Interests",
+    "event_effect": "If active, Japanese Political Involvement Track 2R; Britain 1W; Ukraine 1R; Makhno 1R; West Ukraine 1R; Transcaucasia 1W; Central Powers 1R; Astrakhan 2W; Turkistan 2W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Japanese", "delta": 2, "requires_active": true },
+    "ip_line": "Britain 1W; Ukraine 1R; Makhno 1R; West Ukraine 1R; Transcaucasia 1W; Central Powers 1R; Astrakhan 2W; Turkistan 2W"
+  },
+  "political-green-36": {
+    "title": "The Central Power Initiative",
+    "event_effect": "If active, Polish Political Involvement Track 2R; Lithuania 1W; Ukraine 1R; West Ukraine 1W; Poland 1R; Britain 1R; France 2R; USA 1R; Central Powers 1W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Polish", "delta": 2, "requires_active": true },
+    "ip_line": "Lithuania 1W; Ukraine 1R; West Ukraine 1W; Poland 1R; Britain 1R; France 2R; USA 1R; Central Powers 1W"
+  },
+  "political-green-37": {
+    "title": "WHITEs Request German Help",
+    "event_effect": "If active, Ukrainian Political Involvement Track 2R; Latvia 1W; Belarus 2W; Poland 1R; Britain 2R; France 2R; USA 2R; Transcaucasia 1R; Central Powers 2W; Astrakhan 1R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Ukrainian", "delta": 2, "requires_active": true },
+    "ip_line": "Latvia 1W; Belarus 2W; Poland 1R; Britain 2R; France 2R; USA 2R; Transcaucasia 1R; Central Powers 2W; Astrakhan 1R"
+  },
+  "political-green-38": {
+    "title": "Support for Latvia's Schiemann",
+    "event_effect": "Allocate 3 faction RS among WHITE controlled Baltic countries; Estonia 1W; Latvia 2W; Lithuania 1W; USA 1R; Central Powers 1W.",
+    "review_status": "verified",
+    "conditional_faction_rs_pool": { "trigger": "at_least_one_white_baltic", "count": 3, "eligible": "white_controlled_baltics" },
+    "ip_line": "Estonia 1W; Latvia 2W; Lithuania 1W; USA 1R; Central Powers 1W"
+  },
+  "political-green-39": {
+    "title": "Baltischen Vertrauensrat",
+    "event_effect": "If active, Ukrainian Political Involvement Track 2L; Estonia 1R; Latvia 1W; Lithuania 1W; Ukraine 1R; West Ukraine 1W; Finland 1W; Britain 1R; Central Powers 2W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Ukrainian", "delta": -2, "requires_active": true },
+    "ip_line": "Estonia 1R; Latvia 1W; Lithuania 1W; Ukraine 1R; West Ukraine 1W; Finland 1W; Britain 1R; Central Powers 2W"
+  },
+  "political-green-40": {
+    "title": "Support for Transcaucasia",
+    "event_effect": "If active, Japanese Political Involvement Track 2R; Estonia 1W; Britain 2W; Transcaucasia 2W; Khiva 2R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Japanese", "delta": 2, "requires_active": true },
+    "ip_line": "Estonia 1W; Britain 2W; Transcaucasia 2W; Khiva 2R"
+  },
+  "political-green-41": {
+    "title": "Support for Astrakhan",
+    "event_effect": "If active, Socialist Revolutionaries Political Involvement Track 2R; Britain 1R; Transcaucasia 1R; Khiva 1R; Astrakhan 2W; Czech Legion 1R; Turkistan 1W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Socialist Revolutionaries", "delta": 2, "requires_active": true },
+    "ip_line": "Britain 1R; Transcaucasia 1R; Khiva 1R; Astrakhan 2W; Czech Legion 1R; Turkistan 1W"
+  },
+  "political-green-42": {
+    "title": "Churchill",
+    "event_effect": "WHITE controlled Britain gains 2 faction RS; Estonia 2W; Ukraine 1R; Finland 2W; Britain 2W; France 1W; USA 1W; Transcaucasia 1R; Central Powers 1R; Astrakhan 2R; Czech Legion 2W; Turkistan 2R.",
+    "review_status": "verified",
+    "faction_replacement_conditional": { "faction": "Britain", "requires_control": "WHITE", "count": 2 },
+    "ip_line": "Estonia 2W; Ukraine 1R; Finland 2W; Britain 2W; France 1W; USA 1W; Transcaucasia 1R; Central Powers 1R; Astrakhan 2R; Czech Legion 2W; Turkistan 2R"
+  },
+  "political-green-43": {
+    "title": "Murmansk Expedition Preparations",
+    "event_effect": "If active, Socialist Revolutionaries Political Involvement Track 2L; Estonia 2W; Lithuania 1R; Finland 2R; Poland 1R; Britain 2W; France 1W; USA 2W; Central Powers 1R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Socialist Revolutionaries", "delta": -2, "requires_active": true },
+    "ip_line": "Estonia 2W; Lithuania 1R; Finland 2R; Poland 1R; Britain 2W; France 1W; USA 2W; Central Powers 1R"
+  },
+  "political-green-44": {
+    "title": "Potatoes and Guns",
+    "event_effect": "If WHITE controls Britain, France and USA, allocate 2 RS to any controlled faction(s); Estonia 1R; Latvia 1R; Lithuania 1R; Ukraine 1R; Makhno 1W; West Ukraine 1W; Poland 2W; Britain 1W; France 1W; USA 2W; Central Powers 1R.",
+    "review_status": "verified",
+    "conditional_faction_rs_pool": { "trigger": "white_all_western_allies", "count": 2, "eligible": "any_white_controlled" },
+    "ip_line": "Estonia 1R; Latvia 1R; Lithuania 1R; Ukraine 1R; Makhno 1W; West Ukraine 1W; Poland 2W; Britain 1W; France 1W; USA 2W; Central Powers 1R"
+  },
+  "political-white-45": {
+    "title": "Polish Expansion",
+    "event_effect": "If active, Polish Political Involvement Track 1R; Lithuania 1R; Ukraine 1R; Makhno 1R; West Ukraine 1R; Belarus 1R; Poland 2W; France 2W; Czech Legion 1W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Polish", "delta": 1, "requires_active": true },
+    "ip_line": "Lithuania 1R; Ukraine 1R; Makhno 1R; West Ukraine 1R; Belarus 1R; Poland 2W; France 2W; Czech Legion 1W"
+  },
+  "political-white-46": {
+    "title": "War Fatigue",
+    "event_effect": "Neither side may spend RS on replacements this turn during Logistics; Belarus 1W; Finland 1R; Poland 2R; France 2R; Transcaucasia 1W; Central Powers 1W; Astrakhan 1W; Czech Legion 1R.",
+    "review_status": "verified",
+    "turn_restrictions": { "allReplacementSpendingBlocked": true },
+    "ip_line": "Belarus 1W; Finland 1R; Poland 2R; France 2R; Transcaucasia 1W; Central Powers 1W; Astrakhan 1W; Czech Legion 1R"
+  },
+  "political-white-47": {
+    "title": "Fear of German Expansion",
+    "event_effect": "FAQ p.7: none of the effects printed on the card are applied.",
+    "review_status": "verified",
+    "errata_refs": "ToCv2 Errata FAQ MAY 2020 v2.3p.pdf#page=7",
+    "influence": []
+  },
+  "political-white-48": {
+    "title": "Allies Reconsider",
+    "event_effect": "Only 2 RS may be spent by WHITE this turn; Poland 1W; Britain 2R; France 1R; USA 1R.",
+    "review_status": "verified",
+    "turn_restrictions": { "whiteRSCap": 2 },
+    "ip_line": "Poland 1W; Britain 2R; France 1R; USA 1R"
+  },
+  "political-white-49": {
+    "title": "National Rada of Galicia",
+    "event_effect": "Ukraine 1W; Makhno 1R; West Ukraine 2W; Poland 1W; Transcaucasia 1R; Khiva 1W; Astrakhan 1R.",
+    "review_status": "verified",
+    "ip_line": "Ukraine 1W; Makhno 1R; West Ukraine 2W; Poland 1W; Transcaucasia 1R; Khiva 1W; Astrakhan 1R"
+  },
+  "political-white-50": {
+    "title": "Turmoil in Ukraine",
+    "event_effect": "Ignore any IPs on Ukraine this Political Phase; spaces with Ukrainian forces may not be activated; Poland 2W; Central Powers 2R.",
+    "review_status": "verified",
+    "turn_restrictions": { "ukraineIpIgnored": true, "ukrainianForceActivationBlocked": true },
+    "ip_line": "Poland 2W; Central Powers 2R"
+  },
+  "political-white-51": {
+    "title": "Bolshevik Agitation in Kyiv",
+    "event_effect": "If active, Ukrainian Political Involvement Track 1R; Ukraine 2R; Makhno 1W; West Ukraine 1W; Poland 2W; Astrakhan 1R; Czech Legion 1W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Ukrainian", "delta": 1, "requires_active": true },
+    "ip_line": "Ukraine 2R; Makhno 1W; West Ukraine 1W; Poland 2W; Astrakhan 1R; Czech Legion 1W"
+  },
+  "political-white-52": {
+    "title": "Moskva Threatens Kyiv",
+    "event_effect": "If active, Ukrainian Political Involvement Track 1R; Ukraine 2W; Makhno 1R; West Ukraine 1R; Belarus 2W; Finland 1W; Poland 1R; Central Powers 1W; Czech Legion 1R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Ukrainian", "delta": 1, "requires_active": true },
+    "ip_line": "Ukraine 2W; Makhno 1R; West Ukraine 1R; Belarus 2W; Finland 1W; Poland 1R; Central Powers 1W; Czech Legion 1R"
+  },
+  "political-white-53": {
+    "title": "Lenin Calls for a Reign of Terror",
+    "event_effect": "If active, Socialist Revolutionaries Political Involvement Track 2R; Estonia 1R; Makhno 2R; Britain 2W; Czech Legion 2W; Turkistan 2R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Socialist Revolutionaries", "delta": 2, "requires_active": true },
+    "ip_line": "Estonia 1R; Makhno 2R; Britain 2W; Czech Legion 2W; Turkistan 2R"
+  },
+  "political-white-54": {
+    "title": "Chelyabinsk Incident",
+    "event_effect": "Britain 1W; France 1W; USA 1W; Finland 1R; Khiva 1R; Czech Legion 2W.",
+    "review_status": "verified",
+    "ip_line": "Britain 1W; France 1W; USA 1W; Finland 1R; Khiva 1R; Czech Legion 2W"
+  },
+  "political-white-55": {
+    "title": "Litbel Proclaimed",
+    "event_effect": "RED gains 2 RS if Lithuania and Belarus are both RED controlled; Estonia 2W; Latvia 2W; Lithuania 2R; Ukraine 1W; Belarus 2R; Finland 1W; Poland 1R; Turkistan 1R.",
+    "review_status": "verified",
+    "special_replacement_rule": "red_lithuania_belarus_2",
+    "ip_line": "Estonia 2W; Latvia 2W; Lithuania 2R; Ukraine 1W; Belarus 2R; Finland 1W; Poland 1R; Turkistan 1R"
+  },
+  "political-white-56": {
+    "title": "Estonia Toilers' Commune",
+    "event_effect": "RED controlled Estonia gains 1 faction RS; Estonia 2R; Latvia 2R; Lithuania 1R; Ukraine 1W; Poland 1W; Khiva 1W; Astrakhan 1W; Turkistan 1R.",
+    "review_status": "verified",
+    "faction_replacement_conditional": { "faction": "Estonia", "requires_control": "RED", "count": 1 },
+    "ip_line": "Estonia 2R; Latvia 2R; Lithuania 1R; Ukraine 1W; Poland 1W; Khiva 1W; Astrakhan 1W; Turkistan 1R"
+  },
+  "political-white-57": {
+    "title": "A Girl and a Gun",
+    "event_effect": "Roll a die: 1–5 Lenin is wounded and flips to back side (no effect if already wounded); 6 Lenin is removed from game. Estonia 1W; Latvia 1W; Ukraine 1W; Makhno 1W; West Ukraine 1R; Finland 1R; Poland 1R; USA 1R; Transcaucasia 1W; Khiva 1W; Astrakhan 1R; Turkistan 1R.",
+    "review_status": "verified",
+    "random_rule": "lenin_wounded_on_1_to_5_removed_on_6",
+    "ip_line": "Estonia 1W; Latvia 1W; Ukraine 1W; Makhno 1W; West Ukraine 1R; Finland 1R; Poland 1R; USA 1R; Transcaucasia 1W; Khiva 1W; Astrakhan 1R; Turkistan 1R"
+  },
+  "political-white-58": {
+    "title": "Armistice of Compiegne Article 12",
+    "event_effect": "If active, Polish Political Involvement Track 2R; Latvia 1W; Lithuania 1W; Belarus 1R; Finland 1R; Poland 1W; Britain 2R; Transcaucasia 1W; Astrakhan 1W; Turkistan 2R.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Polish", "delta": 2, "requires_active": true },
+    "ip_line": "Latvia 1W; Lithuania 1W; Belarus 1R; Finland 1R; Poland 1W; Britain 2R; Transcaucasia 1W; Astrakhan 1W; Turkistan 2R"
+  },
+  "political-white-59": {
+    "title": "Versailles Recognizes WHITEs",
+    "event_effect": "If Britain, France and USA are WHITE controlled, WHITE gains 2 RS; Lithuania 2W; Ukraine 2R; West Ukraine 1R; Belarus 1W; Poland 2R; Britain 1W; France 2W; USA 1W.",
+    "review_status": "verified",
+    "special_replacement_rule": "white_all_western_allies_2",
+    "ip_line": "Lithuania 2W; Ukraine 2R; West Ukraine 1R; Belarus 1W; Poland 2R; Britain 1W; France 2W; USA 1W"
+  },
+  "political-white-60": {
+    "title": "Clemenceau Urges Action",
+    "event_effect": "WHITE controlled Czech Legion gains 1 faction RS; Latvia 1R; Lithuania 1R; Finland 1R; Britain 1W; France 1W; USA 1W; Khiva 1R; Czech Legion 2W.",
+    "review_status": "verified",
+    "faction_replacement_conditional": { "faction": "Czech Legion", "requires_control": "WHITE", "count": 1 },
+    "ip_line": "Latvia 1R; Lithuania 1R; Finland 1R; Britain 1W; France 1W; USA 1W; Khiva 1R; Czech Legion 2W"
+  },
+  "political-white-61": {
+    "title": "Lloyd George Expresses Reservations",
+    "event_effect": "If active, Polish Political Involvement Track 2R; Finland 1R; Britain 1R; France 1R; USA 1R; Astrakhan 1W; Turkistan 1W.",
+    "review_status": "verified",
+    "pit_shift": { "track": "Polish", "delta": 2, "requires_active": true },
+    "ip_line": "Finland 1R; Britain 1R; France 1R; USA 1R; Astrakhan 1W; Turkistan 1W"
+  },
+  "political-white-62": {
+    "title": "Wilson's Mess of Pottage",
+    "event_effect": "Ukraine 1R; Finland 1W; Britain 1R; France 1R; USA 2R; Central Powers 1W; Khiva 1W.",
+    "review_status": "verified",
+    "ip_line": "Ukraine 1R; Finland 1W; Britain 1R; France 1R; USA 2R; Central Powers 1W; Khiva 1W"
+  },
+  "political-white-63": {
+    "title": "Russian Roulette 613",
+    "event_effect": "May be selected by either side. Selecting side may replace one random card in both WHITE and RED Political Boxes with a random PC in each. If randomly generated, no effect.",
+    "review_status": "verified",
+    "special_political_rule": "selected_side_may_replace_one_pc_in_both_boxes"
+  },
+  "political-white-64": {
+    "title": "A Nest of Spies",
+    "event_effect": "Special PC; cannot be selected by either side. Roll: 1–3 VC leader (RED if tied) may replace all PCs in one RED or WHITE box; 4–5 VC leader may negate all IP on one faction and move its FCM one box without entering/leaving control; 6 VC trailer chooses either option.",
+    "review_status": "verified",
+    "selectable_by_player": false,
+    "special_political_rule": "nest_of_spies"
+  },
+  "political-white-65": {
+    "title": "Independence Movements",
+    "event_effect": "Special PC; cannot be selected by either side. Republic FCMs cannot move this Political Phase; ignore all IPs on them.",
+    "review_status": "verified",
+    "selectable_by_player": false,
+    "special_political_rule": "ignore_republic_ip_this_phase"
+  },
+  "political-white-66": {
+    "title": "Anarchy in Russia",
+    "event_effect": "Special PC; cannot be selected by either side. Discard and ignore all PCs in Political Boxes; reshuffle all PCs except 64, 65, 66; draw six random PCs, two per box; place 64–66 at bottom of draw deck.",
+    "review_status": "verified",
+    "selectable_by_player": false,
+    "special_political_rule": "discard_reshuffle_draw_six"
+  }
+}

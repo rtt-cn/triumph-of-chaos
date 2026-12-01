@@ -1,0 +1,15 @@
+﻿source,decoded,source_sha256,key_hex,decoded_bytes,command_segments,replacement_chars,begin_save,end_save,stack_records
+TofC_v2.1_r2/1918,data/vassal-saves/1918.txt,7c0181eafcf554e1f8782966629343a89e53b0bb52652eb7e02fb947f3b80f59,37,364327,916,0,1,1,112
+TofC_v2.1_r2/1918 Scenation Setup v1.vsav,data/vassal-saves/1918 Scenation Setup v1.txt,0f9469622d1507ed3b9df8b2c26f755d0906cc2003b3688a50cce81a5d6b21b5,c1,523123,1160,0,1,1,332
+TofC_v2.1_r2/1918 Scenation Setup v2.vsav,data/vassal-saves/1918 Scenation Setup v2.txt,b472a7496461ca570174d164f96272bb978542325d9be1a1056e43fce418e8d0,5e,558825,1188,0,1,1,326
+TofC_v2.1_r2/1918 Scenation Setup v4.vsav,data/vassal-saves/1918 Scenation Setup v4.txt,29998ee0f3531703f06a7558901d67fbd48fd709cac492ff03f77db456f82170,a8,572147,1252,0,1,1,335
+TofC_v2.1_r2/1919,data/vassal-saves/1919.txt,539671458d128e73888ebcf50686e115a00a811f60a111a25cb3cab488162946,2f,368437,998,0,1,1,134
+TofC_v2.1_r2/campaign,data/vassal-saves/campaign.txt,6fb20238c6fe1cbdbaab2c1cca9242b576d305fcc6dbb1d378d2a7d3a6519448,c8,380009,939,0,1,1,130
+TofC_v2.1_r2/Campaign Setup v2.vsav,data/vassal-saves/Campaign Setup v2.txt,c052184a60b400e4d1d88c2130c905261b689acfad9688437cd4d05c29f155c0,66,607466,1237,0,1,1,368
+TofC_v2.1_r2/Campaign Setup v3.vsav,data/vassal-saves/Campaign Setup v3.txt,38fbdb626991979fd7c134de25f378462d0b246a9ddd6ac2b88fd7596551fc48,77,644045,1277,0,1,1,365
+TofC_v2.1_r2/Campaign Setup v4.vsav,data/vassal-saves/Campaign Setup v4.txt,b337e9bd54b84de61917a88c6b79c61307a6e1fc2af68ae712614f077683afc3,95,655648,1329,0,1,1,372
+TofC_v2.1_r2/Campaign Setup.vsav,data/vassal-saves/Campaign Setup.txt,b509918930aabe7057f26e14ee8d5916326bb5f3a523e9bfb5bf5c6f60e74ea9,a6,653531,1324,0,1,1,370
+TofC_v2.1_r2/FullCamp,data/vassal-saves/FullCamp.txt,c16a3dbfb3eb1d2d6119e4bf1a17128884f93ff76282ad67035e60d719ed4281,33,270121,901,0,1,1,130
+TofC_v2.1_r2/Intro1918,data/vassal-saves/Intro1918.txt,85b7a0ce026dd950a4665f73b0b57c692a1ddfa8ef37cbde82925b2df9c893dc,1f,262624,882,0,1,1,115
+TofC_v2.1_r2/Intro1919,data/vassal-saves/Intro1919.txt,5cade739b1ef69f4f9708b09e624c3acc2e5850ca008db6c9843d70a9175839b,ca,351824,970,0,1,1,139
+TofC_v2.1_r2/Setup New.vsav,data/vassal-saves/Setup New.txt,eb80ec84af8eb72994041c756cb4f83037cb5a01fc8c31acbaf4215552fc2581,ca,537287,1321,0,1,1,432

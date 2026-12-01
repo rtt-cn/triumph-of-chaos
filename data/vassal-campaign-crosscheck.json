@@ -1,0 +1,90 @@
+{
+  "source": "TofC_v2.1_r2/Campaign Setup v4.vsav",
+  "authority": {
+    "opening": "Supplement §14.1 and paper map, with FAQ corrections",
+    "vassal": "cross_check_only"
+  },
+  "paperPrintedLocations": 83,
+  "vassalZoneLocations": 89,
+  "paperLocationsFoundInVassal": 83,
+  "vassalMapStacks": 129,
+  "vassalMatchedPieceSlots": 159,
+  "vassalPiecesWithoutMapZone": 46,
+  "vassalOnlyLocations": [
+    {
+      "zone_id": "zone-267",
+      "name": "Dzhanatala",
+      "pieces": [
+        {
+          "name": "Stalin",
+          "slot_id": "2884",
+          "source_offset": 93318
+        }
+      ]
+    },
+    {
+      "zone_id": "zone-275",
+      "name": "Nikolaevsk",
+      "pieces": [
+        {
+          "name": "Kappel",
+          "slot_id": "2895",
+          "source_offset": 109636
+        }
+      ]
+    },
+    {
+      "zone_id": "zone-277",
+      "name": "Sorocinsk",
+      "pieces": [
+        {
+          "name": "Syrovy",
+          "slot_id": "2901",
+          "source_offset": 11443
+        }
+      ]
+    },
+    {
+      "zone_id": "zone-229",
+      "name": "Togovaya",
+      "pieces": [
+        {
+          "name": "Denikin",
+          "slot_id": "2946",
+          "source_offset": 95263
+        }
+      ]
+    },
+    {
+      "zone_id": "zone-240",
+      "name": "Armavir",
+      "pieces": [
+        {
+          "name": "Krasnov",
+          "slot_id": "2940",
+          "source_offset": 93409
+        }
+      ]
+    },
+    {
+      "zone_id": "zone-141",
+      "name": "Cherkasy",
+      "pieces": [
+        {
+          "name": "Eichhorn",
+          "slot_id": "2891",
+          "source_offset": 81683
+        }
+      ]
+    }
+  ],
+  "unresolvedInstances": [
+    {
+      "type": "unmatched_instance",
+      "stack_id": "1551571970486",
+      "instance_id": "1551571970485",
+      "source_offset": 262417
+    }
+  ],
+  "note": "Vassal presence at a paper location does not verify identity, face side, control, or all printed setup flags. The six extra coordinates are kept as differences, not imported into the authoritative opening."
+}

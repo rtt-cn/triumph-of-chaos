@@ -1,0 +1,73 @@
+:root { color-scheme: dark; font: 15px/1.4 system-ui, sans-serif; }
+body { margin: 0; background: #191c1d; color: #ece9df; }
+header, aside { color: #191c1d; }
+#mapwrap, #map { width: 2670px; height: 2070px; }
+#map { background: #8b846e url("assets/maps/ToCv2%20Map%20Reduced%20v3.jpg") center/100% 100% no-repeat; }
+#map.hide-pieces :is(#pieces, #track-markers) { display: none; }
+#map-spaces, #pieces, #track-markers { position: absolute; inset: 0; pointer-events: none; }
+#track-markers img { position: absolute; translate: -50% -50%; pointer-events: auto; filter: drop-shadow(1px 1px 1px #0008); }
+.map-space, .piece { position: absolute; pointer-events: auto; }
+.map-space { transform: translate(-50%, -50%); width: 34px; height: 34px; border-radius: 50%; border: 3px solid transparent; background: transparent; outline: none; padding: 0 !important; }
+.map-space:hover, .map-space:focus-visible { border-color: #fff; }
+.map-space.highlight { border-color: #ffef00; box-shadow: 0 0 3px #000, inset 0 0 3px #000; cursor: pointer; }
+.map-space.destination { z-index: 2000; }
+.map-space.selected, .map-space.menu-selected { border-color: #00ecff; }
+.piece { display: grid; place-items: center; height: 30px; border: 0; outline: 1px solid #171717; background: #d9d1b5; color: #111; font-size: 10px; white-space: normal; line-height: 1; padding: 0 !important; box-shadow: 1px 2px 3px #0009; cursor: pointer; }
+#pieces .piece { translate: -50% -50%; }
+.piece img { display: block; width: auto; height: 30px; pointer-events: none; }
+.piece.unmatched { width: 56px; padding: 2px !important; }
+.piece.unmatched.red { background: #a83229; color: #fff; }
+.piece.unmatched.white { background: #f4e8c9; }
+.piece.highlight { outline: 2px solid #7cff00; }
+.piece.selected, .piece.menu-selected, .piece:focus-visible { outline: 3px solid #00ecff; }
+#sidebar { display: grid; gap: 10px; width: min(100%, 1200px); margin: 12px auto; padding: 0 12px; box-sizing: border-box; }
+.panel, .aid-panel { border: 1px solid #4d575a; background: #262c2d; }
+.panel { padding: 10px; }
+.panel h2 { margin: 0 0 8px; font-size: 1rem; color: #eadfc4; }
+#toolbar #hand-button, #toolbar #map-button, #toolbar #aids-button { padding: 0 9px; font-size: 14px; }
+#actions { clear: both; float: none; flex-direction: row; justify-content: start; max-height: 25dvh; overflow-y: auto; }
+#actions:empty { display: none; }
+.action-button { padding: 4px 8px; text-align: left; white-space: normal; border: 1px solid #899394; background: #445056; color: white; cursor: pointer; }
+.action-button:hover { background: #5c6c70; }
+#hand, #political-cards, #reserve-pieces { display: flex; flex-wrap: wrap; gap: 10px; }
+#reserve-pieces .piece { position: relative; }
+#reserve-target.highlight { outline: 3px solid #ffef00; }
+.card { display: block; width: 112px; padding: 0 !important; border: 0; border-radius: 5px; outline: none; background: transparent; }
+.card img { width: 100%; display: block; }
+.card.highlight { outline: 3px solid #ffef00; cursor: pointer; }
+.card.menu-selected, .card:focus-visible { outline: 3px solid #00ecff; }
+#toc-menu { position: fixed; z-index: 800; min-width: 155px; max-width: min(330px, 95vw); max-height: 65vh; overflow-y: auto; color: #111; }
+#toc-menu li { padding: 0; }
+#toc-menu li.title { padding: 4px 8px; }
+#toc-menu button { display: block; width: 100%; text-align: left; padding: 5px 8px; white-space: normal; color: inherit; border: 0; background: transparent; outline: none; }
+#toc-menu button:focus-visible { outline: 2px solid #1874b4; outline-offset: -2px; }
+#toc-menu button:disabled { color: #666; }
+#card-preview { position: fixed; left: 8px; top: 70px; z-index: 799; width: min(215px, 32vw); max-height: 65vh; object-fit: contain; pointer-events: none; }
+#status { color: #111; background: #f4ead3; }
+#status:empty { display: none; }
+#aids { display: grid; gap: 10px; }
+.aid-panel > summary { display: block; cursor: pointer; }
+.aid-panel > summary::-webkit-details-marker { display: none; }
+.aid-panel > summary:hover { background: #353f42; }
+.aid-panel > summary:focus-visible { outline: 2px solid #eadfc4; outline-offset: -2px; }
+.aid-panel h2 { display: flex; align-items: center; justify-content: space-between; margin: 0; padding: 8px 12px; font-size: 1rem; color: #eadfc4; }
+.aid-toggle { width: 22px; height: 22px; }
+.aid-panel[open] > summary .aid-toggle-vertical { display: none; }
+.aid-content { padding: 10px; border-top: 1px solid #4d575a; }
+#political-offer { margin-bottom: 10px; }
+#political-offer h3 { margin: 0 0 8px; font-size: 1rem; color: #eadfc4; }
+#aids nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+#aids nav button { border: 1px solid #687a7e; color: #ece9df; background: #353f42; padding: 5px 9px; cursor: pointer; }
+#aids nav button[aria-pressed=true] { background: #d6cbb2; color: #1a2224; }
+.aid-board { position: relative; isolation: isolate; background: #ddd2ba center / 100% 100% no-repeat; }
+.aid-piece { position: absolute; translate: -50% -50%; }
+img.aid-piece, .aid-stack img { filter: drop-shadow(1px 2px 1px #0009); }
+.aid-stack { padding: 0 !important; background: none; border: 0; cursor: pointer; }
+.aid-stack img { position: absolute; left: 50%; top: 50%; translate: -50% -50%; transform: translate(var(--stack-offset), calc(-1 * var(--stack-offset))); }
+.aid-stack[aria-expanded=true] { z-index: 2; outline: 1px solid #f8e369; }
+.aid-stack[aria-expanded=true] img { transform: translate(var(--fan-x), var(--fan-y)); }
+.aid-vacant { display: grid; place-items: center; box-sizing: border-box; background: #263438e8; border: 1px dashed #cbc4a9; color: #fff4db; font-size: clamp(6px, 1vw, 12px); font-weight: 600; }
+.aid-badge { color: white; background: #252726; font-size: clamp(8px, 1.5vw, 12px); font-weight: 600; text-align: center; border-radius: 3px; padding: 0 2px; pointer-events: none; }
+.aid-stack .aid-badge { position: absolute; right: 0; bottom: 0; }
+@media (max-width: 640px) { .card { width: 86px; } #sidebar { padding: 0 6px; } }
+@media (hover: none) { #card-preview { display: none; } }

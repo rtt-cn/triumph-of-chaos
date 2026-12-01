@@ -1,0 +1,10 @@
+{
+  "name": "triumph-of-chaos-rtt",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.cjs",
+    "test:playthrough": "node tools/playtest-machine.cjs --seed=14327 --out=data/playtest-traces/campaign-14327.json",
+    "test:red": "node tools/check-red-baseline.cjs",
+    "test:audit": "node tools/audit-test-suite.cjs"
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "action-red-01": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-1.png"
+  },
+  "action-red-02": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-2.png"
+  },
+  "action-red-03": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-3.png"
+  },
+  "action-red-04": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-4.png"
+  },
+  "action-red-05": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-5.png"
+  },
+  "action-red-06": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-6.png"
+  },
+  "action-red-07": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-7.png"
+  },
+  "action-red-08": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-8.png"
+  },
+  "action-red-09": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-9.png"
+  },
+  "action-red-10": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-10.png"
+  },
+  "action-red-11": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-11.png"
+  },
+  "action-red-12": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-12.png"
+  },
+  "action-red-13": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-13.png"
+  },
+  "action-red-14": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-14.png"
+  },
+  "action-red-15": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-15.png"
+  },
+  "action-red-16": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-16.png"
+  },
+  "action-red-17": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-17.png"
+  },
+  "action-red-18": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-18.png"
+  },
+  "action-red-19": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-19.png"
+  },
+  "action-red-20": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-20.png"
+  },
+  "action-red-21": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-21.png"
+  },
+  "action-red-22": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-22.png"
+  },
+  "action-red-23": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-23.png"
+  },
+  "action-red-24": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-24.png"
+  },
+  "action-red-25": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-25.png"
+  },
+  "action-red-26": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-26.png"
+  },
+  "action-red-27": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-27.png"
+  },
+  "action-red-28": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-28.png"
+  },
+  "action-red-29": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-29.png"
+  },
+  "action-red-30": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-30.png"
+  },
+  "action-red-31": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-31.png"
+  },
+  "action-red-32": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-32.png"
+  },
+  "action-red-33": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-33.png"
+  },
+  "action-red-34": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-34.png"
+  },
+  "action-red-35": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-35.png"
+  },
+  "action-red-36": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-36.png"
+  },
+  "action-red-37": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-37.png"
+  },
+  "action-red-38": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-38.png"
+  },
+  "action-red-39": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-39.png"
+  },
+  "action-red-40": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-40.png"
+  },
+  "action-red-41": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-41.png"
+  },
+  "action-red-42": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-42.png"
+  },
+  "action-red-43": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-43.png"
+  },
+  "action-red-44": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-44.png"
+  },
+  "action-red-45": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-45.png"
+  },
+  "action-red-46": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-46.png"
+  },
+  "action-red-47": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-47.png"
+  },
+  "action-red-48": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-48.png"
+  },
+  "action-red-49": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-49.png"
+  },
+  "action-red-50": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-50.png"
+  },
+  "action-red-51": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-51.png"
+  },
+  "action-red-52": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-52.png"
+  },
+  "action-red-53": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-53.png"
+  },
+  "action-red-54": {
+    "value": 1,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-54.png"
+  },
+  "action-red-55": {
+    "value": null,
+    "value_type": "variable_influence",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-Red-55.png"
+  },
+  "action-white-01": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-1.png"
+  },
+  "action-white-02": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-2.png"
+  },
+  "action-white-03": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-3.png"
+  },
+  "action-white-04": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-4.png"
+  },
+  "action-white-05": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-5.png"
+  },
+  "action-white-06": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-6.png"
+  },
+  "action-white-07": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-7.png"
+  },
+  "action-white-08": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-8.png"
+  },
+  "action-white-09": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-9.png"
+  },
+  "action-white-10": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-10.png"
+  },
+  "action-white-11": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-11.png"
+  },
+  "action-white-12": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-12.png"
+  },
+  "action-white-13": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-13.png"
+  },
+  "action-white-14": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-14.png"
+  },
+  "action-white-15": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-15.png"
+  },
+  "action-white-16": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-16.png"
+  },
+  "action-white-17": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-17.png"
+  },
+  "action-white-18": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-18.png"
+  },
+  "action-white-19": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-19.png"
+  },
+  "action-white-20": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-20.png"
+  },
+  "action-white-21": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-21.png"
+  },
+  "action-white-22": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-22.png"
+  },
+  "action-white-23": {
+    "value": 2,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-23.png"
+  },
+  "action-white-24": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-24.png"
+  },
+  "action-white-25": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-25.png"
+  },
+  "action-white-26": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-26.png"
+  },
+  "action-white-27": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-27.png"
+  },
+  "action-white-28": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-28.png"
+  },
+  "action-white-29": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-29.png"
+  },
+  "action-white-30": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-30.png"
+  },
+  "action-white-31": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-31.png"
+  },
+  "action-white-32": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-32.png"
+  },
+  "action-white-33": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-33.png"
+  },
+  "action-white-34": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-34.png"
+  },
+  "action-white-35": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-35.png"
+  },
+  "action-white-36": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-36.png"
+  },
+  "action-white-37": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-37.png"
+  },
+  "action-white-38": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-38.png"
+  },
+  "action-white-39": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-39.png"
+  },
+  "action-white-40": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-40.png"
+  },
+  "action-white-41": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-41.png"
+  },
+  "action-white-42": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-42.png"
+  },
+  "action-white-43": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-43.png"
+  },
+  "action-white-44": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-44.png"
+  },
+  "action-white-45": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-45.png"
+  },
+  "action-white-46": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-46.png"
+  },
+  "action-white-47": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-47.png"
+  },
+  "action-white-48": {
+    "value": 5,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-48.png"
+  },
+  "action-white-49": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-49.png"
+  },
+  "action-white-50": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-50.png"
+  },
+  "action-white-51": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-51.png"
+  },
+  "action-white-52": {
+    "value": 3,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-52.png"
+  },
+  "action-white-53": {
+    "value": 4,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-53.png"
+  },
+  "action-white-54": {
+    "value": 1,
+    "value_type": "fixed",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-54.png"
+  },
+  "action-white-55": {
+    "value": null,
+    "value_type": "variable_influence",
+    "value_review_status": "verified_visual",
+    "source_ref": "assets/cards/action/AC-White-55.png"
+  }
+}

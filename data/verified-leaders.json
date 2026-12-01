@@ -1,0 +1,818 @@
+{
+  "lc-brn-anselme": {
+    "title": "d’Anselme",
+    "ratings": {
+      "W": 2,
+      "P": 1,
+      "R": 1,
+      "C": 2,
+      "E": 1
+    },
+    "affiliation": "France",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Anselme.png"
+  },
+  "lc-brn-archduke": {
+    "title": "Archduke Wilhelm",
+    "ratings": {
+      "W": 2,
+      "P": 1,
+      "R": 2,
+      "C": 1,
+      "E": 1
+    },
+    "affiliation": "Ukraine",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Archduke.png"
+  },
+  "lc-brn-eichhorn": {
+    "title": "Eichhorn",
+    "ratings": {
+      "W": 2,
+      "P": 2,
+      "R": 3,
+      "C": 2,
+      "E": 2
+    },
+    "affiliation": "Central Powers",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Eichhorn.png"
+  },
+  "lc-brn-graves": {
+    "title": "Graves",
+    "ratings": {
+      "W": 3,
+      "P": 1,
+      "R": 3,
+      "C": 3,
+      "E": 1
+    },
+    "affiliation": "USA",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Graves.png"
+  },
+  "lc-brn-haller": {
+    "title": "Haller",
+    "ratings": {
+      "W": 3,
+      "P": 3,
+      "R": 3,
+      "C": 4,
+      "E": 1
+    },
+    "affiliation": "Poland",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Haller.png"
+  },
+  "lc-brn-ironside": {
+    "title": "Ironside",
+    "ratings": {
+      "W": 3,
+      "P": 2,
+      "R": 3,
+      "C": 2,
+      "E": 2
+    },
+    "affiliation": "Britain",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Ironside.png"
+  },
+  "lc-brn-kappel": {
+    "title": "Kappel",
+    "ratings": {
+      "W": 3,
+      "P": 4,
+      "R": 3,
+      "C": 3,
+      "E": 4
+    },
+    "affiliation": "Soc Rev/WHITEs",
+    "rule_refs": [
+      "12.71",
+      "13.6"
+    ],
+    "special_text": "Coffin alternate state; Socialist Revolutionary rules apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Kappel.png"
+  },
+  "lc-brn-makhno": {
+    "title": "Makhno",
+    "ratings": {
+      "W": 5,
+      "P": 5,
+      "R": 3,
+      "C": 3,
+      "E": 5
+    },
+    "affiliation": "Makhno",
+    "rule_refs": [
+      "8.422",
+      "7.25"
+    ],
+    "special_text": "Cavalry surprise and Makhno activation rules apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Makhno.png"
+  },
+  "lc-brn-mannerheim": {
+    "title": "Mannerheim",
+    "ratings": {
+      "W": 3,
+      "P": 3,
+      "R": 3,
+      "C": 3,
+      "E": 3
+    },
+    "affiliation": "Finland",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Mannerheim.png"
+  },
+  "lc-brn-pavlenko": {
+    "title": "Omelianovych-Pavlenko",
+    "ratings": {
+      "W": 4,
+      "P": 2,
+      "R": 3,
+      "C": 3,
+      "E": 2
+    },
+    "affiliation": "West Ukraine",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Pavlenko.png"
+  },
+  "lc-brn-petliura": {
+    "title": "Petliura",
+    "ratings": {
+      "W": 2,
+      "P": 1,
+      "R": 2,
+      "C": 2,
+      "E": 1
+    },
+    "affiliation": "Ukraine",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Petliura.png"
+  },
+  "lc-brn-pilsudski": {
+    "title": "Pilsudski",
+    "ratings": {
+      "W": 3,
+      "P": 3,
+      "R": 4,
+      "C": 4,
+      "E": 3
+    },
+    "affiliation": "Poland",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Pilsudski.png"
+  },
+  "lc-brn-syrovy": {
+    "title": "Syrovy",
+    "ratings": {
+      "W": 3,
+      "P": 3,
+      "R": 4,
+      "C": 3,
+      "E": 3
+    },
+    "affiliation": "Czech Legion",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-Syrovy.png"
+  },
+  "lc-brn-vdgoltz": {
+    "title": "von der Goltz",
+    "ratings": {
+      "W": 2,
+      "P": 2,
+      "R": 2,
+      "C": 2,
+      "E": 2
+    },
+    "affiliation": "Whites/Green",
+    "rule_refs": [
+      "12.71",
+      "13.1"
+    ],
+    "special_text": "May become Green; von der Goltz special rules apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Brn-vdGoltz.png"
+  },
+  "lc-red-antonov": {
+    "title": "Antonov-Ovseyenko",
+    "ratings": {
+      "W": 3,
+      "P": 3,
+      "R": 3,
+      "C": 3,
+      "E": 3
+    },
+    "affiliation": "Trotsky",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Antonov.png"
+  },
+  "lc-red-blyukher": {
+    "title": "Blyukher",
+    "ratings": {
+      "W": 3,
+      "P": 5,
+      "R": 4,
+      "C": 3,
+      "E": 5
+    },
+    "affiliation": null,
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Blyukher.png"
+  },
+  "lc-red-brusilov": {
+    "title": "Brusilov",
+    "ratings": {
+      "W": 4,
+      "P": 4,
+      "R": 4,
+      "C": 4,
+      "E": 3
+    },
+    "affiliation": null,
+    "rule_refs": [
+      "12.71"
+    ],
+    "special_text": "May switch to WHITE in alternate state.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Brusilov.png"
+  },
+  "lc-red-budyenny": {
+    "title": "Budyenny",
+    "ratings": {
+      "W": 4,
+      "P": 5,
+      "R": 4,
+      "C": 4,
+      "E": 5
+    },
+    "affiliation": "Stalin",
+    "rule_refs": [
+      "8.422"
+    ],
+    "special_text": "Cavalry surprise rule applies.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Budyenny.png"
+  },
+  "lc-red-egorov": {
+    "title": "Egorov",
+    "ratings": {
+      "W": 2,
+      "P": 2,
+      "R": 3,
+      "C": 2,
+      "E": 2
+    },
+    "affiliation": "Stalin",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Egorov.png"
+  },
+  "lc-red-frunze": {
+    "title": "Frunze",
+    "ratings": {
+      "W": 3,
+      "P": 4,
+      "R": 2,
+      "C": 3,
+      "E": 4
+    },
+    "affiliation": "Stalin",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Frunze.png"
+  },
+  "lc-red-gaikhan": {
+    "title": "Ghai-Khan",
+    "ratings": {
+      "W": 3,
+      "P": 5,
+      "R": 4,
+      "C": 3,
+      "E": 5
+    },
+    "affiliation": "Trotsky",
+    "rule_refs": [
+      "8.422"
+    ],
+    "special_text": "Cavalry surprise rule applies.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-GaiKhan.png"
+  },
+  "lc-red-lenin": {
+    "title": "Lenin",
+    "ratings": {
+      "W": 2,
+      "P": 1,
+      "R": 1,
+      "C": 2,
+      "E": 1
+    },
+    "affiliation": null,
+    "rule_refs": [
+      "12.5",
+      "12.71",
+      "11.3"
+    ],
+    "special_text": "Leader loss, wounded state and Lenin death rules apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Lenin.png"
+  },
+  "lc-red-mironov": {
+    "title": "Mironov",
+    "ratings": {
+      "W": 3,
+      "P": 3,
+      "R": 2,
+      "C": 3,
+      "E": 3
+    },
+    "affiliation": null,
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Mironov.png"
+  },
+  "lc-red-satlin": {
+    "title": "Stalin",
+    "ratings": {
+      "W": 2,
+      "P": 1,
+      "R": 2,
+      "C": 3,
+      "E": 1
+    },
+    "affiliation": "Stalin",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Satlin.png"
+  },
+  "lc-red-stalin": {
+    "title": "Zhukov",
+    "ratings": {
+      "W": 2,
+      "P": 2,
+      "R": 2,
+      "C": 4,
+      "E": 2
+    },
+    "affiliation": "Stalin",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Stalin.png"
+  },
+  "lc-red-trotsky": {
+    "title": "Trotsky",
+    "ratings": {
+      "W": 3,
+      "P": 4,
+      "R": 4,
+      "C": 4,
+      "E": 3
+    },
+    "affiliation": "Trotsky",
+    "rule_refs": [
+      "7.32",
+      "7.33",
+      "11.3",
+      "12.6"
+    ],
+    "special_text": "Unit repair, propaganda, death and Trotsky rail rules apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Trotsky.png"
+  },
+  "lc-red-tuhkachevsky": {
+    "title": "Tukhachevsky",
+    "ratings": {
+      "W": 2,
+      "P": 4,
+      "R": 3,
+      "C": 3,
+      "E": 4
+    },
+    "affiliation": "Trotsky",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Tuhkachevsky.png"
+  },
+  "lc-red-vatzetis": {
+    "title": "Vatzetis",
+    "ratings": {
+      "W": 2,
+      "P": 3,
+      "R": 3,
+      "C": 4,
+      "E": 2
+    },
+    "affiliation": "Trotsky",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Vatzetis.png"
+  },
+  "lc-red-voroshilov": {
+    "title": "Voroshilov",
+    "ratings": {
+      "W": 2,
+      "P": 1,
+      "R": 2,
+      "C": 2,
+      "E": 1
+    },
+    "affiliation": "Stalin",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Red-Voroshilov.png"
+  },
+  "lc-wh-archduke": {
+    "title": "Archduke Wilhelm",
+    "ratings": {
+      "W": 2,
+      "P": 1,
+      "R": 2,
+      "C": 1,
+      "E": 1
+    },
+    "affiliation": "Ukraine",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Archduke.png",
+    "playable": false,
+    "variantOf": "lc-brn-archduke"
+  },
+  "lc-wh-belsky": {
+    "title": "Belsky",
+    "ratings": {
+      "W": 3,
+      "P": 3,
+      "R": 3,
+      "C": 3,
+      "E": 3
+    },
+    "affiliation": "WHITEs",
+    "rule_refs": [],
+    "special_text": "May command any WHITE units; has no camp, so In Fighting does not affect him.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Belsky.png"
+  },
+  "lc-wh-bogo": {
+    "title": "Bogayevsky",
+    "ratings": {
+      "W": 2,
+      "P": 3,
+      "R": 3,
+      "C": 2,
+      "E": 3
+    },
+    "affiliation": "Don Cossacks",
+    "rule_refs": [
+      "12.71"
+    ],
+    "special_text": "Don Cossack non-cooperation alternate state applies.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Bogo.png"
+  },
+  "lc-wh-denikin": {
+    "title": "Denikin",
+    "ratings": {
+      "W": 4,
+      "P": 3,
+      "R": 4,
+      "C": 4,
+      "E": 3
+    },
+    "affiliation": "AFSR",
+    "rule_refs": [
+      "11.52"
+    ],
+    "special_text": "Leader IP purchase modifier applies.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Denikin.png"
+  },
+  "lc-wh-dutov": {
+    "title": "Dutov",
+    "ratings": {
+      "W": 2,
+      "P": 3,
+      "R": 3,
+      "C": 2,
+      "E": 3
+    },
+    "affiliation": "Siberian Cossacks",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Dutov.png"
+  },
+  "lc-wh-gadja": {
+    "title": "Gajda",
+    "ratings": {
+      "W": 3,
+      "P": 2,
+      "R": 3,
+      "C": 3,
+      "E": 2
+    },
+    "affiliation": "Siberian",
+    "rule_refs": [
+      "13.71"
+    ],
+    "special_text": "Gajda Putsch rule applies.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Gadja.png"
+  },
+  "lc-wh-khanzin": {
+    "title": "Khanzhin",
+    "ratings": {
+      "W": 3,
+      "P": 4,
+      "R": 3,
+      "C": 4,
+      "E": 4
+    },
+    "affiliation": "Siberian",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Khanzin.png"
+  },
+  "lc-wh-kolchak": {
+    "title": "Kolchak",
+    "ratings": {
+      "W": 2,
+      "P": 2,
+      "R": 2,
+      "C": 2,
+      "E": 1
+    },
+    "affiliation": "Siberian",
+    "rule_refs": [
+      "12.71",
+      "11.52"
+    ],
+    "special_text": "Drug-use alternate state and IP purchase modifier apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Kolchak.png"
+  },
+  "lc-wh-koshelev": {
+    "title": "Koshelev",
+    "ratings": {
+      "W": 2,
+      "P": 2,
+      "R": 2,
+      "C": 2,
+      "E": 2
+    },
+    "affiliation": "WHITEs",
+    "rule_refs": [],
+    "special_text": "May command any WHITE units; has no camp, so In Fighting does not affect him.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Koshelev.png"
+  },
+  "lc-wh-krasnov": {
+    "title": "Krasnov",
+    "ratings": {
+      "W": 3,
+      "P": 4,
+      "R": 3,
+      "C": 3,
+      "E": 4
+    },
+    "affiliation": "Don Cossacks",
+    "rule_refs": [
+      "8.422",
+      "12.71"
+    ],
+    "special_text": "Cavalry surprise and Don Cossack non-cooperation rules apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Krasnov.png"
+  },
+  "lc-wh-mmaevski": {
+    "title": "Mai-Maevski",
+    "ratings": {
+      "W": 3,
+      "P": 3,
+      "R": 3,
+      "C": 4,
+      "E": 4
+    },
+    "affiliation": "AFSR",
+    "rule_refs": [
+      "12.71"
+    ],
+    "special_text": "Debauchery alternate state applies.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-MMaevski.png"
+  },
+  "lc-wh-reenov": {
+    "title": "Ivano-Reenov",
+    "ratings": {
+      "W": 2,
+      "P": 2,
+      "R": 1,
+      "C": 1,
+      "E": 2
+    },
+    "affiliation": "Siberian Cossacks",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Reenov.png"
+  },
+  "lc-wh-tokmakov": {
+    "title": "Tokmakov",
+    "ratings": {
+      "W": 2,
+      "P": 3,
+      "R": 3,
+      "C": 4,
+      "E": 3
+    },
+    "affiliation": "Insurrectionist",
+    "rule_refs": [],
+    "special_text": null,
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Tokmakov.png"
+  },
+  "lc-wh-tsar": {
+    "title": "Tsar Nicholas II",
+    "ratings": {
+      "W": 2,
+      "P": 1,
+      "R": 1,
+      "C": 2,
+      "E": 1
+    },
+    "affiliation": "WHITEs",
+    "rule_refs": [
+      "11.4",
+      "12.71",
+      "13.1"
+    ],
+    "special_text": "Replacement-step bonus, captured state and Tsar special rules apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Tsar.png"
+  },
+  "lc-wh-wrangel": {
+    "title": "Wrangel",
+    "ratings": {
+      "W": 4,
+      "P": 5,
+      "R": 4,
+      "C": 4,
+      "E": 5
+    },
+    "affiliation": "AFSR",
+    "rule_refs": [
+      "7.32",
+      "8.422",
+      "7.33",
+      "13.9"
+    ],
+    "special_text": "Unit repair, cavalry surprise, propaganda and WHITE Tide rules apply.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Wrangel.png"
+  },
+  "lc-wh-yudenich": {
+    "title": "Yudenich",
+    "ratings": {
+      "W": 3,
+      "P": 2,
+      "R": 3,
+      "C": 4,
+      "E": 2
+    },
+    "affiliation": "North",
+    "rule_refs": [
+      "13.42"
+    ],
+    "special_text": "Baltic Sea rule applies.",
+    "review_status": "verified",
+    "transcription_scope": "gameplay text; historical biography OCR remains provisional",
+    "rules_meaning_ref": "docs/cards/LEADER_RULE_ANALYSIS.md",
+    "source_ref": "assets/cards/leader/LC-Wh-Yudenich.png"
+  }
+}

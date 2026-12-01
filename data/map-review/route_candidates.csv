@@ -1,0 +1,1491 @@
+a,b,a_name,b_name,distance,dark,cream,white
+zone-001,zone-002,Space 701 Petrograd,Space 702 Gatchina,238,1.0,0.78,0.439
+zone-004,zone-005,Space 709 Karelia,Space 124 Viipuri,146,1.0,0.833,0.722
+zone-005,zone-006,Space 124 Viipuri,Space 125 Kouvola,243,1.0,0.952,0.048
+zone-006,zone-007,Space 125 Kouvola,Space 126 Lahti,158,1.0,0.952,0.095
+zone-007,zone-008,Space 126 Lahti,Space 127 Helsinki,284,1.0,0.962,0.491
+zone-008,zone-011,Space 127 Helsinki,Space 129 Tampere-Nokia,277,1.0,1.0,0.353
+zone-010,zone-011,Space 131 Seinajoki,Space 129 Tampere-Nokia,192,1.0,0.931,0.103
+zone-021,zone-034,Space 716 Medvezhya Gora,Space 715 Petrozavodski,407,1.0,0.976,0.145
+zone-024,zone-027,Space 729 Severodvinsk,Space 728 Obozersky,278,1.0,0.98,0.373
+zone-030,zone-050,Space 735 Zenaeda,Space 734 Sachunja,359,1.0,0.972,0.225
+zone-041,zone-042,Space 710 Chudovo,Space 712 Borovichi,253,1.0,1.0,0.178
+zone-046,zone-049,Space 736 Lillia,Space 735 Zenaeda,325,1.0,0.984,0.175
+zone-050,zone-051,Space 734 Sachunja,Space 739 Kotelnich,299,1.0,1.0,0.232
+zone-062,zone-064,Space 113 Vilnius,Space 115 Siauliai,375,1.0,0.987,0.4
+zone-072,zone-073,Space 108 Bialystok,Space 106 Lublin,387,1.0,1.0,0.526
+zone-072,zone-120,Space 108 Bialystok,Sapce 242 Baranovichi,205,1.0,1.0,0.273
+zone-084,zone-085,Space 807 Smolensk,Space 808 Vyazma,244,1.0,0.976,0.452
+zone-086,zone-088,Space 809 Kaluga,Space 811 Bryansk,283,1.0,1.0,0.558
+zone-090,zone-149,Space 813 Trubcevsk,Space 220 Shostka,294,1.0,1.0,0.273
+zone-091,zone-092,Space 814 Kursk,Space 815 Belgorod,271,1.0,1.0,0.857
+zone-091,zone-095,Space 814 Kursk,Space 818 Stary Oskol,218,1.0,1.0,0.889
+zone-102,zone-281,Space 825 Penza,Space 626 Kuznetsk,180,1.0,1.0,0.269
+zone-103,zone-104,Space 826 Tambov,Space 827 Lipetsk,287,1.0,1.0,0.623
+zone-125,zone-126,Space 239 Orsha,Space 240 Barysau,202,1.0,0.938,0.438
+zone-129,zone-159,Space 207 Sepetivka,Space 205 Ternopil,210,1.0,1.0,0.118
+zone-135,zone-136,Space 215 Odessa,Space 214 Neudorf,194,1.0,1.0,0.8
+zone-137,zone-153,Space 216 Uman,Space 210 Zhytomyr,288,1.0,1.0,0.736
+zone-145,zone-146,Space 225 Lugansk,Space 224 Kharkiv,339,1.0,1.0,0.727
+zone-152,zone-153,Space 218 Kyiv,Space 210 Zhytomyr,239,1.0,0.927,0.537
+zone-161,zone-306,Space 233 Huliai Pole,Space 303 Dzankoy,256,1.0,1.0,0.174
+zone-164,zone-165,Box 901 Vladivostok,Box 904 E. Manchuria Harbin,234,1.0,0.925,0.65
+zone-190,zone-191,Space 523 Perm,Space 522 Lysva,279,1.0,1.0,0.412
+zone-195,zone-196,Space 525 Tyumen,Space 526 Ishim,162,1.0,0.818,0.364
+zone-199,zone-200,Space 518 Kurgan,Space 513 Chelyabinsk,200,1.0,1.0,0.355
+zone-200,zone-201,Space 513 Chelyabinsk,Space 512 Satka,206,1.0,1.0,0.576
+zone-201,zone-202,Space 512 Satka,Space 511 Ufa,199,1.0,0.968,0.323
+zone-205,zone-206,Space 510 Sterlitamak,Space 508 Magnitogorsk,306,1.0,1.0,0.534
+zone-206,zone-209,Space 508 Magnitogorsk,Space 507 Orenburg,327,1.0,1.0,0.635
+zone-215,zone-216,Space 408 Astrakhan,Space 409 Baskunchak,248,1.0,1.0,0.386
+zone-233,zone-240,Space 312 Kavkazskaya,Space 313 Armavir,164,1.0,1.0,0.87
+zone-247,zone-248,Space 322 Velikokniazh,Space 321 Gashun,202,1.0,1.0,0.906
+zone-248,zone-256,Space 321 Gashun,Space 601 Tsaritsyn,211,1.0,1.0,0.971
+zone-253,zone-255,Space 331 Liski,Space 330 Millerovo,178,1.0,1.0,0.846
+zone-268,zone-269,Space 613 Kaysatskoye,Space 614 Pallasovka,169,1.0,1.0,0.792
+zone-273,zone-274,Sapce 618 Yershov,Space 619 Uralsk,281,1.0,1.0,0.788
+zone-281,zone-282,Space 626 Kuznetsk,Space 627 Irena,153,1.0,1.0,0.6
+zone-282,zone-283,Space 627 Irena,Space 629 Cheboksary,197,1.0,1.0,0.548
+zone-290,zone-291,Space 636 Sarapul,Space 637 Vyatskiye Polyany,409,1.0,1.0,0.167
+zone-049,zone-050,Space 735 Zenaeda,Space 734 Sachunja,363,0.986,0.958,0.264
+zone-030,zone-046,Space 735 Zenaeda,Space 736 Lillia,331,0.984,0.953,0.188
+zone-010,zone-017,Space 131 Seinajoki,Box 137 Sweden,545,0.983,0.966,0.22
+zone-111,zone-112,Space 834 Kovrov,Space 835 Orekhovo Zuyevo,294,0.982,0.964,0.764
+zone-004,zone-040,Space 709 Karelia,Space 707 Novgorod,442,0.978,0.707,0.315
+zone-276,zone-278,Space 621 Buzuluk,Space 623 Samara,257,0.978,1.0,0.522
+zone-092,zone-146,Space 815 Belgorod,Space 224 Kharkiv,247,0.977,0.977,0.442
+zone-119,zone-126,Space 241 Minsk,Space 240 Barysau,249,0.977,1.0,0.477
+zone-184,zone-187,Region 417 Turkistan,Box 418 Southeast 1,536,0.974,0.965,0.53
+zone-119,zone-120,Space 241 Minsk,Sapce 242 Baranovichi,221,0.973,0.973,0.568
+zone-062,zone-120,Space 113 Vilnius,Sapce 242 Baranovichi,328,0.968,0.952,0.444
+zone-087,zone-094,Space 810 Orel,Space 817 Tula,195,0.967,0.9,0.567
+zone-111,zone-116,Space 834 Kovrov,Space 839 Ivanovo,318,0.967,0.934,0.639
+zone-233,zone-235,Space 312 Kavkazskaya,Space 310 Yekaterinodar,312,0.966,1.0,0.814
+zone-245,zone-246,Space 329 Kamensk Shakhtinsky,Space 326 Belaya Kalitva,190,0.966,1.0,0.759
+zone-284,zone-291,Space 630 Kazan,Space 637 Vyatskiye Polyany,293,0.964,1.0,0.691
+zone-198,zone-199,Space 527 Petropavlosk,Space 518 Kurgan,179,0.962,0.885,0.308
+zone-050,zone-055,Space 734 Sachunja,Space 733 Kotlas,276,0.961,0.902,0.412
+zone-078,zone-086,Space 801 Moskva,Space 809 Kaluga,279,0.961,0.745,0.431
+zone-109,zone-110,Space 832 Nizhny-Novogorod,Space 833 Vladimir,382,0.961,1.0,0.442
+zone-052,zone-053,Space 740 Vyatka,Space 741 Glazov,370,0.959,1.0,0.284
+zone-071,zone-072,Space 110 Suwalki,Space 108 Bialystok,172,0.958,1.0,0.625
+zone-037,zone-038,Space 704 Luga,Space 705 Pskov,166,0.957,0.957,0.435
+zone-194,zone-195,Space 516 Ekaterinburg,Space 525 Tyumen,166,0.957,0.957,0.522
+zone-059,zone-064,Space 118 Riga,Space 115 Siauliai,254,0.956,0.933,0.711
+zone-027,zone-308,Space 728 Obozersky,Space 727 Plesetsk,251,0.955,0.977,0.409
+zone-242,zone-245,Space 324 Rostov,Space 329 Kamensk Shakhtinsky,339,0.955,1.0,0.864
+zone-096,zone-097,Space 819 Voronezh,Space 820 Talovaya,321,0.952,0.984,0.774
+zone-051,zone-052,Space 739 Kotelnich,Space 740 Vyatka,485,0.951,0.922,0.204
+zone-096,zone-104,Space 819 Voronezh,Space 827 Lipetsk,236,0.95,1.0,0.775
+zone-084,zone-125,Space 807 Smolensk,Space 239 Orsha,231,0.949,0.897,0.103
+zone-100,zone-273,Space 823 Saratov,Sapce 618 Yershov,459,0.948,0.979,0.667
+zone-002,zone-037,Space 702 Gatchina,Space 704 Luga,149,0.947,0.842,0.421
+zone-198,zone-200,Space 527 Petropavlosk,Space 513 Chelyabinsk,374,0.947,0.933,0.48
+zone-072,zone-119,Space 108 Bialystok,Space 241 Minsk,423,0.943,0.885,0.379
+zone-105,zone-106,Space 828 Yelets,Space 829 Ryazan,216,0.943,1.0,0.714
+zone-001,zone-041,Space 701 Petrograd,Space 710 Chudovo,211,0.941,0.794,0.529
+zone-038,zone-039,Space 705 Pskov,Space 706 Ostrov,211,0.941,0.912,0.559
+zone-092,zone-095,Space 815 Belgorod,Space 818 Stary Oskol,212,0.941,1.0,0.824
+zone-136,zone-137,Space 214 Neudorf,Space 216 Uman,210,0.941,1.0,0.559
+zone-150,zone-153,Space 221 Konotop,Space 210 Zhytomyr,534,0.939,0.887,0.609
+zone-200,zone-202,Space 513 Chelyabinsk,Space 511 Ufa,403,0.939,1.0,0.524
+zone-075,zone-155,Space 105 Zamosc,Space 201 Lviv,202,0.938,0.969,0.281
+zone-079,zone-112,Space 802 Istria,Space 835 Orekhovo Zuyevo,430,0.933,0.596,0.371
+zone-084,zone-126,Space 807 Smolensk,Space 240 Barysau,431,0.933,0.865,0.247
+zone-149,zone-150,Space 220 Shostka,Space 221 Konotop,193,0.933,1.0,0.867
+zone-305,zone-306,Space 302 Simferopol,Space 303 Dzankoy,193,0.933,1.0,0.767
+zone-209,zone-212,Space 507 Orenburg,Space 502 Attyubinsk,250,0.932,1.0,0.545
+zone-054,zone-289,Space 742 Balezino,Space 635 Izhevsk,245,0.93,0.977,0.116
+zone-144,zone-146,Space 226 Donetsk,Space 224 Kharkiv,248,0.93,0.977,0.86
+zone-120,zone-126,Sapce 242 Baranovichi,Space 240 Barysau,470,0.929,0.929,0.475
+zone-259,zone-268,Space 604 Dzhanybek,Space 613 Kaysatskoye,187,0.929,0.964,0.679
+zone-199,zone-201,Space 518 Kurgan,Space 512 Satka,402,0.927,0.988,0.695
+zone-110,zone-112,Space 833 Vladimir,Space 835 Orekhovo Zuyevo,178,0.923,0.923,0.5
+zone-164,zone-166,Box 901 Vladivostok,Box 903 Khabarovsk,230,0.923,0.821,0.718
+zone-289,zone-290,Space 635 Izhevsk,Space 636 Sarapul,228,0.923,0.949,0.205
+zone-221,zone-222,Space 406 Tiflis,Space 405 Kutaisi,273,0.92,1.0,0.68
+zone-258,zone-259,Space 603 Elton,Space 604 Dzhanybek,175,0.92,1.0,0.76
+zone-197,zone-198,Box 528 Omsk,Space 527 Petropavlosk,221,0.919,0.973,0.757
+zone-008,zone-010,Space 127 Helsinki,Space 131 Seinajoki,468,0.918,0.969,0.388
+zone-087,zone-092,Space 810 Orel,Space 815 Belgorod,467,0.918,1.0,0.847
+zone-069,zone-070,Space 101 Warszawa,Space 109 Lomza,361,0.917,1.0,0.639
+zone-220,zone-221,Space 402 Ganca,Space 406 Tiflis,314,0.917,1.0,0.767
+zone-119,zone-125,Space 241 Minsk,Space 239 Orsha,451,0.915,0.862,0.468
+zone-001,zone-005,Space 701 Petrograd,Space 124 Viipuri,307,0.914,0.603,0.276
+zone-196,zone-197,Space 526 Ishim,Box 528 Omsk,215,0.914,0.943,0.657
+zone-039,zone-082,Space 706 Ostrov,Space 805 Velikie Luki,475,0.91,0.98,0.23
+zone-278,zone-287,Space 623 Samara,Space 633 Buguruslan,334,0.908,0.985,0.4
+zone-087,zone-091,Space 810 Orel,Space 814 Kursk,196,0.903,1.0,0.774
+zone-287,zone-297,Space 633 Buguruslan,Space 643 Oktyabrskiy,357,0.901,0.944,0.352
+zone-078,zone-087,Space 801 Moskva,Space 810 Orel,472,0.9,0.81,0.46
+zone-145,zone-245,Space 225 Lugansk,Space 329 Kamensk Shakhtinsky,233,0.9,1.0,0.525
+zone-169,zone-172,Box 908 Skovorodina,Box 910 Chita,396,0.9,0.975,0.637
+zone-044,zone-046,Space 725 Cherepovets,Space 736 Lillia,534,0.896,0.948,0.487
+zone-045,zone-113,Space 726 Vologda,Space 836 Yaroslav,300,0.895,0.86,0.351
+zone-091,zone-149,Space 814 Kursk,Space 220 Shostka,494,0.895,1.0,0.581
+zone-045,zone-046,Space 726 Vologda,Space 736 Lillia,257,0.891,0.913,0.457
+zone-005,zone-007,Space 124 Viipuri,Space 126 Lahti,400,0.889,0.802,0.198
+zone-034,zone-035,Space 715 Petrozavodski,Space 714 Olonets,287,0.887,0.774,0.245
+zone-078,zone-094,Space 801 Moskva,Space 817 Tula,288,0.887,0.774,0.566
+zone-070,zone-071,Space 109 Lomza,Space 110 Suwalki,213,0.886,0.914,0.543
+zone-063,zone-064,Space 112 Kaunas,Space 115 Siauliai,178,0.885,0.962,0.346
+zone-044,zone-045,Space 725 Cherepovets,Space 726 Vologda,277,0.882,1.0,0.51
+zone-280,zone-281,Space 624 Syzran,Space 626 Kuznetsk,205,0.879,1.0,0.606
+zone-231,zone-242,Space 323 Ekaterinov,Space 324 Rostov,399,0.877,1.0,0.951
+zone-242,zone-255,Space 324 Rostov,Space 330 Millerovo,529,0.877,1.0,0.877
+zone-150,zone-152,Space 221 Konotop,Space 218 Kyiv,296,0.875,1.0,0.696
+zone-245,zone-255,Space 329 Kamensk Shakhtinsky,Space 330 Millerovo,195,0.867,1.0,0.8
+zone-163,zone-165,Box 902 Sea of Japan,Box 904 E. Manchuria Harbin,458,0.865,0.854,0.792
+zone-276,zone-280,Space 621 Buzuluk,Space 624 Syzran,489,0.865,1.0,0.702
+zone-172,zone-175,Box 910 Chita,Box 913 Irkutsk,399,0.864,0.877,0.358
+zone-215,zone-258,Space 408 Astrakhan,Space 603 Elton,522,0.857,0.893,0.509
+zone-250,zone-256,Space 328 Mikhaylova,Space 601 Tsaritsyn,242,0.857,0.976,0.595
+zone-277,zone-278,Space 622 Sorocinsk,Space 623 Samara,551,0.857,1.0,0.613
+zone-003,zone-036,Space 123 Kronstadt,Space 703 Yamburg,209,0.853,0.588,0.794
+zone-078,zone-113,Space 801 Moskva,Space 836 Yaroslav,315,0.85,1.0,0.633
+zone-129,zone-152,Space 207 Sepetivka,Space 218 Kyiv,525,0.85,0.973,0.681
+zone-129,zone-153,Space 207 Sepetivka,Space 210 Zhytomyr,286,0.849,1.0,0.642
+zone-233,zone-238,Space 312 Kavkazskaya,Space 308 Novorossiysk,548,0.849,0.983,0.723
+zone-007,zone-057,Space 126 Lahti,Space 121 Tallinn,494,0.848,0.838,0.619
+zone-109,zone-114,Space 832 Nizhny-Novogorod,Space 837 Sergach,468,0.847,1.0,0.52
+zone-054,zone-190,Space 742 Balezino,Space 523 Perm,253,0.844,0.978,0.578
+zone-090,zone-091,Space 813 Trubcevsk,Space 814 Kursk,204,0.844,1.0,0.844
+zone-191,zone-192,Space 522 Lysva,Space 524 Baranchinsk,224,0.842,1.0,0.579
+zone-162,zone-306,Space 234 Mariupol,Space 303 Dzankoy,498,0.84,1.0,0.443
+zone-281,zone-283,Space 626 Kuznetsk,Space 629 Cheboksary,346,0.838,0.941,0.441
+zone-005,zone-036,Space 124 Viipuri,Space 703 Yamburg,420,0.837,0.709,0.744
+zone-160,zone-162,Space 232 Yekaterinoslav,Space 234 Mariupol,247,0.837,1.0,0.651
+zone-202,zone-297,Space 511 Ufa,Space 643 Oktyabrskiy,268,0.837,0.98,0.673
+zone-085,zone-086,Space 808 Vyazma,Space 809 Kaluga,264,0.833,1.0,0.625
+zone-240,zone-241,Space 313 Armavir,Space 314 Stavropol,194,0.833,1.0,0.767
+zone-053,zone-190,Space 741 Glazov,Space 523 Perm,543,0.829,0.786,0.419
+zone-163,zone-164,Box 902 Sea of Japan,Box 901 Vladivostok,237,0.829,0.683,0.659
+zone-045,zone-308,Space 726 Vologda,Space 727 Plesetsk,396,0.827,0.951,0.321
+zone-095,zone-104,Space 818 Stary Oskol,Space 827 Lipetsk,482,0.824,0.971,0.765
+zone-176,zone-178,Box 914 Tayshet,Box 916 Krasnoyarsk,211,0.824,1.0,0.735
+zone-195,zone-197,Space 525 Tyumen,Box 528 Omsk,372,0.824,0.824,0.527
+zone-116,zone-296,Space 839 Ivanovo,Space 642 N. Novgorod,321,0.823,0.919,0.419
+zone-097,zone-252,Space 820 Talovaya,Space 334 Novokhopersky,229,0.821,1.0,0.615
+zone-216,zone-258,Space 409 Baskunchak,Space 603 Elton,274,0.82,0.84,0.52
+zone-283,zone-284,Space 629 Cheboksary,Space 630 Kazan,273,0.82,0.96,0.7
+zone-078,zone-079,Space 801 Moskva,Space 802 Istria,207,0.818,0.848,0.455
+zone-234,zone-245,Space 339 Juravsky,Space 329 Kamensk Shakhtinsky,558,0.818,0.95,0.727
+zone-063,zone-072,Space 112 Kaunas,Space 108 Bialystok,422,0.816,0.839,0.575
+zone-079,zone-080,Space 802 Istria,Space 803 Rzhev,225,0.816,1.0,0.632
+zone-087,zone-088,Space 810 Orel,Space 811 Bryansk,227,0.816,1.0,0.526
+zone-192,zone-194,Space 524 Baranchinsk,Space 516 Ekaterinburg,226,0.816,0.711,0.263
+zone-096,zone-253,Space 819 Voronezh,Space 331 Liski,245,0.814,1.0,0.837
+zone-064,zone-071,Space 115 Siauliai,Space 110 Suwalki,439,0.813,0.835,0.527
+zone-163,zone-166,Box 902 Sea of Japan,Box 903 Khabarovsk,456,0.812,0.833,0.729
+zone-269,zone-273,Space 614 Pallasovka,Sapce 618 Yershov,286,0.811,1.0,0.755
+zone-073,zone-075,Space 106 Lublin,Space 105 Zamosc,197,0.806,1.0,0.677
+zone-145,zone-147,Space 225 Lugansk,Space 223 Akhtyrka,556,0.802,0.983,0.57
+zone-247,zone-256,Space 322 Velikokniazh,Space 601 Tsaritsyn,413,0.8,1.0,0.882
+zone-001,zone-042,Space 701 Petrograd,Space 712 Borovichi,461,0.794,0.784,0.309
+zone-167,zone-169,Box 905 Svobodny,Box 908 Skovorodina,212,0.794,1.0,0.765
+zone-168,zone-169,Box 906 W. Manchuria,Box 908 Skovorodina,210,0.794,1.0,0.853
+zone-096,zone-255,Space 819 Voronezh,Space 330 Millerovo,422,0.793,1.0,0.828
+zone-242,zone-243,Space 324 Rostov,Space 338 Taganrog,244,0.791,0.884,0.744
+zone-101,zone-281,Space 824 Rtishchevo,Space 626 Kuznetsk,371,0.784,0.919,0.338
+zone-231,zone-233,Space 323 Ekaterinov,Space 312 Kavkazskaya,309,0.78,1.0,0.847
+zone-073,zone-155,Space 106 Lublin,Space 201 Lviv,398,0.778,1.0,0.568
+zone-226,zone-240,Space 315 Pyatigorsk,Space 313 Armavir,392,0.772,1.0,0.861
+zone-079,zone-106,Space 802 Istria,Space 829 Ryazan,506,0.769,0.926,0.602
+zone-135,zone-137,Space 215 Odessa,Space 216 Uman,386,0.769,1.0,0.654
+zone-078,zone-106,Space 801 Moskva,Space 829 Ryazan,350,0.768,0.928,0.609
+zone-092,zone-096,Space 815 Belgorod,Space 819 Voronezh,452,0.766,0.989,0.809
+zone-096,zone-105,Space 819 Voronezh,Space 828 Yelets,212,0.765,1.0,0.706
+zone-184,zone-185,Region 417 Turkistan,Box 419 Southeast 5,310,0.763,0.966,0.475
+zone-161,zone-162,Space 233 Huliai Pole,Space 234 Mariupol,243,0.762,1.0,0.405
+zone-057,zone-059,Space 121 Tallinn,Space 118 Riga,352,0.754,0.609,0.522
+zone-001,zone-040,Space 701 Petrograd,Space 707 Novgorod,281,0.75,0.904,0.385
+zone-165,zone-182,Box 904 E. Manchuria Harbin,Box 421 Southeast 7,346,0.75,0.676,0.603
+zone-278,zone-280,Space 623 Samara,Space 624 Syzran,233,0.75,1.0,0.8
+zone-071,zone-121,Space 110 Suwalki,Space 235 Brest,407,0.747,0.964,0.506
+zone-167,zone-171,Box 905 Svobodny,Box 909 E. Mongolia,423,0.747,0.966,0.782
+zone-205,zone-208,Space 510 Sterlitamak,Space 505 Kartaly,531,0.746,0.868,0.421
+zone-078,zone-112,Space 801 Moskva,Space 835 Orekhovo Zuyevo,232,0.744,0.769,0.308
+zone-233,zone-247,Space 312 Kavkazskaya,Space 322 Velikokniazh,508,0.743,1.0,0.89
+zone-251,zone-252,Space Uryupinsk,Space 334 Novokhopersky,306,0.741,1.0,0.931
+zone-003,zone-041,Space 123 Kronstadt,Space 710 Chudovo,547,0.737,0.669,0.542
+zone-209,zone-213,Space 507 Orenburg,Space 501 Emba,421,0.736,0.977,0.598
+zone-101,zone-102,Space 824 Rtishchevo,Space 825 Penza,195,0.733,0.767,0.467
+zone-168,zone-184,Box 906 W. Manchuria,Region 417 Turkistan,434,0.733,0.611,0.644
+zone-178,zone-211,Box 916 Krasnoyarsk,Space 504 Orsk,238,0.732,0.756,0.683
+zone-001,zone-004,Space 701 Petrograd,Space 709 Karelia,163,0.727,0.636,0.136
+zone-084,zone-088,Space 807 Smolensk,Space 811 Bryansk,322,0.726,0.903,0.274
+zone-180,zone-211,Box 918 Novosibirsk,Space 504 Orsk,333,0.723,0.892,0.769
+zone-005,zone-041,Space 124 Viipuri,Space 710 Chudovo,508,0.722,0.62,0.5
+zone-176,zone-180,Box 914 Tayshet,Box 918 Novosibirsk,386,0.718,0.974,0.641
+zone-243,zone-244,Space 338 Taganrog,Space 325 Novocherkassk,443,0.717,1.0,0.739
+zone-003,zone-056,Space 123 Kronstadt,Space 122 Narva,269,0.714,0.49,0.571
+zone-164,zone-168,Box 901 Vladivostok,Box 906 W. Manchuria,409,0.714,0.833,0.667
+zone-171,zone-184,Box 909 E. Mongolia,Region 417 Turkistan,244,0.714,0.643,0.738
+zone-008,zone-057,Space 127 Helsinki,Space 121 Tallinn,228,0.711,0.789,0.789
+zone-008,zone-056,Space 127 Helsinki,Space 122 Narva,294,0.709,0.291,0.382
+zone-004,zone-041,Space 709 Karelia,Space 710 Chudovo,362,0.708,0.597,0.389
+zone-235,zone-238,Space 310 Yekaterinodar,Space 308 Novorossiysk,237,0.707,0.976,0.78
+zone-001,zone-014,Space 701 Petrograd,Space 134 Mikkeli,509,0.706,0.532,0.404
+zone-004,zone-014,Space 709 Karelia,Space 134 Mikkeli,346,0.706,0.529,0.485
+zone-095,zone-096,Space 818 Stary Oskol,Space 819 Voronezh,252,0.705,1.0,0.909
+zone-053,zone-054,Space 741 Glazov,Space 742 Balezino,290,0.704,0.648,0.204
+zone-047,zone-112,Space 737 Kostroma,Space 835 Orekhovo Zuyevo,516,0.703,0.658,0.414
+zone-001,zone-003,Space 701 Petrograd,Space 123 Kronstadt,342,0.701,0.731,0.537
+zone-168,zone-170,Box 906 W. Manchuria,Box 907 Far East 3,422,0.701,0.943,0.782
+zone-168,zone-182,Box 906 W. Manchuria,Box 421 Southeast 7,235,0.7,0.75,0.725
+zone-247,zone-249,Space 322 Velikokniazh,Space 333 Migulinskaya,276,0.7,1.0,0.82
+zone-113,zone-116,Space 836 Yaroslav,Space 839 Ivanovo,521,0.696,0.893,0.473
+zone-002,zone-006,Space 702 Gatchina,Space 125 Kouvola,426,0.693,0.489,0.58
+zone-178,zone-214,Box 916 Krasnoyarsk,Space 503 Svethyj,440,0.692,0.967,0.736
+zone-105,zone-112,Space 828 Yelets,Space 835 Orekhovo Zuyevo,399,0.691,0.827,0.457
+zone-082,zone-084,Space 805 Velikie Luki,Space 807 Smolensk,305,0.69,0.983,0.414
+zone-231,zone-247,Space 323 Ekaterinov,Space 322 Velikokniazh,214,0.686,1.0,0.771
+zone-006,zone-036,Space 125 Kouvola,Space 703 Yamburg,391,0.684,0.684,0.658
+zone-231,zone-232,Space 323 Ekaterinov,Space 319 Petrovskoye,224,0.684,1.0,0.868
+zone-018,zone-020,Box 717 Murmansk,Space 718 Louckhi,239,0.683,0.756,0.707
+zone-003,zone-008,Space 123 Kronstadt,Space 127 Helsinki,471,0.677,0.535,0.414
+zone-226,zone-241,Space 315 Pyatigorsk,Space 314 Stavropol,200,0.677,1.0,0.774
+zone-102,zone-280,Space 825 Penza,Space 624 Syzran,367,0.671,0.904,0.329
+zone-183,zone-185,Region 414 Khiva,Box 419 Southeast 5,338,0.667,0.864,0.424
+zone-187,zone-213,Box 418 Southeast 1,Space 501 Emba,220,0.667,0.806,0.472
+zone-179,zone-211,Bpx 917 Tomsk,Space 504 Orsk,491,0.663,0.788,0.663
+zone-004,zone-056,Space 709 Karelia,Space 122 Narva,522,0.661,0.509,0.562
+zone-171,zone-173,Box 909 E. Mongolia,Box 911 Far East 2,462,0.66,0.691,0.485
+zone-003,zone-005,Space 123 Kronstadt,Space 124 Viipuri,225,0.658,0.526,0.579
+zone-041,zone-043,Space 710 Chudovo,Space 711 Demjansk,457,0.656,0.771,0.365
+zone-145,zone-242,Space 225 Lugansk,Space 324 Rostov,307,0.655,0.81,0.603
+zone-243,zone-245,Space 338 Taganrog,Space 329 Kamensk Shakhtinsky,525,0.655,1.0,0.814
+zone-139,zone-162,Space 230 Kryvyi Rih,Space 234 Mariupol,557,0.653,0.975,0.678
+zone-164,zone-167,Box 901 Vladivostok,Box 905 Svobodny,407,0.651,0.867,0.663
+zone-002,zone-041,Space 702 Gatchina,Space 710 Chudovo,395,0.65,0.75,0.562
+zone-002,zone-003,Space 702 Gatchina,Space 123 Kronstadt,220,0.649,0.568,0.595
+zone-165,zone-169,Box 904 E. Manchuria Harbin,Box 908 Skovorodina,382,0.649,0.935,0.753
+zone-142,zone-160,Space 228 Poltava,Space 232 Yekaterinoslav,291,0.648,0.667,0.593
+zone-092,zone-144,Space 815 Belgorod,Space 226 Donetsk,470,0.646,0.919,0.545
+zone-088,zone-125,Space 811 Bryansk,Space 239 Orsha,535,0.643,0.878,0.33
+zone-166,zone-167,Box 903 Khabarovsk,Box 905 Svobodny,186,0.643,0.929,0.464
+zone-170,zone-174,Box 907 Far East 3,Box 912 W. Mongolia,465,0.643,0.714,0.408
+zone-037,zone-058,Space 704 Luga,Space 119 Daugavpils,341,0.642,0.716,0.343
+zone-105,zone-253,Space 828 Yelets,Space 331 Liski,455,0.642,0.947,0.6
+zone-162,zone-242,Space 234 Mariupol,Space 324 Rostov,432,0.64,0.944,0.708
+zone-166,zone-169,Box 903 Khabarovsk,Box 908 Skovorodina,384,0.636,0.974,0.662
+zone-003,zone-037,Space 123 Kronstadt,Space 704 Luga,359,0.634,0.592,0.394
+zone-100,zone-101,Space 823 Saratov,Space 824 Rtishchevo,225,0.632,0.974,0.684
+zone-166,zone-182,Box 903 Khabarovsk,Box 421 Southeast 7,498,0.632,0.83,0.67
+zone-054,zone-193,Space 742 Balezino,Space 521 Krasnoufimsk,536,0.629,0.69,0.552
+zone-304,zone-305,Space 301 Sevastopol,Space 302 Simferopol,214,0.629,0.8,0.629
+zone-171,zone-172,Box 909 E. Mongolia,Box 910 Chita,233,0.625,0.6,0.575
+zone-001,zone-038,Space 701 Petrograd,Space 705 Pskov,479,0.624,0.644,0.386
+zone-071,zone-120,Space 110 Suwalki,Sapce 242 Baranovichi,350,0.623,0.841,0.435
+zone-011,zone-056,Space 129 Tampere-Nokia,Space 122 Narva,551,0.622,0.555,0.37
+zone-174,zone-186,Box 912 W. Mongolia,Box 420 Southeast 6,252,0.622,0.933,0.689
+zone-075,zone-157,Space 105 Zamosc,Sapce 204 Stanislav,473,0.62,0.98,0.36
+zone-180,zone-214,Box 918 Novosibirsk,Space 503 Svethyj,559,0.62,0.917,0.645
+zone-114,zone-283,Space 837 Sergach,Space 629 Cheboksary,326,0.619,1.0,0.016
+zone-169,zone-171,Box 908 Skovorodina,Box 909 E. Mongolia,211,0.618,0.882,0.676
+zone-132,zone-158,Sapce 206 Kmyts. Podilsky,Box 245 E. Hungary,471,0.616,0.778,0.364
+zone-238,zone-239,Space 308 Novorossiysk,Space 311 Maikop,388,0.615,0.936,0.641
+zone-038,zone-056,Space 705 Pskov,Space 122 Narva,352,0.614,0.586,0.243
+zone-005,zone-056,Space 124 Viipuri,Space 122 Narva,488,0.612,0.495,0.573
+zone-059,zone-063,Space 118 Riga,Space 112 Kaunas,413,0.612,0.718,0.412
+zone-072,zone-121,Space 108 Bialystok,Space 235 Brest,236,0.61,0.902,0.244
+zone-141,zone-153,Space 217 Cherkasy,Space 210 Zhytomyr,401,0.61,1.0,0.695
+zone-144,zone-162,Space 226 Donetsk,Space 234 Mariupol,238,0.61,0.927,0.22
+zone-193,zone-200,Space 521 Krasnoufimsk,Space 513 Chelyabinsk,401,0.61,0.573,0.378
+zone-004,zone-007,Space 709 Karelia,Space 126 Lahti,521,0.607,0.491,0.205
+zone-004,zone-037,Space 709 Karelia,Space 704 Luga,412,0.607,0.464,0.298
+zone-165,zone-168,Box 904 E. Manchuria Harbin,Box 906 W. Manchuria,185,0.607,0.929,0.571
+zone-178,zone-180,Box 916 Krasnoyarsk,Box 918 Novosibirsk,186,0.607,0.929,0.429
+zone-074,zone-120,Space 107 Chelm,Sapce 242 Baranovichi,377,0.605,0.553,0.303
+zone-161,zone-243,Space 233 Huliai Pole,Space 338 Taganrog,419,0.605,0.907,0.349
+zone-103,zone-105,Space 826 Tambov,Space 828 Yelets,519,0.604,1.0,0.541
+zone-068,zone-069,Space 111 Mlawa,Space 101 Warszawa,195,0.6,0.967,0.533
+zone-118,zone-119,Space 243 Lida,Space 241 Minsk,212,0.6,1.0,0.571
+zone-284,zone-286,Space 630 Kazan,Space 632 Borovka,252,0.6,0.956,0.511
+zone-054,zone-298,Space 742 Balezino,Space 644 Birsk,483,0.598,0.676,0.196
+zone-240,zone-242,Space 313 Armavir,Space 324 Rostov,424,0.598,0.989,0.655
+zone-248,zone-258,Space 321 Gashun,Space 603 Elton,521,0.598,1.0,0.598
+zone-303,zone-304,Space 304 Sadove,Space 301 Sevastopol,363,0.597,0.944,0.625
+zone-022,zone-023,Space 719 Kem,Space 721 Onega,390,0.595,0.405,0.0
+zone-142,zone-161,Space 228 Poltava,Space 233 Huliai Pole,478,0.594,0.782,0.624
+zone-095,zone-146,Space 818 Stary Oskol,Space 224 Kharkiv,438,0.593,0.89,0.648
+zone-234,zone-244,Space 339 Juravsky,Space 325 Novocherkassk,439,0.593,0.956,0.714
+zone-099,zone-281,Space 822 Balashov,Space 626 Kuznetsk,554,0.592,0.967,0.4
+zone-058,zone-059,Space 119 Daugavpils,Space 118 Riga,427,0.591,0.398,0.125
+zone-192,zone-200,Space 524 Baranchinsk,Space 513 Chelyabinsk,532,0.591,0.678,0.461
+zone-132,zone-155,Sapce 206 Kmyts. Podilsky,Space 201 Lviv,476,0.59,0.78,0.37
+zone-172,zone-173,Box 910 Chita,Box 911 Far East 2,229,0.59,0.641,0.487
+zone-143,zone-146,Space 227 Konstantin-ohrad,Space 224 Kharkiv,210,0.588,1.0,0.647
+zone-197,zone-199,Box 528 Omsk,Space 518 Kurgan,396,0.588,0.725,0.425
+zone-279,zone-282,Space 625 Balakovo,Space 627 Irena,392,0.588,0.838,0.425
+zone-079,zone-084,Space 802 Istria,Space 807 Smolensk,526,0.584,0.867,0.292
+zone-259,zone-271,Space 604 Dzhanybek,Space 616 Goly Karamysh,380,0.584,0.948,0.714
+zone-012,zone-057,Space 128 Turku,Space 121 Tallinn,364,0.583,0.222,0.208
+zone-176,zone-208,Box 914 Tayshet,Space 505 Kartaly,505,0.583,0.907,0.722
+zone-092,zone-143,Space 815 Belgorod,Space 227 Konstantin-ohrad,437,0.582,0.791,0.429
+zone-129,zone-157,Space 207 Sepetivka,Sapce 204 Stanislav,425,0.58,0.898,0.227
+zone-246,zone-249,Space 326 Belaya Kalitva,Space 333 Migulinskaya,276,0.58,1.0,0.66
+zone-245,zone-247,Space 329 Kamensk Shakhtinsky,Space 322 Velikokniazh,379,0.579,1.0,0.75
+zone-276,zone-277,Space 621 Buzuluk,Space 622 Sorocinsk,300,0.579,0.982,0.456
+zone-096,zone-107,Space 819 Voronezh,Space 830 Chaplygin,434,0.578,1.0,0.667
+zone-130,zone-151,Space 211 Berdychiv,Space 219 Chernigov,508,0.578,0.991,0.514
+zone-244,zone-245,Space 325 Novocherkassk,Space 329 Kamensk Shakhtinsky,178,0.577,1.0,0.654
+zone-004,zone-006,Space 709 Karelia,Space 125 Kouvola,365,0.575,0.548,0.247
+zone-063,zone-071,Space 112 Kaunas,Space 110 Suwalki,263,0.574,0.894,0.489
+zone-177,zone-211,Box 915 Far East 1,Space 504 Orsk,430,0.573,0.809,0.674
+zone-244,zone-253,Space 325 Novocherkassk,Space 331 Liski,543,0.573,1.0,0.726
+zone-175,zone-176,Box 913 Irkutsk,Box 914 Tayshet,185,0.571,0.893,0.429
+zone-001,zone-006,Space 701 Petrograd,Space 125 Kouvola,501,0.57,0.383,0.252
+zone-236,zone-239,Space 309 Temryuk,Space 311 Maikop,389,0.57,1.0,0.544
+zone-091,zone-146,Space 814 Kursk,Space 224 Kharkiv,511,0.569,0.945,0.431
+zone-152,zone-154,Space 218 Kyiv,Space 209 Korosten,276,0.569,0.824,0.471
+zone-065,zone-068,Space 116 Memel,Space 111 Mlawa,453,0.568,0.642,0.537
+zone-244,zone-255,Space 325 Novocherkassk,Space 330 Millerovo,370,0.568,0.973,0.703
+zone-251,zone-256,Space Uryupinsk,Space 601 Tsaritsyn,400,0.568,0.975,0.593
+zone-151,zone-152,Space 219 Chernigov,Space 218 Kyiv,194,0.567,0.967,0.667
+zone-288,zone-289,Space 634 Menzelinsk,Space 635 Izhevsk,435,0.567,0.744,0.456
+zone-247,zone-252,Space 322 Velikokniazh,Space 334 Novokhopersky,535,0.565,1.0,0.722
+zone-175,zone-177,Box 913 Irkutsk,Box 915 Far East 1,384,0.564,0.782,0.59
+zone-234,zone-242,Space 339 Juravsky,Space 324 Rostov,230,0.564,0.897,0.744
+zone-133,zone-158,Box 246 E. Romania,Box 245 E. Hungary,394,0.562,0.55,0.325
+zone-173,zone-186,Box 911 Far East 2,Box 420 Southeast 6,430,0.562,0.91,0.697
+zone-245,zone-253,Space 329 Kamensk Shakhtinsky,Space 331 Liski,365,0.562,1.0,0.671
+zone-268,zone-279,Space 613 Kaysatskoye,Space 625 Balakovo,393,0.562,1.0,0.65
+zone-086,zone-112,Space 809 Kaluga,Space 835 Orekhovo Zuyevo,438,0.56,0.747,0.516
+zone-216,zone-270,Space 409 Baskunchak,Space 615 Kamyshin,537,0.56,0.914,0.431
+zone-169,zone-170,Box 908 Skovorodina,Box 907 Far East 3,212,0.559,0.824,0.647
+zone-242,zone-244,Space 324 Rostov,Space 325 Novocherkassk,210,0.559,1.0,0.676
+zone-008,zone-036,Space 127 Helsinki,Space 703 Yamburg,489,0.558,0.519,0.49
+zone-061,zone-071,Space 114 Ulena,Space 110 Suwalki,489,0.558,0.971,0.596
+zone-065,zone-066,Space 116 Memel,Box 136 E. Prussia,245,0.558,0.488,0.465
+zone-190,zone-290,Space 523 Perm,Space 636 Sarapul,554,0.558,0.633,0.367
+zone-136,zone-152,Space 214 Neudorf,Space 218 Kyiv,506,0.556,1.0,0.528
+zone-196,zone-198,Space 526 Ishim,Space 527 Petropavlosk,216,0.556,0.806,0.694
+zone-070,zone-075,Space 109 Lomza,Space 105 Zamosc,444,0.554,0.978,0.435
+zone-248,zone-257,Space 321 Gashun,Space 602 Akhtubinsk,440,0.554,0.87,0.652
+zone-271,zone-273,Space 616 Goly Karamysh,Sapce 618 Yershov,480,0.554,1.0,0.614
+zone-264,zone-273,Space 609 Dzhambeyty,Sapce 618 Yershov,536,0.552,1.0,0.569
+zone-175,zone-178,Box 913 Irkutsk,Box 916 Krasnoyarsk,385,0.551,0.846,0.654
+zone-202,zone-209,Space 511 Ufa,Space 507 Orenburg,520,0.55,0.883,0.306
+zone-002,zone-056,Space 702 Gatchina,Space 122 Narva,356,0.549,0.859,0.648
+zone-190,zone-192,Space 523 Perm,Space 524 Baranchinsk,484,0.549,0.755,0.412
+zone-141,zone-154,Space 217 Cherkasy,Space 209 Korosten,491,0.548,0.923,0.49
+zone-235,zone-236,Space 310 Yekaterinodar,Space 309 Temryuk,197,0.548,0.968,0.452
+zone-171,zone-186,Box 909 E. Mongolia,Box 420 Southeast 6,374,0.547,0.88,0.587
+zone-003,zone-040,Space 123 Kronstadt,Space 707 Novgorod,548,0.546,0.622,0.395
+zone-205,zone-289,Space 510 Sterlitamak,Space 635 Izhevsk,544,0.542,0.788,0.534
+zone-004,zone-016,Space 709 Karelia,Space 135 Lieksa,474,0.54,0.25,0.13
+zone-157,zone-158,Sapce 204 Stanislav,Box 245 E. Hungary,272,0.54,0.98,0.66
+zone-102,zone-269,Space 825 Penza,Space 614 Pallasovka,429,0.539,0.697,0.483
+zone-131,zone-132,Space 213 Vinnytsia,Sapce 206 Kmyts. Podilsky,231,0.538,0.897,0.538
+zone-170,zone-172,Box 907 Far East 3,Box 910 Chita,231,0.538,0.641,0.513
+zone-177,zone-208,Box 915 Far East 1,Space 505 Kartaly,455,0.537,0.747,0.589
+zone-222,zone-223,Space 405 Kutaisi,Space 404 Batum,236,0.537,1.0,0.634
+zone-038,zone-061,Space 705 Pskov,Space 114 Ulena,408,0.536,1.0,0.548
+zone-054,zone-191,Space 742 Balezino,Space 522 Lysva,521,0.536,0.714,0.348
+zone-063,zone-118,Space 112 Kaunas,Space 243 Lida,515,0.536,0.682,0.355
+zone-172,zone-184,Box 910 Chita,Region 417 Turkistan,408,0.536,0.631,0.536
+zone-062,zone-071,Space 113 Vilnius,Space 110 Suwalki,247,0.535,0.907,0.698
+zone-002,zone-007,Space 702 Gatchina,Space 126 Lahti,545,0.534,0.441,0.517
+zone-068,zone-077,Space 111 Mlawa,Box 102 Central Poland,547,0.534,0.932,0.627
+zone-154,zone-159,Space 209 Korosten,Space 205 Ternopil,555,0.533,1.0,0.275
+zone-192,zone-196,Space 524 Baranchinsk,Space 526 Ishim,375,0.533,0.533,0.32
+zone-170,zone-186,Box 907 Far East 3,Box 420 Southeast 6,517,0.532,0.73,0.541
+zone-201,zone-298,Space 512 Satka,Space 644 Birsk,390,0.532,0.595,0.266
+zone-216,zone-256,Space 409 Baskunchak,Space 601 Tsaritsyn,472,0.53,0.81,0.49
+zone-231,zone-249,Space 323 Ekaterinov,Space 333 Migulinskaya,474,0.53,1.0,0.68
+zone-038,zone-083,Space 705 Pskov,Space 806 Nevel,491,0.529,0.538,0.231
+zone-193,zone-196,Space 521 Krasnoufimsk,Space 526 Ishim,506,0.528,0.731,0.426
+zone-043,zone-044,Space 711 Demjansk,Space 725 Cherepovets,446,0.527,0.548,0.215
+zone-130,zone-153,Space 211 Berdychiv,Space 210 Zhytomyr,150,0.526,1.0,0.789
+zone-171,zone-185,Box 909 E. Mongolia,Box 419 Southeast 5,553,0.525,0.75,0.475
+zone-172,zone-174,Box 910 Chita,Box 912 W. Mongolia,235,0.525,0.625,0.4
+zone-072,zone-128,Space 108 Bialystok,Space 208 Rivne,495,0.524,0.771,0.257
+zone-181,zone-183,Box 416 Southeast 4,Region 414 Khiva,344,0.522,0.896,0.597
+zone-244,zone-248,Space 325 Novocherkassk,Space 321 Gashun,528,0.522,1.0,0.655
+zone-078,zone-085,Space 801 Moskva,Space 808 Vyazma,482,0.52,0.765,0.343
+zone-004,zone-036,Space 709 Karelia,Space 703 Yamburg,398,0.519,0.58,0.556
+zone-102,zone-271,Space 825 Penza,Space 616 Goly Karamysh,399,0.519,0.864,0.481
+zone-137,zone-151,Space 216 Uman,Space 219 Chernigov,490,0.519,0.933,0.385
+zone-174,zone-176,Box 912 W. Mongolia,Box 914 Tayshet,383,0.519,0.87,0.675
+zone-145,zone-246,Space 225 Lugansk,Space 326 Belaya Kalitva,406,0.518,0.952,0.59
+zone-003,zone-058,Space 123 Kronstadt,Space 119 Daugavpils,546,0.517,0.585,0.458
+zone-057,zone-058,Space 121 Tallinn,Space 119 Daugavpils,537,0.517,0.147,0.129
+zone-160,zone-234,Space 232 Yekaterinoslav,Space 339 Juravsky,554,0.517,0.933,0.775
+zone-281,zone-294,Space 626 Kuznetsk,Space 640 Yoshkar-Ola,545,0.517,0.78,0.28
+zone-179,zone-180,Bpx 917 Tomsk,Box 918 Novosibirsk,197,0.516,0.935,0.258
+zone-003,zone-006,Space 123 Kronstadt,Space 125 Kouvola,207,0.515,0.576,0.545
+zone-062,zone-121,Space 113 Vilnius,Space 235 Brest,485,0.515,0.485,0.262
+zone-146,zone-243,Space 224 Kharkiv,Space 338 Taganrog,509,0.514,0.954,0.706
+zone-234,zone-235,Space 339 Juravsky,Space 310 Yekaterinodar,213,0.514,0.8,0.514
+zone-272,zone-279,Space 617 Balanda,Space 625 Balakovo,494,0.514,0.686,0.457
+zone-169,zone-184,Box 908 Skovorodina,Region 417 Turkistan,388,0.513,0.526,0.487
+zone-061,zone-064,Space 114 Ulena,Space 115 Siauliai,451,0.511,0.755,0.011
+zone-062,zone-063,Space 113 Vilnius,Space 112 Kaunas,269,0.51,1.0,0.469
+zone-101,zone-269,Space 824 Rtishchevo,Space 614 Pallasovka,464,0.51,0.837,0.663
+zone-059,zone-062,Space 118 Riga,Space 113 Vilnius,499,0.509,0.547,0.226
+zone-105,zone-254,Space 828 Yelets,Space 332 Valuyki,514,0.509,0.982,0.491
+zone-001,zone-036,Space 701 Petrograd,Space 703 Yamburg,399,0.506,0.543,0.407
+zone-081,zone-094,Space 804 Tver,Space 817 Tula,462,0.505,0.711,0.351
+zone-088,zone-095,Space 811 Bryansk,Space 818 Stary Oskol,550,0.504,0.941,0.471
+zone-078,zone-110,Space 801 Moskva,Space 833 Vladimir,395,0.5,0.825,0.375
+zone-144,zone-147,Space 226 Donetsk,Space 223 Akhtyrka,434,0.5,0.989,0.567
+zone-144,zone-245,Space 226 Donetsk,Space 329 Kamensk Shakhtinsky,450,0.5,0.989,0.426
+zone-146,zone-147,Space 224 Kharkiv,Space 223 Akhtyrka,217,0.5,0.972,0.278
+zone-160,zone-243,Space 232 Yekaterinoslav,Space 338 Taganrog,449,0.5,1.0,0.638
+zone-171,zone-182,Box 909 E. Mongolia,Box 421 Southeast 7,362,0.5,0.653,0.611
+zone-173,zone-176,Box 911 Far East 2,Box 914 Tayshet,387,0.5,0.782,0.615
+zone-174,zone-175,Box 912 W. Mongolia,Box 913 Irkutsk,211,0.5,0.676,0.676
+zone-176,zone-177,Box 914 Tayshet,Box 915 Far East 1,211,0.5,0.647,0.588
+zone-205,zone-298,Space 510 Sterlitamak,Space 644 Birsk,355,0.5,0.7,0.429
+zone-235,zone-239,Space 310 Yekaterinodar,Space 311 Maikop,192,0.5,1.0,0.567
+zone-237,zone-301,Sapce 307 Taman,Space 306 Kerch,129,0.5,0.786,0.714
+zone-258,zone-269,Space 603 Elton,Space 614 Pallasovka,402,0.5,0.963,0.585
+zone-235,zone-301,Space 310 Yekaterinodar,Space 306 Kerch,438,0.495,0.956,0.769
+zone-302,zone-304,Space 305 Feodosya,Space 301 Sevastopol,439,0.495,0.923,0.813
+zone-098,zone-250,Space 821 Povorino,Space 328 Mikhaylova,423,0.494,0.943,0.69
+zone-191,zone-195,Space 522 Lysva,Space 525 Tyumen,421,0.494,0.586,0.172
+zone-139,zone-160,Space 230 Kryvyi Rih,Space 232 Yekaterinoslav,317,0.492,1.0,0.459
+zone-268,zone-272,Space 613 Kaysatskoye,Space 617 Balanda,333,0.492,0.908,0.785
+zone-018,zone-021,Box 717 Murmansk,Space 716 Medvezhya Gora,270,0.49,0.735,0.633
+zone-271,zone-281,Space 616 Goly Karamysh,Space 626 Kuznetsk,474,0.49,0.84,0.57
+zone-283,zone-286,Space 629 Cheboksary,Space 632 Borovka,466,0.49,0.908,0.714
+zone-024,zone-025,Space 729 Severodvinsk,Box 732 Archangel,256,0.489,0.889,0.711
+zone-078,zone-111,Space 801 Moskva,Space 834 Kovrov,449,0.489,0.681,0.287
+zone-284,zone-292,Space 630 Kazan,Space 638 Nolinsk,261,0.489,0.872,0.596
+zone-062,zone-118,Space 113 Vilnius,Space 243 Lida,246,0.488,0.233,0.256
+zone-099,zone-102,Space 822 Balashov,Space 825 Penza,379,0.487,0.908,0.5
+zone-235,zone-242,Space 310 Yekaterinodar,Space 324 Rostov,385,0.487,0.974,0.526
+zone-036,zone-037,Space 703 Yamburg,Space 704 Luga,222,0.486,0.486,0.405
+zone-246,zone-253,Space 326 Belaya Kalitva,Space 331 Liski,492,0.486,1.0,0.524
+zone-202,zone-205,Space 511 Ufa,Space 510 Sterlitamak,205,0.485,0.97,0.424
+zone-060,zone-066,Space 117 Leipaja,Box 136 E. Prussia,414,0.482,0.706,0.671
+zone-048,zone-116,Space 738 Kineshma,Space 839 Ivanovo,180,0.481,0.296,0.259
+zone-112,zone-113,Space 835 Orekhovo Zuyevo,Space 836 Yaroslav,281,0.481,0.596,0.077
+zone-179,zone-207,Bpx 917 Tomsk,Space 509 Troitsk,475,0.48,0.48,0.28
+zone-238,zone-240,Space 308 Novorossiysk,Space 313 Armavir,558,0.479,0.967,0.653
+zone-057,zone-060,Space 121 Tallinn,Space 117 Leipaja,534,0.478,0.278,0.183
+zone-100,zone-269,Space 823 Saratov,Space 614 Pallasovka,249,0.477,0.591,0.477
+zone-119,zone-124,Space 241 Minsk,Space 238 Homel,509,0.477,0.688,0.092
+zone-237,zone-239,Sapce 307 Taman,Space 311 Maikop,504,0.477,1.0,0.654
+zone-256,zone-257,Space 601 Tsaritsyn,Space 602 Akhtubinsk,252,0.477,0.909,0.682
+zone-106,zone-109,Space 829 Ryazan,Space 832 Nizhny-Novogorod,540,0.474,0.543,0.086
+zone-118,zone-122,Space 243 Lida,Space 236 Slutsk,378,0.474,0.947,0.434
+zone-257,zone-269,Space 602 Akhtubinsk,Space 614 Pallasovka,536,0.474,0.914,0.491
+zone-170,zone-184,Box 907 Far East 3,Region 417 Turkistan,444,0.473,0.699,0.624
+zone-117,zone-122,Space 244 Polatsk,Space 236 Slutsk,506,0.472,0.852,0.435
+zone-148,zone-152,Space 222 Sumy,Space 218 Kyiv,558,0.471,1.0,0.512
+zone-036,zone-058,Space 703 Yamburg,Space 119 Daugavpils,338,0.47,0.636,0.348
+zone-180,zone-207,Box 918 Novosibirsk,Space 509 Troitsk,337,0.47,0.697,0.53
+zone-003,zone-007,Space 123 Kronstadt,Space 126 Lahti,329,0.469,0.5,0.359
+zone-278,zone-288,Space 623 Samara,Space 634 Menzelinsk,524,0.469,0.814,0.336
+zone-275,zone-286,Space 620 Nikolaevsk,Space 632 Borovka,452,0.468,0.904,0.649
+zone-178,zone-207,Box 916 Krasnoyarsk,Space 509 Troitsk,503,0.467,0.813,0.654
+zone-003,zone-038,Space 123 Kronstadt,Space 705 Pskov,410,0.464,0.321,0.429
+zone-100,zone-285,Space 823 Saratov,Space 631 Simbirsk,462,0.464,0.845,0.546
+zone-248,zone-270,Space 321 Gashun,Space 615 Kamyshin,461,0.464,0.918,0.546
+zone-269,zone-274,Space 614 Pallasovka,Space 619 Uralsk,558,0.463,1.0,0.43
+zone-002,zone-014,Space 702 Gatchina,Space 134 Mikkeli,540,0.462,0.427,0.427
+zone-100,zone-259,Space 823 Saratov,Space 604 Dzhanybek,549,0.462,0.849,0.513
+zone-235,zone-307,Space 310 Yekaterinodar,Space 403 Black Sea,439,0.462,0.692,0.571
+zone-002,zone-039,Space 702 Gatchina,Space 706 Ostrov,371,0.459,0.459,0.23
+zone-069,zone-077,Space 101 Warszawa,Box 102 Central Poland,370,0.459,1.0,0.581
+zone-203,zone-206,Space 519 Tastuba,Space 508 Magnitogorsk,545,0.458,0.407,0.322
+zone-272,zone-281,Space 617 Balanda,Space 626 Kuznetsk,553,0.458,0.567,0.392
+zone-278,zone-279,Space 623 Samara,Space 625 Balakovo,361,0.458,0.819,0.444
+zone-003,zone-004,Space 123 Kronstadt,Space 709 Karelia,258,0.457,0.326,0.391
+zone-178,zone-210,Box 916 Krasnoyarsk,Space 506 Mednogorsk,441,0.457,0.815,0.522
+zone-190,zone-204,Space 523 Perm,Space 520 Kungur,216,0.457,0.743,0.6
+zone-005,zone-014,Space 124 Viipuri,Space 134 Mikkeli,204,0.455,0.242,0.242
+zone-090,zone-094,Space 813 Trubcevsk,Space 817 Tula,524,0.455,0.902,0.402
+zone-104,zone-107,Space 827 Lipetsk,Space 830 Chaplygin,205,0.455,1.0,0.727
+zone-063,zone-120,Space 112 Kaunas,Sapce 242 Baranovichi,551,0.454,0.479,0.193
+zone-106,zone-113,Space 829 Ryazan,Space 836 Yaroslav,463,0.454,0.794,0.227
+zone-143,zone-254,Space 227 Konstantin-ohrad,Space 332 Valuyki,550,0.454,0.992,0.723
+zone-086,zone-091,Space 809 Kaluga,Space 814 Kursk,455,0.453,0.905,0.558
+zone-246,zone-252,Space 326 Belaya Kalitva,Space 334 Novokhopersky,497,0.453,1.0,0.491
+zone-003,zone-014,Space 123 Kronstadt,Space 134 Mikkeli,357,0.451,0.38,0.31
+zone-245,zone-249,Space 329 Kamensk Shakhtinsky,Space 333 Migulinskaya,357,0.451,0.972,0.408
+zone-056,zone-059,Space 122 Narva,Space 118 Riga,517,0.45,0.207,0.108
+zone-170,zone-182,Box 907 Far East 3,Box 421 Southeast 7,510,0.45,0.633,0.468
+zone-102,zone-272,Space 825 Penza,Space 617 Balanda,429,0.449,0.73,0.416
+zone-093,zone-094,Space 816 Yeletski,Space 817 Tula,191,0.448,0.966,0.724
+zone-073,zone-076,Space 106 Lublin,Space 103 Tarnobrzeg,261,0.447,1.0,0.489
+zone-088,zone-093,Space 811 Bryansk,Space 816 Yeletski,415,0.447,0.871,0.412
+zone-233,zone-242,Space 312 Kavkazskaya,Space 324 Rostov,261,0.447,1.0,0.574
+zone-285,zone-292,Space 631 Simbirsk,Space 638 Nolinsk,544,0.444,0.923,0.496
+zone-176,zone-211,Box 914 Tayshet,Space 504 Orsk,354,0.443,0.614,0.457
+zone-155,zone-159,Space 201 Lviv,Space 205 Ternopil,247,0.442,0.977,0.233
+zone-256,zone-270,Space 601 Tsaritsyn,Space 615 Kamyshin,281,0.442,0.942,0.442
+zone-194,zone-200,Space 516 Ekaterinburg,Space 513 Chelyabinsk,312,0.441,0.576,0.492
+zone-020,zone-021,Space 718 Louckhi,Space 716 Medvezhya Gora,239,0.439,0.537,0.415
+zone-012,zone-067,Space 128 Turku,Box 120 Baltic Sea,496,0.438,0.114,0.114
+zone-203,zone-297,Space 519 Tastuba,Space 643 Oktyabrskiy,431,0.438,0.854,0.551
+zone-095,zone-253,Space 818 Stary Oskol,Space 331 Liski,360,0.437,0.915,0.746
+zone-245,zone-248,Space 329 Kamensk Shakhtinsky,Space 321 Gashun,552,0.437,1.0,0.63
+zone-256,zone-259,Space 601 Tsaritsyn,Space 604 Dzhanybek,487,0.437,0.893,0.398
+zone-062,zone-070,Space 113 Vilnius,Space 109 Lomza,448,0.436,0.745,0.457
+zone-194,zone-203,Space 516 Ekaterinburg,Space 519 Tastuba,480,0.436,0.762,0.426
+zone-023,zone-025,Space 721 Onega,Box 732 Archangel,442,0.435,0.859,0.728
+zone-060,zone-064,Space 117 Leipaja,Space 115 Siauliai,320,0.435,0.306,0.21
+zone-139,zone-143,Space 230 Kryvyi Rih,Space 227 Konstantin-ohrad,443,0.435,0.391,0.13
+zone-174,zone-184,Box 912 W. Mongolia,Region 417 Turkistan,498,0.434,0.906,0.509
+zone-160,zone-161,Space 232 Yekaterinoslav,Space 233 Huliai Pole,194,0.433,1.0,0.8
+zone-074,zone-155,Space 107 Chelm,Space 201 Lviv,369,0.432,0.662,0.473
+zone-182,zone-184,Box 421 Southeast 7,Region 417 Turkistan,279,0.431,0.49,0.49
+zone-173,zone-175,Box 911 Far East 2,Box 913 Irkutsk,212,0.429,0.629,0.6
+zone-178,zone-208,Box 916 Krasnoyarsk,Space 505 Kartaly,299,0.429,0.75,0.625
+zone-193,zone-203,Space 521 Krasnoufimsk,Space 519 Tastuba,382,0.429,0.558,0.506
+zone-101,zone-279,Space 824 Rtishchevo,Space 625 Balakovo,457,0.427,0.865,0.521
+zone-225,zone-233,Space 337 Teberda,Space 312 Kavkazskaya,459,0.427,1.0,0.427
+zone-256,zone-271,Space 601 Tsaritsyn,Space 616 Goly Karamysh,484,0.427,0.971,0.65
+zone-099,zone-100,Space 822 Balashov,Space 823 Saratov,360,0.423,1.0,0.549
+zone-153,zone-159,Space 210 Zhytomyr,Space 205 Ternopil,489,0.423,1.0,0.183
+zone-176,zone-179,Box 914 Tayshet,Bpx 917 Tomsk,387,0.423,0.756,0.615
+zone-178,zone-206,Box 916 Krasnoyarsk,Space 508 Magnitogorsk,518,0.423,0.784,0.459
+zone-146,zone-160,Space 224 Kharkiv,Space 232 Yekaterinoslav,406,0.422,0.952,0.602
+zone-190,zone-289,Space 523 Perm,Space 635 Izhevsk,328,0.422,0.516,0.484
+zone-078,zone-105,Space 801 Moskva,Space 828 Yelets,529,0.421,0.947,0.307
+zone-117,zone-119,Space 244 Polatsk,Space 241 Minsk,304,0.421,0.825,0.386
+zone-141,zone-152,Space 217 Cherkasy,Space 218 Kyiv,224,0.421,1.0,0.605
+zone-143,zone-243,Space 227 Konstantin-ohrad,Space 338 Taganrog,455,0.421,0.558,0.347
+zone-282,zone-293,Space 627 Irena,Space 639 Yaransk,531,0.421,0.886,0.518
+zone-166,zone-168,Box 903 Khabarovsk,Box 906 W. Manchuria,273,0.42,0.9,0.52
+zone-209,zone-263,Space 507 Orenburg,Space 608 Lebedevka,424,0.42,0.875,0.523
+zone-001,zone-037,Space 701 Petrograd,Space 704 Luga,323,0.419,0.387,0.387
+zone-072,zone-127,Space 108 Bialystok,Space 202 Lutsk,418,0.419,0.419,0.151
+zone-100,zone-102,Space 823 Saratov,Space 825 Penza,197,0.419,0.548,0.097
+zone-156,zone-159,Space 203 Drohobych,Space 205 Ternopil,437,0.418,0.989,0.429
+zone-035,zone-040,Space 714 Olonets,Space 707 Novgorod,487,0.417,0.476,0.136
+zone-037,zone-061,Space 704 Luga,Space 114 Ulena,554,0.417,0.692,0.592
+zone-070,zone-120,Space 109 Lomza,Sapce 242 Baranovichi,535,0.417,0.93,0.217
+zone-252,zone-272,Space 334 Novokhopersky,Space 617 Balanda,534,0.417,1.0,0.67
+zone-167,zone-182,Box 905 Svobodny,Box 421 Southeast 7,432,0.416,0.809,0.629
+zone-035,zone-041,Space 714 Olonets,Space 710 Chudovo,308,0.414,0.483,0.0
+zone-215,zone-217,Space 408 Astrakhan,Space 411 Zaburumye,304,0.414,0.966,0.431
+zone-246,zone-247,Space 326 Belaya Kalitva,Space 322 Velikokniazh,191,0.414,1.0,0.517
+zone-235,zone-237,Space 310 Yekaterinodar,Sapce 307 Taman,325,0.413,0.952,0.492
+zone-100,zone-281,Space 823 Saratov,Space 626 Kuznetsk,276,0.412,0.627,0.333
+zone-221,zone-223,Space 406 Tiflis,Space 404 Batum,463,0.412,1.0,0.443
+zone-005,zone-037,Space 124 Viipuri,Space 704 Luga,501,0.411,0.439,0.28
+zone-158,zone-159,Box 245 E. Hungary,Space 205 Ternopil,500,0.411,0.888,0.57
+zone-090,zone-093,Space 813 Trubcevsk,Space 816 Yeletski,447,0.409,1.0,0.538
+zone-268,zone-280,Space 613 Kaysatskoye,Space 624 Syzran,553,0.408,0.992,0.492
+zone-037,zone-056,Space 704 Luga,Space 122 Narva,417,0.407,0.43,0.349
+zone-208,zone-214,Space 505 Kartaly,Space 503 Svethyj,480,0.406,0.931,0.396
+zone-279,zone-281,Space 625 Balakovo,Space 626 Kuznetsk,240,0.405,0.667,0.405
+zone-143,zone-144,Space 227 Konstantin-ohrad,Space 226 Donetsk,263,0.404,1.0,0.617
+zone-145,zone-244,Space 225 Lugansk,Space 325 Novocherkassk,302,0.404,0.807,0.421
+zone-044,zone-111,Space 725 Cherepovets,Space 834 Kovrov,542,0.402,0.496,0.333
+zone-140,zone-161,Space 229 Kremencuk,Space 233 Huliai Pole,482,0.402,0.775,0.333
+zone-237,zone-305,Sapce 307 Taman,Space 302 Simferopol,484,0.402,0.951,0.735
+zone-173,zone-174,Box 911 Far East 2,Box 912 W. Mongolia,193,0.4,0.633,0.433
+zone-174,zone-211,Box 912 W. Mongolia,Space 504 Orsk,552,0.4,0.858,0.492
+zone-003,zone-013,Space 123 Kronstadt,Space 130 Jyivaskyla,465,0.398,0.306,0.286
+zone-071,zone-118,Space 110 Suwalki,Space 243 Lida,425,0.398,0.125,0.091
+zone-215,zone-300,Space 408 Astrakhan,Space 407 Caspian Sea,424,0.398,0.33,0.386
+zone-190,zone-201,Space 523 Perm,Space 512 Satka,498,0.396,0.632,0.368
+zone-205,zone-207,Space 510 Sterlitamak,Space 509 Troitsk,516,0.396,0.523,0.0
+zone-015,zone-017,Space 133 Kuopio,Box 137 Sweden,399,0.395,0.16,0.173
+zone-269,zone-279,Space 614 Pallasovka,Space 625 Balakovo,224,0.395,1.0,0.632
+zone-100,zone-271,Space 823 Saratov,Space 616 Goly Karamysh,207,0.394,0.97,0.485
+zone-106,zone-112,Space 829 Ryazan,Space 835 Orekhovo Zuyevo,184,0.393,0.714,0.429
+zone-201,zone-206,Space 512 Satka,Space 508 Magnitogorsk,369,0.392,0.243,0.216
+zone-018,zone-022,Box 717 Murmansk,Space 719 Kem,441,0.391,0.413,0.391
+zone-078,zone-080,Space 801 Moskva,Space 803 Rzhev,422,0.391,0.839,0.287
+zone-175,zone-186,Box 913 Irkutsk,Box 420 Southeast 6,443,0.391,0.924,0.641
+zone-128,zone-137,Space 208 Rivne,Space 216 Uman,558,0.388,1.0,0.372
+zone-177,zone-180,Box 915 Far East 1,Box 918 Novosibirsk,271,0.388,0.49,0.449
+zone-195,zone-204,Space 525 Tyumen,Space 520 Kungur,556,0.388,0.562,0.339
+zone-235,zone-241,Space 310 Yekaterinodar,Space 314 Stavropol,529,0.386,1.0,0.544
+zone-302,zone-306,Space 305 Feodosya,Space 303 Dzankoy,304,0.386,0.912,0.649
+zone-013,zone-017,Space 130 Jyivaskyla,Box 137 Sweden,387,0.385,0.128,0.128
+zone-087,zone-089,Space 810 Orel,Space 812 Altukhovo,456,0.385,0.875,0.396
+zone-128,zone-131,Space 208 Rivne,Space 213 Vinnytsia,456,0.385,0.99,0.458
+zone-140,zone-160,Space 229 Kremencuk,Space 232 Yekaterinoslav,334,0.385,0.554,0.277
+zone-172,zone-186,Box 910 Chita,Box 420 Southeast 6,333,0.385,0.877,0.323
+zone-232,zone-247,Space 319 Petrovskoye,Space 322 Velikokniazh,436,0.385,1.0,0.692
+zone-258,zone-267,Space 603 Elton,Space 612 Dzhanatala,386,0.385,0.987,0.346
+zone-233,zone-236,Space 312 Kavkazskaya,Space 309 Temryuk,472,0.384,1.0,0.343
+zone-029,zone-055,Space 730 Tanyaski,Space 733 Kotlas,536,0.383,0.043,0.026
+zone-079,zone-093,Space 802 Istria,Space 816 Yeletski,503,0.383,0.841,0.477
+zone-184,zone-186,Region 417 Turkistan,Box 420 Southeast 6,314,0.383,0.767,0.183
+zone-061,zone-072,Space 114 Ulena,Space 108 Bialystok,514,0.382,0.655,0.455
+zone-104,zone-254,Space 827 Lipetsk,Space 332 Valuyki,546,0.381,0.941,0.475
+zone-102,zone-268,Space 825 Penza,Space 613 Kaysatskoye,559,0.38,0.769,0.289
+zone-160,zone-303,Space 232 Yekaterinoslav,Space 304 Sadove,454,0.379,0.895,0.421
+zone-187,zone-214,Box 418 Southeast 1,Space 503 Svethyj,338,0.379,0.758,0.515
+zone-256,zone-272,Space 601 Tsaritsyn,Space 617 Balanda,421,0.379,0.874,0.701
+zone-278,zone-286,Space 623 Samara,Space 632 Borovka,254,0.378,0.711,0.311
+zone-302,zone-305,Space 305 Feodosya,Space 302 Simferopol,252,0.378,1.0,0.689
+zone-104,zone-252,Space 827 Lipetsk,Space 334 Novokhopersky,413,0.376,0.953,0.482
+zone-275,zone-285,Space 620 Nikolaevsk,Space 631 Simbirsk,510,0.376,0.881,0.404
+zone-119,zone-122,Space 241 Minsk,Space 236 Slutsk,203,0.375,0.875,0.562
+zone-130,zone-152,Space 211 Berdychiv,Space 218 Kyiv,361,0.375,0.972,0.319
+zone-124,zone-152,Space 238 Homel,Space 218 Kyiv,470,0.374,0.616,0.283
+zone-236,zone-240,Space 309 Temryuk,Space 313 Armavir,533,0.374,1.0,0.339
+zone-097,zone-249,Space 820 Talovaya,Space 333 Migulinskaya,483,0.373,0.99,0.5
+zone-202,zone-290,Space 511 Ufa,Space 636 Sarapul,406,0.373,0.542,0.47
+zone-304,zone-306,Space 301 Sevastopol,Space 303 Dzankoy,374,0.373,0.893,0.467
+zone-160,zone-306,Space 232 Yekaterinoslav,Space 303 Dzankoy,385,0.372,0.756,0.372
+zone-226,zone-233,Space 315 Pyatigorsk,Space 312 Kavkazskaya,525,0.372,1.0,0.496
+zone-100,zone-115,Space 823 Saratov,Space 838 Sack,462,0.371,0.979,0.34
+zone-190,zone-194,Space 523 Perm,Space 516 Ekaterinburg,493,0.371,0.629,0.524
+zone-028,zone-034,Space 727 Plesetsk,Space 715 Petrozavodski,548,0.37,0.067,0.0
+zone-187,zone-212,Box 418 Southeast 1,Space 502 Attyubinsk,397,0.37,0.914,0.358
+zone-061,zone-119,Space 114 Ulena,Space 241 Minsk,455,0.368,0.832,0.579
+zone-232,zone-244,Space 319 Petrovskoye,Space 325 Novocherkassk,423,0.368,1.0,0.506
+zone-058,zone-117,Space 119 Daugavpils,Space 244 Polatsk,392,0.367,0.456,0.43
+zone-072,zone-074,Space 108 Bialystok,Space 107 Chelm,269,0.367,0.327,0.184
+zone-244,zone-249,Space 325 Novocherkassk,Space 333 Migulinskaya,435,0.367,1.0,0.567
+zone-043,zone-082,Space 711 Demjansk,Space 805 Velikie Luki,446,0.366,0.602,0.344
+zone-031,zone-034,Space 722 Plesetski,Space 715 Petrozavodski,532,0.365,0.07,0.009
+zone-201,zone-297,Space 512 Satka,Space 643 Oktyabrskiy,459,0.365,0.823,0.229
+zone-301,zone-305,Space 306 Kerch,Space 302 Simferopol,371,0.365,1.0,0.743
+zone-033,zone-045,Space 724 Kirillov,Space 726 Vologda,249,0.364,0.386,0.273
+zone-096,zone-106,Space 819 Voronezh,Space 829 Ryazan,425,0.364,1.0,0.5
+zone-146,zone-245,Space 224 Kharkiv,Space 329 Kamensk Shakhtinsky,557,0.364,0.934,0.413
+zone-133,zone-157,Box 246 E. Romania,Sapce 204 Stanislav,405,0.361,0.711,0.193
+zone-190,zone-298,Space 523 Perm,Space 644 Birsk,529,0.36,0.518,0.5
+zone-238,zone-301,Space 308 Novorossiysk,Space 306 Kerch,273,0.36,0.94,0.88
+zone-242,zone-246,Space 324 Rostov,Space 326 Belaya Kalitva,376,0.36,1.0,0.56
+zone-112,zone-116,Space 835 Orekhovo Zuyevo,Space 839 Ivanovo,544,0.359,0.906,0.214
+zone-275,zone-276,Space 620 Nikolaevsk,Space 621 Buzuluk,230,0.359,0.974,0.59
+zone-023,zone-024,Space 721 Onega,Space 729 Severodvinsk,186,0.357,0.893,0.786
+zone-061,zone-062,Space 114 Ulena,Space 113 Vilnius,242,0.357,0.952,0.571
+zone-062,zone-072,Space 113 Vilnius,Space 108 Bialystok,296,0.357,0.518,0.411
+zone-233,zone-245,Space 312 Kavkazskaya,Space 329 Kamensk Shakhtinsky,524,0.357,0.991,0.554
+zone-155,zone-156,Space 201 Lviv,Space 203 Drohobych,255,0.356,1.0,0.444
+zone-249,zone-255,Space 333 Migulinskaya,Space 330 Millerovo,311,0.356,1.0,0.492
+zone-275,zone-287,Space 620 Nikolaevsk,Space 633 Buguruslan,367,0.356,1.0,0.534
+zone-204,zone-290,Space 520 Kungur,Space 636 Sarapul,516,0.355,0.709,0.445
+zone-231,zone-240,Space 323 Ekaterinov,Space 313 Armavir,380,0.355,1.0,0.447
+zone-179,zone-208,Bpx 917 Tomsk,Space 505 Kartaly,401,0.354,0.854,0.329
+zone-025,zone-026,Box 732 Archangel,Space 731 Isakogorka,345,0.353,0.603,0.588
+zone-065,zone-067,Space 116 Memel,Box 120 Baltic Sea,481,0.353,0.333,0.333
+zone-187,zone-210,Box 418 Southeast 1,Space 506 Mednogorsk,540,0.353,0.94,0.319
+zone-039,zone-058,Space 706 Ostrov,Space 119 Daugavpils,289,0.352,0.278,0.13
+zone-062,zone-119,Space 113 Vilnius,Space 241 Minsk,436,0.352,0.626,0.275
+zone-127,zone-130,Space 202 Lutsk,Space 211 Berdychiv,428,0.352,0.989,0.511
+zone-216,zone-268,Space 409 Baskunchak,Space 613 Kaysatskoye,462,0.351,0.773,0.268
+zone-282,zone-294,Space 627 Irena,Space 640 Yoshkar-Ola,392,0.35,0.75,0.175
+zone-229,zone-257,Space 318 Togovaya,Space 602 Akhtubinsk,325,0.349,1.0,0.54
+zone-252,zone-255,Space 334 Novokhopersky,Space 330 Millerovo,336,0.348,1.0,0.455
+zone-062,zone-122,Space 113 Vilnius,Space 236 Slutsk,545,0.347,0.924,0.203
+zone-144,zone-244,Space 226 Donetsk,Space 325 Novocherkassk,466,0.347,0.949,0.398
+zone-141,zone-149,Space 217 Cherkasy,Space 220 Shostka,490,0.346,0.99,0.548
+zone-242,zone-247,Space 324 Rostov,Space 322 Velikokniazh,516,0.345,1.0,0.573
+zone-276,zone-285,Space 621 Buzuluk,Space 631 Simbirsk,538,0.345,0.828,0.207
+zone-078,zone-093,Space 801 Moskva,Space 816 Yeletski,458,0.344,0.833,0.427
+zone-162,zone-243,Space 234 Mariupol,Space 338 Taganrog,203,0.344,0.906,0.656
+zone-181,zone-182,Box 416 Southeast 4,Box 421 Southeast 7,319,0.344,1.0,0.426
+zone-222,zone-226,Space 405 Kutaisi,Space 315 Pyatigorsk,331,0.344,0.906,0.797
+zone-232,zone-246,Space 319 Petrovskoye,Space 326 Belaya Kalitva,469,0.343,0.98,0.636
+zone-234,zone-239,Space 339 Juravsky,Space 311 Maikop,355,0.343,1.0,0.543
+zone-287,zone-288,Space 633 Buguruslan,Space 634 Menzelinsk,216,0.343,0.8,0.4
+zone-211,zone-214,Space 504 Orsk,Space 503 Svethyj,226,0.342,0.947,0.474
+zone-216,zone-257,Space 409 Baskunchak,Space 602 Akhtubinsk,227,0.342,0.816,0.316
+zone-061,zone-118,Space 114 Ulena,Space 243 Lida,252,0.341,0.955,0.773
+zone-070,zone-073,Space 109 Lomza,Space 106 Lublin,250,0.341,0.909,0.273
+zone-100,zone-279,Space 823 Saratov,Space 625 Balakovo,249,0.341,1.0,0.545
+zone-278,zone-284,Space 623 Samara,Space 630 Kazan,473,0.34,0.72,0.36
+zone-071,zone-119,Space 110 Suwalki,Space 241 Minsk,547,0.339,0.771,0.229
+zone-137,zone-152,Space 216 Uman,Space 218 Kyiv,296,0.339,1.0,0.357
+zone-069,zone-073,Space 101 Warszawa,Space 106 Lublin,431,0.337,0.978,0.281
+zone-215,zone-257,Space 408 Astrakhan,Space 602 Akhtubinsk,455,0.337,0.884,0.284
+zone-236,zone-242,Space 309 Temryuk,Space 324 Rostov,441,0.337,0.957,0.826
+zone-239,zone-243,Space 311 Maikop,Space 338 Taganrog,477,0.337,1.0,0.554
+zone-066,zone-068,Box 136 E. Prussia,Space 111 Mlawa,217,0.333,1.0,0.556
+zone-087,zone-112,Space 810 Orel,Space 835 Orekhovo Zuyevo,528,0.333,0.93,0.298
+zone-098,zone-252,Space 821 Povorino,Space 334 Novokhopersky,244,0.333,1.0,0.69
+zone-128,zone-129,Space 208 Rivne,Space 207 Sepetivka,196,0.333,1.0,0.6
+zone-132,zone-153,Sapce 206 Kmyts. Podilsky,Space 210 Zhytomyr,480,0.333,0.971,0.49
+zone-137,zone-154,Space 216 Uman,Space 209 Korosten,445,0.333,1.0,0.301
+zone-156,zone-157,Space 203 Drohobych,Sapce 204 Stanislav,301,0.333,1.0,0.526
+zone-161,zone-305,Space 233 Huliai Pole,Space 302 Simferopol,410,0.333,0.774,0.31
+zone-174,zone-214,Box 912 W. Mongolia,Space 503 Svethyj,495,0.333,0.81,0.467
+zone-188,zone-264,Box 415 Southeast 2,Space 609 Dzhambeyty,459,0.333,0.854,0.344
+zone-200,zone-206,Space 513 Chelyabinsk,Space 508 Magnitogorsk,351,0.333,0.725,0.188
+zone-229,zone-258,Space 318 Togovaya,Space 603 Elton,460,0.333,0.927,0.521
+zone-269,zone-280,Space 614 Pallasovka,Space 624 Syzran,385,0.333,1.0,0.397
+zone-281,zone-285,Space 626 Kuznetsk,Space 631 Simbirsk,195,0.333,0.933,0.5
+zone-246,zone-248,Space 326 Belaya Kalitva,Space 321 Gashun,378,0.329,1.0,0.592
+zone-096,zone-254,Space 819 Voronezh,Space 332 Valuyki,328,0.328,0.844,0.391
+zone-155,zone-157,Space 201 Lviv,Sapce 204 Stanislav,272,0.327,0.959,0.306
+zone-186,zone-213,Box 420 Southeast 6,Space 501 Emba,512,0.327,0.791,0.282
+zone-224,zone-227,Space 336 Petrovsk,Space 316 Kizlyar,295,0.327,1.0,0.527
+zone-073,zone-127,Space 106 Lublin,Space 202 Lutsk,453,0.326,0.821,0.526
+zone-136,zone-138,Space 214 Neudorf,Space 231 Mykolaiv,248,0.326,1.0,0.279
+zone-185,zone-186,Box 419 Southeast 5,Box 420 Southeast 6,440,0.326,0.989,0.337
+zone-075,zone-128,Space 105 Zamosc,Space 208 Rivne,543,0.325,0.821,0.462
+zone-089,zone-150,Space 812 Altukhovo,Space 221 Konotop,406,0.325,0.723,0.386
+zone-100,zone-282,Space 823 Saratov,Space 627 Irena,395,0.325,0.762,0.312
+zone-101,zone-268,Space 824 Rtishchevo,Space 613 Kaysatskoye,543,0.325,0.915,0.427
+zone-145,zone-162,Space 225 Lugansk,Space 234 Mariupol,445,0.323,1.0,0.108
+zone-240,zone-244,Space 313 Armavir,Space 325 Novocherkassk,499,0.321,0.981,0.462
+zone-257,zone-259,Space 602 Akhtubinsk,Space 604 Dzhanybek,286,0.321,1.0,0.415
+zone-165,zone-167,Box 904 E. Manchuria Harbin,Box 905 Svobodny,272,0.32,0.9,0.4
+zone-236,zone-238,Space 309 Temryuk,Space 308 Novorossiysk,175,0.32,0.96,0.44
+zone-085,zone-094,Space 808 Vyazma,Space 817 Tula,439,0.319,0.89,0.418
+zone-250,zone-257,Space 328 Mikhaylova,Space 602 Akhtubinsk,449,0.319,0.915,0.34
+zone-259,zone-272,Space 604 Dzhanybek,Space 617 Balanda,492,0.317,0.952,0.442
+zone-129,zone-131,Space 207 Sepetivka,Space 213 Vinnytsia,303,0.316,0.982,0.368
+zone-133,zone-134,Box 246 E. Romania,Space 212 Chisinau,300,0.316,1.0,0.386
+zone-143,zone-161,Space 227 Konstantin-ohrad,Space 233 Huliai Pole,377,0.316,1.0,0.566
+zone-278,zone-291,Space 623 Samara,Space 637 Vyatskiye Polyany,506,0.315,0.741,0.269
+zone-086,zone-093,Space 809 Kaluga,Space 816 Yeletski,354,0.314,0.943,0.457
+zone-070,zone-121,Space 109 Lomza,Space 235 Brest,532,0.313,0.722,0.191
+zone-099,zone-108,Space 822 Balashov,Space 831 Morshansk,407,0.313,0.976,0.434
+zone-143,zone-147,Space 227 Konstantin-ohrad,Space 223 Akhtyrka,241,0.31,1.0,0.429
+zone-150,zone-154,Space 221 Konotop,Space 209 Korosten,527,0.31,0.947,0.327
+zone-278,zone-281,Space 623 Samara,Space 626 Kuznetsk,422,0.31,0.77,0.356
+zone-060,zone-065,Space 117 Leipaja,Space 116 Memel,179,0.308,1.0,0.846
+zone-236,zone-302,Space 309 Temryuk,Space 305 Feodosya,387,0.308,0.91,0.923
+zone-197,zone-207,Box 528 Omsk,Space 509 Troitsk,529,0.307,0.833,0.509
+zone-088,zone-090,Space 811 Bryansk,Space 813 Trubcevsk,323,0.306,0.823,0.274
+zone-100,zone-250,Space 823 Saratov,Space 328 Mikhaylova,556,0.306,0.76,0.529
+zone-210,zone-211,Space 506 Mednogorsk,Space 504 Orsk,216,0.306,0.944,0.333
+zone-275,zone-278,Space 620 Nikolaevsk,Space 623 Samara,216,0.306,1.0,0.528
+zone-107,zone-111,Space 830 Chaplygin,Space 834 Kovrov,523,0.304,0.777,0.143
+zone-133,zone-159,Box 246 E. Romania,Space 205 Ternopil,533,0.304,0.748,0.252
+zone-042,zone-043,Space 712 Borovichi,Space 711 Demjansk,208,0.303,0.727,0.545
+zone-094,zone-112,Space 817 Tula,Space 835 Orekhovo Zuyevo,339,0.303,0.818,0.288
+zone-133,zone-136,Box 246 E. Romania,Space 214 Neudorf,500,0.302,1.0,0.434
+zone-231,zone-244,Space 323 Ekaterinov,Space 325 Novocherkassk,286,0.302,1.0,0.623
+zone-282,zone-284,Space 627 Irena,Space 630 Kazan,366,0.301,0.945,0.274
+zone-098,zone-251,Space 821 Povorino,Space Uryupinsk,273,0.3,0.88,0.56
+zone-302,zone-303,Space 305 Feodosya,Space 304 Sadove,155,0.3,0.95,0.45
+zone-144,zone-234,Space 226 Donetsk,Space 339 Juravsky,380,0.299,1.0,0.571
+zone-092,zone-254,Space 815 Belgorod,Space 332 Valuyki,261,0.298,0.83,0.447
+zone-273,zone-280,Sapce 618 Yershov,Space 624 Syzran,301,0.298,0.982,0.246
+zone-120,zone-123,Sapce 242 Baranovichi,Space 237 Moyzr,479,0.297,0.911,0.317
+zone-140,zone-152,Space 229 Kremencuk,Space 218 Kyiv,398,0.296,0.975,0.321
+zone-231,zone-245,Space 323 Ekaterinov,Space 329 Kamensk Shakhtinsky,427,0.295,1.0,0.557
+zone-162,zone-235,Space 234 Mariupol,Space 310 Yekaterinodar,480,0.294,0.804,0.667
+zone-233,zone-244,Space 312 Kavkazskaya,Space 325 Novocherkassk,347,0.294,1.0,0.515
+zone-209,zone-211,Space 507 Orenburg,Space 504 Orsk,440,0.293,0.924,0.359
+zone-278,zone-285,Space 623 Samara,Space 631 Simbirsk,305,0.293,0.862,0.345
+zone-079,zone-113,Space 802 Istria,Space 836 Yaroslav,497,0.292,0.726,0.094
+zone-204,zone-205,Space 520 Kungur,Space 510 Sterlitamak,516,0.291,0.755,0.355
+zone-215,zone-218,Space 408 Astrakhan,Space 412 Gurjev,485,0.291,0.874,0.447
+zone-120,zone-122,Sapce 242 Baranovichi,Space 236 Slutsk,228,0.289,0.974,0.421
+zone-157,zone-159,Sapce 204 Stanislav,Space 205 Ternopil,228,0.289,0.763,0.368
+zone-231,zone-248,Space 323 Ekaterinov,Space 321 Gashun,379,0.289,1.0,0.579
+zone-202,zone-204,Space 511 Ufa,Space 520 Kungur,337,0.288,0.742,0.485
+zone-118,zone-126,Space 243 Lida,Space 240 Barysau,395,0.287,0.912,0.575
+zone-211,zone-213,Space 504 Orsk,Space 501 Emba,451,0.287,0.979,0.255
+zone-231,zone-241,Space 323 Ekaterinov,Space 314 Stavropol,393,0.287,1.0,0.637
+zone-100,zone-114,Space 823 Saratov,Space 837 Sergach,494,0.286,0.781,0.238
+zone-104,zone-108,Space 827 Lipetsk,Space 831 Morshansk,438,0.286,0.967,0.44
+zone-104,zone-109,Space 827 Lipetsk,Space 832 Nizhny-Novogorod,499,0.283,0.821,0.396
+zone-249,zone-252,Space 333 Migulinskaya,Space 334 Novokhopersky,260,0.283,1.0,0.478
+zone-142,zone-146,Space 228 Poltava,Space 224 Kharkiv,358,0.282,0.986,0.437
+zone-244,zone-254,Space 325 Novocherkassk,Space 332 Valuyki,541,0.282,0.795,0.53
+zone-107,zone-252,Space 830 Chaplygin,Space 334 Novokhopersky,530,0.281,0.904,0.237
+zone-130,zone-154,Space 211 Berdychiv,Space 209 Korosten,303,0.281,1.0,0.439
+zone-166,zone-170,Box 903 Khabarovsk,Box 907 Far East 3,559,0.281,0.851,0.388
+zone-208,zone-211,Space 505 Kartaly,Space 504 Orsk,274,0.28,0.9,0.2
+zone-278,zone-282,Space 623 Samara,Space 627 Irena,500,0.28,0.888,0.393
+zone-074,zone-076,Space 107 Chelm,Space 103 Tarnobrzeg,490,0.279,1.0,0.567
+zone-146,zone-254,Space 224 Kharkiv,Space 332 Valuyki,345,0.279,1.0,0.765
+zone-285,zone-294,Space 631 Simbirsk,Space 640 Yoshkar-Ola,506,0.278,0.88,0.565
+zone-188,zone-213,Box 415 Southeast 2,Space 501 Emba,352,0.275,0.812,0.362
+zone-109,zone-111,Space 832 Nizhny-Novogorod,Space 834 Kovrov,427,0.273,0.864,0.386
+zone-236,zone-237,Space 309 Temryuk,Sapce 307 Taman,163,0.273,1.0,0.909
+zone-075,zone-121,Space 105 Zamosc,Space 235 Brest,486,0.272,0.728,0.359
+zone-142,zone-150,Space 228 Poltava,Space 221 Konotop,311,0.271,1.0,0.186
+zone-276,zone-288,Space 621 Buzuluk,Space 634 Menzelinsk,355,0.271,0.771,0.2
+zone-071,zone-075,Space 110 Suwalki,Space 105 Zamosc,534,0.27,0.965,0.235
+zone-098,zone-272,Space 821 Povorino,Space 617 Balanda,431,0.27,0.978,0.551
+zone-147,zone-162,Space 223 Akhtyrka,Space 234 Mariupol,533,0.27,0.809,0.322
+zone-156,zone-158,Space 203 Drohobych,Box 245 E. Hungary,328,0.27,0.968,0.413
+zone-073,zone-077,Space 106 Lublin,Box 102 Central Poland,461,0.268,0.99,0.392
+zone-119,zone-121,Space 241 Minsk,Space 235 Brest,360,0.268,0.915,0.408
+zone-140,zone-146,Space 229 Kremencuk,Space 224 Kharkiv,521,0.268,0.991,0.366
+zone-141,zone-160,Space 217 Cherkasy,Space 232 Yekaterinoslav,521,0.268,0.777,0.411
+zone-210,zone-213,Space 506 Mednogorsk,Space 501 Emba,358,0.268,0.986,0.183
+zone-233,zone-246,Space 312 Kavkazskaya,Space 326 Belaya Kalitva,460,0.268,1.0,0.412
+zone-081,zone-085,Space 804 Tver,Space 808 Vyazma,434,0.267,0.889,0.467
+zone-095,zone-145,Space 818 Stary Oskol,Space 225 Lugansk,538,0.267,0.931,0.526
+zone-097,zone-108,Space 820 Talovaya,Space 831 Morshansk,433,0.267,0.856,0.422
+zone-120,zone-121,Sapce 242 Baranovichi,Space 235 Brest,193,0.267,1.0,0.333
+zone-136,zone-141,Space 214 Neudorf,Space 217 Cherkasy,433,0.267,1.0,0.289
+zone-165,zone-171,Box 904 E. Manchuria Harbin,Box 909 E. Mongolia,553,0.267,0.817,0.35
+zone-187,zone-263,Box 418 Southeast 1,Space 608 Lebedevka,434,0.267,0.944,0.522
+zone-188,zone-189,Box 415 Southeast 2,Box 413 Southeast 3,375,0.267,1.0,0.027
+zone-267,zone-270,Space 612 Dzhanatala,Space 615 Kamyshin,555,0.267,0.992,0.367
+zone-130,zone-141,Space 211 Berdychiv,Space 217 Cherkasy,466,0.265,1.0,0.367
+zone-147,zone-160,Space 223 Akhtyrka,Space 232 Yekaterinoslav,406,0.265,0.819,0.422
+zone-199,zone-203,Space 518 Kurgan,Space 519 Tastuba,528,0.265,0.823,0.292
+zone-222,zone-225,Space 405 Kutaisi,Space 337 Teberda,272,0.265,0.959,0.633
+zone-258,zone-270,Space 603 Elton,Space 615 Kamyshin,268,0.265,0.98,0.408
+zone-131,zone-157,Space 213 Vinnytsia,Sapce 204 Stanislav,497,0.264,0.915,0.292
+zone-146,zone-162,Space 224 Kharkiv,Space 234 Mariupol,421,0.264,0.747,0.218
+zone-129,zone-155,Space 207 Sepetivka,Space 201 Lviv,426,0.261,0.784,0.148
+zone-143,zone-150,Space 227 Konstantin-ohrad,Space 221 Konotop,532,0.261,1.0,0.27
+zone-144,zone-254,Space 226 Donetsk,Space 332 Valuyki,442,0.261,0.902,0.467
+zone-099,zone-115,Space 822 Balashov,Space 838 Sack,340,0.258,1.0,0.379
+zone-118,zone-121,Space 243 Lida,Space 235 Brest,428,0.258,0.809,0.225
+zone-143,zone-160,Space 227 Konstantin-ohrad,Space 232 Yekaterinoslav,199,0.258,1.0,0.419
+zone-284,zone-293,Space 630 Kazan,Space 639 Yaransk,321,0.258,0.919,0.258
+zone-092,zone-142,Space 815 Belgorod,Space 228 Poltava,493,0.257,1.0,0.381
+zone-155,zone-158,Space 201 Lviv,Box 245 E. Hungary,476,0.257,0.99,0.347
+zone-257,zone-268,Space 602 Akhtubinsk,Space 613 Kaysatskoye,368,0.257,0.824,0.365
+zone-284,zone-294,Space 630 Kazan,Space 640 Yoshkar-Ola,387,0.256,0.897,0.359
+zone-215,zone-227,Space 408 Astrakhan,Space 316 Kizlyar,480,0.255,0.971,0.902
+zone-059,zone-060,Space 118 Riga,Space 117 Leipaja,341,0.254,0.97,0.597
+zone-132,zone-133,Sapce 206 Kmyts. Podilsky,Box 246 E. Romania,311,0.254,1.0,0.424
+zone-144,zone-242,Space 226 Donetsk,Space 324 Rostov,360,0.254,0.859,0.31
+zone-187,zone-188,Box 418 Southeast 1,Box 415 Southeast 2,343,0.254,0.97,0.194
+zone-074,zone-159,Space 107 Chelm,Space 205 Ternopil,423,0.253,0.782,0.184
+zone-091,zone-148,Space 814 Kursk,Space 222 Sumy,404,0.253,0.831,0.386
+zone-107,zone-116,Space 830 Chaplygin,Space 839 Ivanovo,469,0.253,0.818,0.152
+zone-130,zone-157,Space 211 Berdychiv,Sapce 204 Stanislav,551,0.252,0.824,0.235
+zone-071,zone-073,Space 110 Suwalki,Space 106 Lublin,378,0.25,0.921,0.224
+zone-074,zone-129,Space 107 Chelm,Space 207 Sepetivka,428,0.25,1.0,0.466
+zone-122,zone-151,Space 236 Slutsk,Space 219 Chernigov,488,0.25,0.798,0.183
+zone-128,zone-130,Space 208 Rivne,Space 211 Berdychiv,313,0.25,1.0,0.3
+zone-142,zone-147,Space 228 Poltava,Space 223 Akhtyrka,202,0.25,1.0,0.594
+zone-143,zone-148,Space 227 Konstantin-ohrad,Space 222 Sumy,425,0.25,1.0,0.545
+zone-203,zone-204,Space 519 Tastuba,Space 520 Kungur,153,0.25,0.75,0.65
+zone-231,zone-246,Space 323 Ekaterinov,Space 326 Belaya Kalitva,265,0.25,1.0,0.729
+zone-232,zone-242,Space 319 Petrovskoye,Space 324 Rostov,426,0.25,1.0,0.33
+zone-234,zone-243,Space 339 Juravsky,Space 338 Taganrog,122,0.25,1.0,1.0
+zone-239,zone-241,Space 311 Maikop,Space 314 Stavropol,345,0.25,1.0,0.368
+zone-258,zone-268,Space 603 Elton,Space 613 Kaysatskoye,234,0.25,0.925,0.275
+zone-261,zone-266,Space 606 Karabau,Space 611 Antonovo,236,0.25,1.0,0.25
+zone-045,zone-111,Space 726 Vologda,Space 834 Kovrov,398,0.247,0.975,0.383
+zone-101,zone-108,Space 824 Rtishchevo,Space 831 Morshansk,446,0.247,0.989,0.301
+zone-229,zone-256,Space 318 Togovaya,Space 601 Tsaritsyn,334,0.246,1.0,0.477
+zone-103,zone-251,Space 826 Tambov,Space Uryupinsk,482,0.245,0.922,0.48
+zone-132,zone-137,Sapce 206 Kmyts. Podilsky,Space 216 Uman,488,0.243,0.971,0.311
+zone-225,zone-235,Space 337 Teberda,Space 310 Yekaterinodar,518,0.243,0.973,0.432
+zone-269,zone-270,Space 614 Pallasovka,Space 615 Kamyshin,369,0.243,1.0,0.419
+zone-111,zone-113,Space 834 Kovrov,Space 836 Yaroslav,205,0.242,0.939,0.273
+zone-101,zone-280,Space 824 Rtishchevo,Space 624 Syzran,538,0.241,0.767,0.31
+zone-120,zone-154,Sapce 242 Baranovichi,Space 209 Korosten,523,0.241,0.893,0.375
+zone-135,zone-306,Space 215 Odessa,Space 303 Dzankoy,523,0.241,0.75,0.161
+zone-207,zone-211,Space 509 Troitsk,Space 504 Orsk,523,0.241,0.75,0.295
+zone-210,zone-263,Space 506 Mednogorsk,Space 608 Lebedevka,504,0.241,0.944,0.37
+zone-251,zone-271,Space Uryupinsk,Space 616 Goly Karamysh,392,0.241,0.987,0.519
+zone-262,zone-264,Space 607 Karatobe,Space 609 Dzhambeyty,192,0.241,1.0,0.345
+zone-073,zone-074,Space 106 Lublin,Space 107 Chelm,275,0.24,1.0,0.32
+zone-087,zone-095,Space 810 Orel,Space 818 Stary Oskol,373,0.24,0.987,0.267
+zone-122,zone-125,Space 236 Slutsk,Space 239 Orsha,557,0.24,0.826,0.132
+zone-131,zone-138,Space 213 Vinnytsia,Space 231 Mykolaiv,475,0.24,1.0,0.34
+zone-088,zone-094,Space 811 Bryansk,Space 817 Tula,357,0.239,0.93,0.282
+zone-293,zone-294,Space 639 Yaransk,Space 640 Yoshkar-Ola,240,0.238,0.881,0.667
+zone-098,zone-101,Space 821 Povorino,Space 824 Rtishchevo,393,0.237,1.0,0.562
+zone-212,zone-262,Space 502 Attyubinsk,Space 607 Karatobe,462,0.237,0.938,0.402
+zone-088,zone-148,Space 811 Bryansk,Space 222 Sumy,497,0.236,0.774,0.274
+zone-189,zone-217,Box 413 Southeast 3,Space 411 Zaburumye,514,0.236,0.845,0.236
+zone-249,zone-251,Space 333 Migulinskaya,Space Uryupinsk,360,0.236,1.0,0.347
+zone-258,zone-271,Space 603 Elton,Space 616 Goly Karamysh,361,0.236,0.958,0.306
+zone-131,zone-154,Space 213 Vinnytsia,Space 209 Korosten,465,0.235,1.0,0.49
+zone-250,zone-272,Space 328 Mikhaylova,Space 617 Balanda,277,0.235,1.0,0.451
+zone-106,zone-111,Space 829 Ryazan,Space 834 Kovrov,434,0.233,0.733,0.189
+zone-144,zone-255,Space 226 Donetsk,Space 330 Millerovo,554,0.233,0.892,0.375
+zone-262,zone-265,Space 607 Karatobe,Space 610 Ilek,313,0.233,0.983,0.3
+zone-269,zone-278,Space 614 Pallasovka,Space 623 Samara,554,0.233,1.0,0.283
+zone-079,zone-085,Space 802 Istria,Space 808 Vyazma,284,0.231,0.731,0.231
+zone-079,zone-086,Space 802 Istria,Space 809 Kaluga,177,0.231,0.885,0.192
+zone-086,zone-089,Space 809 Kaluga,Space 812 Altukhovo,542,0.231,0.94,0.222
+zone-088,zone-091,Space 811 Bryansk,Space 814 Kursk,334,0.231,0.923,0.185
+zone-130,zone-132,Space 211 Berdychiv,Sapce 206 Kmyts. Podilsky,332,0.231,0.954,0.262
+zone-212,zone-277,Space 502 Attyubinsk,Space 622 Sorocinsk,527,0.23,0.752,0.221
+zone-234,zone-237,Space 339 Juravsky,Sapce 307 Taman,372,0.23,1.0,0.905
+zone-090,zone-148,Space 813 Trubcevsk,Space 222 Sumy,214,0.229,0.857,0.514
+zone-109,zone-112,Space 832 Nizhny-Novogorod,Space 835 Orekhovo Zuyevo,547,0.229,0.771,0.195
+zone-281,zone-286,Space 626 Kuznetsk,Space 632 Borovka,459,0.229,0.823,0.469
+zone-098,zone-115,Space 821 Povorino,Space 838 Sack,444,0.228,0.967,0.261
+zone-101,zone-272,Space 824 Rtishchevo,Space 617 Balanda,303,0.228,0.789,0.456
+zone-103,zone-115,Space 826 Tambov,Space 838 Sack,390,0.228,0.899,0.418
+zone-256,zone-268,Space 601 Tsaritsyn,Space 613 Kaysatskoye,479,0.228,0.99,0.327
+zone-092,zone-145,Space 815 Belgorod,Space 225 Lugansk,461,0.227,0.856,0.289
+zone-123,zone-126,Space 237 Moyzr,Space 240 Barysau,338,0.227,0.985,0.076
+zone-128,zone-132,Space 208 Rivne,Sapce 206 Kmyts. Podilsky,513,0.227,0.991,0.327
+zone-144,zone-161,Space 226 Donetsk,Space 233 Huliai Pole,460,0.227,0.814,0.227
+zone-271,zone-272,Space 616 Goly Karamysh,Space 617 Balanda,162,0.227,1.0,0.727
+zone-039,zone-117,Space 706 Ostrov,Space 244 Polatsk,286,0.226,0.736,0.208
+zone-181,zone-184,Box 416 Southeast 4,Region 417 Turkistan,499,0.226,0.991,0.189
+zone-268,zone-271,Space 613 Kaysatskoye,Space 616 Goly Karamysh,199,0.226,1.0,0.484
+zone-100,zone-251,Space 823 Saratov,Space Uryupinsk,482,0.225,0.755,0.353
+zone-237,zone-303,Sapce 307 Taman,Space 304 Sadove,357,0.225,0.887,0.831
+zone-250,zone-270,Space 328 Mikhaylova,Space 615 Kamyshin,234,0.225,0.9,0.475
+zone-288,zone-297,Space 634 Menzelinsk,Space 643 Oktyabrskiy,270,0.224,0.755,0.327
+zone-103,zone-253,Space 826 Tambov,Space 331 Liski,560,0.223,0.975,0.496
+zone-087,zone-148,Space 810 Orel,Space 222 Sumy,543,0.222,0.974,0.393
+zone-147,zone-254,Space 223 Akhtyrka,Space 332 Valuyki,506,0.222,0.843,0.25
+zone-232,zone-241,Space 319 Petrovskoye,Space 314 Stavropol,183,0.222,1.0,0.37
+zone-262,zone-274,Space 607 Karatobe,Space 619 Uralsk,436,0.222,1.0,0.367
+zone-245,zone-254,Space 329 Kamensk Shakhtinsky,Space 332 Valuyki,383,0.221,0.948,0.558
+zone-140,zone-149,Space 229 Kremencuk,Space 220 Shostka,474,0.22,1.0,0.25
+zone-201,zone-205,Space 512 Satka,Space 510 Sterlitamak,275,0.22,0.8,0.42
+zone-213,zone-214,Space 501 Emba,Space 503 Svethyj,239,0.22,1.0,0.366
+zone-090,zone-146,Space 813 Trubcevsk,Space 224 Kharkiv,456,0.219,0.833,0.104
+zone-098,zone-108,Space 821 Povorino,Space 831 Morshansk,368,0.219,0.945,0.315
+zone-103,zone-108,Space 826 Tambov,Space 831 Morshansk,200,0.219,0.875,0.469
+zone-127,zone-131,Space 202 Lutsk,Space 213 Vinnytsia,532,0.219,1.0,0.298
+zone-143,zone-145,Space 227 Konstantin-ohrad,Space 225 Lugansk,459,0.219,1.0,0.323
+zone-148,zone-149,Space 222 Sumy,Space 220 Shostka,202,0.219,1.0,0.312
+zone-238,zone-303,Space 308 Novorossiysk,Space 304 Sadove,493,0.219,0.79,0.771
+zone-209,zone-214,Space 507 Orenburg,Space 503 Svethyj,423,0.218,1.0,0.253
+zone-091,zone-254,Space 814 Kursk,Space 332 Valuyki,441,0.217,0.967,0.304
+zone-108,zone-115,Space 831 Morshansk,Space 838 Sack,258,0.217,0.783,0.065
+zone-122,zone-123,Space 236 Slutsk,Space 237 Moyzr,258,0.217,0.87,0.413
+zone-128,zone-155,Space 208 Rivne,Space 201 Lviv,519,0.216,0.928,0.369
+zone-221,zone-225,Space 406 Tiflis,Space 337 Teberda,537,0.216,0.922,0.379
+zone-089,zone-147,Space 812 Altukhovo,Space 223 Akhtyrka,560,0.215,0.868,0.413
+zone-145,zone-255,Space 225 Lugansk,Space 330 Millerovo,334,0.215,0.862,0.415
+zone-230,zone-233,Space 320 Divnoye,Space 312 Kavkazskaya,447,0.215,1.0,0.376
+zone-252,zone-254,Space 334 Novokhopersky,Space 332 Valuyki,558,0.215,1.0,0.372
+zone-101,zone-270,Space 824 Rtishchevo,Space 615 Kamyshin,464,0.214,0.878,0.429
+zone-103,zone-114,Space 826 Tambov,Space 837 Sergach,542,0.214,0.932,0.205
+zone-121,zone-159,Space 235 Brest,Space 205 Ternopil,524,0.214,0.723,0.223
+zone-127,zone-128,Space 202 Lutsk,Space 208 Rivne,186,0.214,1.0,0.679
+zone-139,zone-306,Space 230 Kryvyi Rih,Space 303 Dzankoy,354,0.214,1.0,0.314
+zone-212,zone-263,Space 502 Attyubinsk,Space 608 Lebedevka,244,0.214,0.857,0.5
+zone-229,zone-248,Space 318 Togovaya,Space 321 Gashun,356,0.214,1.0,0.571
+zone-261,zone-265,Space 606 Karabau,Space 610 Ilek,488,0.214,1.0,0.466
+zone-264,zone-277,Space 609 Dzhambeyty,Space 622 Sorocinsk,409,0.214,0.94,0.429
+zone-069,zone-076,Space 101 Warszawa,Space 103 Tarnobrzeg,415,0.212,1.0,0.271
+zone-098,zone-107,Space 821 Povorino,Space 830 Chaplygin,414,0.212,1.0,0.271
+zone-098,zone-249,Space 821 Povorino,Space 333 Migulinskaya,468,0.212,0.929,0.293
+zone-123,zone-152,Space 237 Moyzr,Space 218 Kyiv,380,0.211,0.763,0.132
+zone-209,zone-210,Space 507 Orenburg,Space 506 Mednogorsk,225,0.211,0.947,0.158
+zone-247,zone-250,Space 322 Velikokniazh,Space 328 Mikhaylova,452,0.211,1.0,0.326
+zone-283,zone-285,Space 629 Cheboksary,Space 631 Simbirsk,303,0.211,0.982,0.544
+zone-303,zone-305,Space 304 Sadove,Space 302 Simferopol,150,0.211,1.0,0.316
+zone-056,zone-057,Space 122 Narva,Space 121 Tallinn,320,0.21,1.0,0.855
+zone-273,zone-285,Sapce 618 Yershov,Space 631 Simbirsk,495,0.21,0.99,0.381
+zone-094,zone-096,Space 817 Tula,Space 819 Voronezh,515,0.209,1.0,0.445
+zone-129,zone-136,Space 207 Sepetivka,Space 214 Neudorf,534,0.209,1.0,0.4
+zone-100,zone-268,Space 823 Saratov,Space 613 Kaysatskoye,363,0.208,0.764,0.306
+zone-110,zone-111,Space 833 Vladimir,Space 834 Kovrov,172,0.208,1.0,0.458
+zone-130,zone-159,Space 211 Berdychiv,Space 205 Ternopil,382,0.208,0.883,0.117
+zone-250,zone-252,Space 328 Mikhaylova,Space 334 Novokhopersky,381,0.208,1.0,0.416
+zone-075,zone-159,Space 105 Zamosc,Space 205 Ternopil,401,0.207,0.744,0.171
+zone-091,zone-096,Space 814 Kursk,Space 819 Voronezh,422,0.207,0.966,0.241
+zone-092,zone-149,Space 815 Belgorod,Space 220 Shostka,520,0.207,0.847,0.171
+zone-233,zone-241,Space 312 Kavkazskaya,Space 314 Stavropol,328,0.206,1.0,0.27
+zone-273,zone-276,Sapce 618 Yershov,Space 621 Buzuluk,503,0.206,1.0,0.318
+zone-102,zone-285,Space 825 Penza,Space 631 Simbirsk,367,0.205,0.849,0.151
+zone-207,zone-208,Space 509 Troitsk,Space 505 Kartaly,249,0.205,0.75,0.432
+zone-094,zone-110,Space 817 Tula,Space 833 Vladimir,505,0.204,0.843,0.259
+zone-200,zone-207,Space 513 Chelyabinsk,Space 509 Troitsk,270,0.204,0.918,0.633
+zone-223,zone-226,Space 404 Batum,Space 315 Pyatigorsk,507,0.204,0.935,0.667
+zone-087,zone-090,Space 810 Orel,Space 813 Trubcevsk,329,0.203,1.0,0.297
+zone-097,zone-254,Space 820 Talovaya,Space 332 Valuyki,547,0.203,1.0,0.5
+zone-141,zone-142,Space 217 Cherkasy,Space 228 Poltava,349,0.203,1.0,0.348
+zone-162,zone-234,Space 234 Mariupol,Space 339 Juravsky,308,0.203,0.814,0.644
+zone-235,zone-243,Space 310 Yekaterinodar,Space 338 Taganrog,329,0.203,0.953,0.375
+zone-086,zone-090,Space 809 Kaluga,Space 813 Trubcevsk,551,0.202,0.916,0.185
+zone-090,zone-254,Space 813 Trubcevsk,Space 332 Valuyki,530,0.202,0.921,0.333
+zone-131,zone-152,Space 213 Vinnytsia,Space 218 Kyiv,469,0.202,1.0,0.232
+zone-211,zone-212,Space 504 Orsk,Space 502 Attyubinsk,432,0.202,0.966,0.213
+zone-127,zone-155,Space 202 Lutsk,Space 201 Lviv,353,0.2,0.729,0.286
+zone-129,zone-130,Space 207 Sepetivka,Space 211 Berdychiv,213,0.2,1.0,0.371
+zone-145,zone-234,Space 225 Lugansk,Space 339 Juravsky,455,0.2,0.979,0.495
+zone-177,zone-178,Box 915 Far East 1,Box 916 Krasnoyarsk,195,0.2,0.767,0.533
+zone-186,zone-187,Box 420 Southeast 6,Box 418 Southeast 1,336,0.2,1.0,0.323
+zone-239,zone-242,Space 311 Maikop,Space 324 Rostov,435,0.2,1.0,0.244
+zone-257,zone-258,Space 602 Akhtubinsk,Space 603 Elton,135,0.2,1.0,0.467
+zone-274,zone-277,Space 619 Uralsk,Space 622 Sorocinsk,494,0.2,1.0,0.276
+zone-061,zone-063,Space 114 Ulena,Space 112 Kaunas,437,0.198,0.747,0.077
+zone-092,zone-105,Space 815 Belgorod,Space 828 Yelets,556,0.198,1.0,0.413
+zone-099,zone-270,Space 822 Balashov,Space 615 Kamyshin,418,0.198,0.895,0.384
+zone-100,zone-270,Space 823 Saratov,Space 615 Kamyshin,397,0.198,0.728,0.432
+zone-139,zone-303,Space 230 Kryvyi Rih,Space 304 Sadove,497,0.198,0.953,0.406
+zone-234,zone-240,Space 339 Juravsky,Space 313 Armavir,438,0.198,1.0,0.264
+zone-257,zone-270,Space 602 Akhtubinsk,Space 615 Kamyshin,337,0.197,1.0,0.333
+zone-086,zone-105,Space 809 Kaluga,Space 828 Yelets,522,0.196,0.964,0.259
+zone-096,zone-252,Space 819 Voronezh,Space 334 Novokhopersky,463,0.196,0.99,0.474
+zone-127,zone-159,Space 202 Lutsk,Space 205 Ternopil,280,0.196,0.863,0.098
+zone-139,zone-147,Space 230 Kryvyi Rih,Space 223 Akhtyrka,522,0.196,0.929,0.312
+zone-250,zone-268,Space 328 Mikhaylova,Space 613 Kaysatskoye,504,0.196,0.944,0.477
+zone-147,zone-149,Space 223 Akhtyrka,Space 220 Shostka,383,0.195,1.0,0.403
+zone-171,zone-174,Box 909 E. Mongolia,Box 912 W. Mongolia,424,0.195,0.805,0.322
+zone-226,zone-239,Space 315 Pyatigorsk,Space 311 Maikop,528,0.195,1.0,0.319
+zone-036,zone-056,Space 703 Yamburg,Space 122 Narva,200,0.194,0.968,0.903
+zone-139,zone-152,Space 230 Kryvyi Rih,Space 218 Kyiv,488,0.194,0.99,0.485
+zone-189,zone-218,Box 413 Southeast 3,Space 412 Gurjev,323,0.194,0.823,0.177
+zone-274,zone-279,Space 619 Uralsk,Space 625 Balakovo,507,0.194,1.0,0.222
+zone-240,zone-243,Space 313 Armavir,Space 338 Taganrog,550,0.193,1.0,0.345
+zone-110,zone-116,Space 833 Vladimir,Space 839 Ivanovo,366,0.192,0.986,0.178
+zone-146,zone-148,Space 224 Kharkiv,Space 222 Sumy,385,0.192,1.0,0.244
+zone-210,zone-212,Space 506 Mednogorsk,Space 502 Attyubinsk,262,0.191,0.936,0.298
+zone-252,zone-253,Space 334 Novokhopersky,Space 331 Liski,325,0.19,1.0,0.254
+zone-079,zone-087,Space 802 Istria,Space 810 Orel,435,0.189,0.822,0.378
+zone-142,zone-162,Space 228 Poltava,Space 234 Mariupol,497,0.189,0.887,0.264
+zone-281,zone-284,Space 626 Kuznetsk,Space 630 Kazan,453,0.189,0.916,0.379
+zone-284,zone-285,Space 630 Kazan,Space 631 Simbirsk,286,0.189,0.981,0.245
+zone-088,zone-089,Space 811 Bryansk,Space 812 Altukhovo,265,0.188,0.979,0.583
+zone-167,zone-168,Box 905 Svobodny,Box 906 W. Manchuria,203,0.188,0.875,0.5
+zone-180,zone-210,Box 918 Novosibirsk,Space 506 Mednogorsk,477,0.188,0.822,0.198
+zone-097,zone-105,Space 820 Talovaya,Space 828 Yelets,419,0.186,1.0,0.279
+zone-097,zone-107,Space 820 Talovaya,Space 830 Chaplygin,310,0.186,0.949,0.237
+zone-130,zone-135,Space 211 Berdychiv,Space 215 Odessa,545,0.186,1.0,0.322
+zone-132,zone-134,Sapce 206 Kmyts. Podilsky,Space 212 Chisinau,245,0.186,1.0,0.116
+zone-280,zone-283,Space 624 Syzran,Space 629 Cheboksary,481,0.186,0.912,0.451
+zone-086,zone-094,Space 809 Kaluga,Space 817 Tula,181,0.185,0.926,0.074
+zone-097,zone-255,Space 820 Talovaya,Space 330 Millerovo,440,0.185,0.978,0.348
+zone-134,zone-157,Space 212 Chisinau,Sapce 204 Stanislav,506,0.185,0.861,0.343
+zone-261,zone-264,Space 606 Karabau,Space 609 Dzhambeyty,290,0.185,1.0,0.37
+zone-189,zone-262,Box 413 Southeast 3,Space 607 Karatobe,420,0.184,0.724,0.069
+zone-217,zone-266,Space 411 Zaburumye,Space 611 Antonovo,530,0.184,0.754,0.316
+zone-260,zone-262,Space 605 Tas,Space 607 Karatobe,531,0.184,1.0,0.36
+zone-205,zone-209,Space 510 Sterlitamak,Space 507 Orenburg,316,0.183,0.867,0.2
+zone-246,zone-255,Space 326 Belaya Kalitva,Space 330 Millerovo,316,0.183,1.0,0.267
+zone-256,zone-258,Space 601 Tsaritsyn,Space 603 Elton,313,0.183,1.0,0.233
+zone-292,zone-294,Space 638 Nolinsk,Space 640 Yoshkar-Ola,488,0.183,0.875,0.327
+zone-102,zone-108,Space 825 Penza,Space 831 Morshansk,560,0.182,0.975,0.116
+zone-121,zone-129,Space 235 Brest,Space 207 Sepetivka,428,0.182,0.852,0.455
+zone-130,zone-131,Space 211 Berdychiv,Space 213 Vinnytsia,163,0.182,1.0,0.364
+zone-180,zone-208,Box 918 Novosibirsk,Space 505 Kartaly,205,0.182,0.727,0.424
+zone-236,zone-301,Space 309 Temryuk,Space 306 Kerch,251,0.182,0.773,0.75
+zone-249,zone-253,Space 333 Migulinskaya,Space 331 Liski,425,0.182,0.966,0.193
+zone-270,zone-271,Space 615 Kamyshin,Space 616 Goly Karamysh,205,0.182,1.0,0.515
+zone-123,zone-150,Space 237 Moyzr,Space 221 Konotop,496,0.181,0.752,0.038
+zone-126,zone-151,Space 240 Barysau,Space 219 Chernigov,538,0.181,0.793,0.069
+zone-142,zone-144,Space 228 Poltava,Space 226 Donetsk,495,0.181,1.0,0.533
+zone-151,zone-153,Space 219 Chernigov,Space 210 Zhytomyr,363,0.181,0.972,0.181
+zone-121,zone-123,Space 235 Brest,Space 237 Moyzr,475,0.18,0.88,0.19
+zone-082,zone-125,Space 805 Velikie Luki,Space 239 Orsha,340,0.179,0.985,0.537
+zone-084,zone-087,Space 807 Smolensk,Space 810 Orel,543,0.179,0.88,0.145
+zone-108,zone-116,Space 831 Morshansk,Space 839 Ivanovo,412,0.179,0.774,0.31
+zone-127,zone-129,Space 202 Lutsk,Space 207 Sepetivka,229,0.179,1.0,0.205
+zone-235,zone-240,Space 310 Yekaterinodar,Space 313 Armavir,341,0.179,1.0,0.149
+zone-291,zone-293,Space 637 Vyatskiye Polyany,Space 639 Yaransk,499,0.179,0.83,0.311
+zone-085,zone-087,Space 808 Vyazma,Space 810 Orel,433,0.178,0.878,0.211
+zone-145,zone-253,Space 225 Lugansk,Space 331 Liski,434,0.178,0.867,0.356
+zone-230,zone-244,Space 320 Divnoye,Space 325 Novocherkassk,525,0.177,1.0,0.407
+zone-248,zone-251,Space 321 Gashun,Space Uryupinsk,458,0.177,1.0,0.438
+zone-265,zone-287,Space 610 Ilek,Space 633 Buguruslan,460,0.177,0.969,0.115
+zone-274,zone-287,Space 619 Uralsk,Space 633 Buguruslan,526,0.177,0.982,0.274
+zone-080,zone-094,Space 803 Rzhev,Space 817 Tula,507,0.176,0.861,0.194
+zone-045,zone-047,Space 726 Vologda,Space 737 Kostroma,326,0.175,0.905,0.524
+zone-076,zone-077,Space 103 Tarnobrzeg,Box 102 Central Poland,234,0.175,0.975,0.5
+zone-097,zone-253,Space 820 Talovaya,Space 331 Liski,325,0.175,1.0,0.667
+zone-118,zone-120,Space 243 Lida,Sapce 242 Baranovichi,235,0.175,0.825,0.125
+zone-246,zone-250,Space 326 Belaya Kalitva,Space 328 Mikhaylova,554,0.175,1.0,0.25
+zone-280,zone-282,Space 624 Syzran,Space 627 Irena,325,0.175,0.841,0.079
+zone-002,zone-036,Space 702 Gatchina,Space 703 Yamburg,167,0.174,0.826,0.435
+zone-081,zone-112,Space 804 Tver,Space 835 Orekhovo Zuyevo,443,0.174,0.837,0.348
+zone-123,zone-125,Space 237 Moyzr,Space 239 Orsha,440,0.174,0.946,0.076
+zone-188,zone-212,Box 415 Southeast 2,Space 502 Attyubinsk,443,0.174,0.772,0.337
+zone-258,zone-272,Space 603 Elton,Space 617 Balanda,416,0.174,0.965,0.302
+zone-128,zone-152,Space 208 Rivne,Space 218 Kyiv,490,0.173,0.942,0.154
+zone-141,zone-151,Space 217 Cherkasy,Space 219 Chernigov,373,0.173,1.0,0.347
+zone-079,zone-081,Space 802 Istria,Space 804 Tver,189,0.172,0.724,0.207
+zone-099,zone-252,Space 822 Balashov,Space 334 Novokhopersky,423,0.172,0.989,0.46
+zone-140,zone-150,Space 229 Kremencuk,Space 221 Konotop,304,0.172,1.0,0.138
+zone-216,zone-217,Space 409 Baskunchak,Space 411 Zaburumye,331,0.172,1.0,0.203
+zone-259,zone-279,Space 604 Dzhanybek,Space 625 Balakovo,540,0.172,1.0,0.276
+zone-109,zone-115,Space 832 Nizhny-Novogorod,Space 838 Sack,401,0.171,0.915,0.11
+zone-135,zone-138,Space 215 Odessa,Space 231 Mykolaiv,215,0.171,1.0,0.229
+zone-257,zone-267,Space 602 Akhtubinsk,Space 612 Dzhanatala,493,0.171,1.0,0.314
+zone-262,zone-277,Space 607 Karatobe,Space 622 Sorocinsk,519,0.171,0.901,0.333
+zone-285,zone-291,Space 631 Simbirsk,Space 637 Vyatskiye Polyany,494,0.171,0.8,0.181
+zone-114,zone-296,Space 837 Sergach,Space 642 N. Novgorod,287,0.17,0.868,0.434
+zone-127,zone-153,Space 202 Lutsk,Space 210 Zhytomyr,449,0.17,1.0,0.394
+zone-182,zone-185,Box 421 Southeast 7,Box 419 Southeast 5,450,0.17,1.0,0.287
+zone-230,zone-232,Space 320 Divnoye,Space 319 Petrovskoye,261,0.17,1.0,0.362
+zone-257,zone-272,Space 602 Akhtubinsk,Space 617 Balanda,498,0.17,1.0,0.358
+zone-145,zone-254,Space 225 Lugansk,Space 332 Valuyki,308,0.169,0.847,0.373
+zone-279,zone-285,Space 625 Balakovo,Space 631 Simbirsk,335,0.169,0.723,0.185
+zone-215,zone-259,Space 408 Astrakhan,Space 604 Dzhanybek,524,0.168,0.796,0.168
+zone-231,zone-239,Space 323 Ekaterinov,Space 311 Maikop,526,0.168,1.0,0.257
+zone-104,zone-112,Space 827 Lipetsk,Space 835 Orekhovo Zuyevo,529,0.167,0.877,0.272
+zone-249,zone-256,Space 333 Migulinskaya,Space 601 Tsaritsyn,433,0.167,1.0,0.189
+zone-087,zone-106,Space 810 Orel,Space 829 Ryazan,436,0.165,0.978,0.231
+zone-114,zone-285,Space 837 Sergach,Space 631 Simbirsk,509,0.165,0.872,0.202
+zone-232,zone-235,Space 319 Petrovskoye,Space 310 Yekaterinodar,484,0.165,1.0,0.165
+zone-273,zone-278,Sapce 618 Yershov,Space 623 Samara,341,0.164,1.0,0.269
+zone-087,zone-105,Space 810 Orel,Space 828 Yelets,394,0.163,0.988,0.388
+zone-123,zone-151,Space 237 Moyzr,Space 219 Chernigov,247,0.163,0.791,0.0
+zone-261,zone-262,Space 606 Karabau,Space 607 Karatobe,272,0.163,1.0,0.184
+zone-286,zone-292,Space 632 Borovka,Space 638 Nolinsk,417,0.163,0.884,0.174
+zone-089,zone-148,Space 812 Altukhovo,Space 222 Sumy,371,0.162,0.797,0.351
+zone-095,zone-105,Space 818 Stary Oskol,Space 828 Yelets,347,0.162,1.0,0.412
+zone-129,zone-154,Space 207 Sepetivka,Space 209 Korosten,347,0.162,0.985,0.221
+zone-147,zone-150,Space 223 Akhtyrka,Space 221 Konotop,368,0.162,1.0,0.311
+zone-165,zone-181,Box 904 E. Manchuria Harbin,Box 416 Southeast 4,517,0.162,0.982,0.153
+zone-217,zone-257,Space 411 Zaburumye,Space 602 Akhtubinsk,543,0.162,0.889,0.077
+zone-098,zone-270,Space 821 Povorino,Space 615 Kamyshin,545,0.161,0.958,0.475
+zone-140,zone-141,Space 229 Kremencuk,Space 217 Cherkasy,199,0.161,1.0,0.548
+zone-232,zone-234,Space 319 Petrovskoye,Space 339 Juravsky,523,0.161,1.0,0.268
+zone-251,zone-258,Space Uryupinsk,Space 603 Elton,547,0.161,0.941,0.331
+zone-264,zone-265,Space 609 Dzhambeyty,Space 610 Ilek,199,0.161,1.0,0.323
+zone-093,zone-112,Space 816 Yeletski,Space 835 Orekhovo Zuyevo,426,0.159,0.943,0.239
+zone-093,zone-110,Space 816 Yeletski,Space 833 Vladimir,554,0.158,0.85,0.142
+zone-115,zone-283,Space 838 Sack,Space 629 Cheboksary,477,0.158,0.733,0.158
+zone-124,zone-125,Space 238 Homel,Space 239 Orsha,301,0.158,0.965,0.228
+zone-130,zone-134,Space 211 Berdychiv,Space 212 Chisinau,378,0.158,1.0,0.316
+zone-131,zone-153,Space 213 Vinnytsia,Space 210 Zhytomyr,302,0.158,1.0,0.246
+zone-072,zone-122,Space 108 Bialystok,Space 236 Slutsk,407,0.157,0.735,0.289
+zone-071,zone-074,Space 110 Suwalki,Space 107 Chelm,384,0.156,1.0,0.416
+zone-104,zone-253,Space 827 Lipetsk,Space 331 Liski,381,0.156,0.909,0.247
+zone-259,zone-269,Space 604 Dzhanybek,Space 614 Pallasovka,330,0.156,1.0,0.203
+zone-248,zone-249,Space 321 Gashun,Space 333 Migulinskaya,305,0.155,1.0,0.207
+zone-250,zone-271,Space 328 Mikhaylova,Space 616 Goly Karamysh,409,0.155,0.869,0.321
+zone-093,zone-096,Space 816 Yeletski,Space 819 Voronezh,335,0.154,1.0,0.185
+zone-238,zone-243,Space 308 Novorossiysk,Space 338 Taganrog,438,0.154,0.912,0.725
+zone-276,zone-286,Space 621 Buzuluk,Space 632 Borovka,362,0.153,0.944,0.056
+zone-140,zone-151,Space 229 Kremencuk,Space 219 Chernigov,493,0.152,1.0,0.371
+zone-136,zone-153,Space 214 Neudorf,Space 210 Zhytomyr,444,0.151,1.0,0.151
+zone-140,zone-143,Space 229 Kremencuk,Space 227 Konstantin-ohrad,367,0.151,1.0,0.205
+zone-218,zone-267,Space 412 Gurjev,Space 612 Dzhanatala,447,0.151,0.742,0.129
+zone-097,zone-103,Space 820 Talovaya,Space 826 Tambov,235,0.15,1.0,0.2
+zone-264,zone-276,Space 609 Dzhambeyty,Space 621 Buzuluk,475,0.15,0.96,0.2
+zone-301,zone-303,Space 306 Kerch,Space 304 Sadove,234,0.15,0.775,0.875
+zone-083,zone-118,Space 806 Nevel,Space 243 Lida,528,0.149,0.886,0.377
+zone-091,zone-094,Space 814 Kursk,Space 817 Tula,369,0.149,1.0,0.23
+zone-257,zone-271,Space 602 Akhtubinsk,Space 616 Goly Karamysh,476,0.149,1.0,0.139
+zone-251,zone-270,Space Uryupinsk,Space 615 Kamyshin,290,0.148,0.944,0.315
+zone-070,zone-076,Space 109 Lomza,Space 103 Tarnobrzeg,455,0.147,1.0,0.074
+zone-139,zone-150,Space 230 Kryvyi Rih,Space 221 Konotop,482,0.147,1.0,0.363
+zone-230,zone-246,Space 320 Divnoye,Space 326 Belaya Kalitva,481,0.147,1.0,0.314
+zone-095,zone-254,Space 818 Stary Oskol,Space 332 Valuyki,240,0.146,1.0,0.439
+zone-101,zone-115,Space 824 Rtishchevo,Space 838 Sack,265,0.146,0.958,0.208
+zone-144,zone-243,Space 226 Donetsk,Space 338 Taganrog,264,0.146,1.0,0.375
+zone-267,zone-279,Space 612 Dzhanatala,Space 625 Balakovo,488,0.146,0.99,0.214
+zone-095,zone-106,Space 818 Stary Oskol,Space 829 Ryazan,540,0.145,1.0,0.316
+zone-132,zone-135,Sapce 206 Kmyts. Podilsky,Space 215 Odessa,513,0.145,0.982,0.182
+zone-137,zone-138,Space 216 Uman,Space 231 Mykolaiv,323,0.145,1.0,0.21
+zone-230,zone-256,Space 320 Divnoye,Space 601 Tsaritsyn,544,0.145,1.0,0.35
+zone-097,zone-251,Space 820 Talovaya,Space Uryupinsk,463,0.144,0.99,0.412
+zone-249,zone-270,Space 333 Migulinskaya,Space 615 Kamyshin,546,0.144,0.975,0.271
+zone-075,zone-077,Space 105 Zamosc,Box 102 Central Poland,495,0.143,1.0,0.505
+zone-095,zone-255,Space 818 Stary Oskol,Space 330 Millerovo,493,0.143,0.99,0.438
+zone-210,zone-214,Space 506 Mednogorsk,Space 503 Svethyj,240,0.143,0.905,0.167
+zone-223,zone-241,Space 404 Batum,Space 314 Stavropol,521,0.143,0.83,0.304
+zone-222,zone-240,Space 405 Kutaisi,Space 313 Armavir,554,0.142,1.0,0.3
+zone-225,zone-230,Space 337 Teberda,Space 320 Divnoye,554,0.142,1.0,0.208
+zone-086,zone-106,Space 809 Kaluga,Space 829 Ryazan,445,0.14,0.882,0.183
+zone-093,zone-104,Space 816 Yeletski,Space 827 Lipetsk,447,0.14,1.0,0.376
+zone-115,zone-272,Space 838 Sack,Space 617 Balanda,557,0.14,0.901,0.256
+zone-233,zone-243,Space 312 Kavkazskaya,Space 338 Taganrog,418,0.14,1.0,0.419
+zone-276,zone-297,Space 621 Buzuluk,Space 643 Oktyabrskiy,445,0.14,0.839,0.151
+zone-091,zone-147,Space 814 Kursk,Space 223 Akhtyrka,477,0.139,0.832,0.139
+zone-093,zone-254,Space 816 Yeletski,Space 332 Valuyki,534,0.139,0.983,0.322
+zone-103,zone-252,Space 826 Tambov,Space 334 Novokhopersky,392,0.139,0.899,0.241
+zone-080,zone-086,Space 803 Rzhev,Space 809 Kaluga,333,0.138,0.954,0.138
+zone-084,zone-089,Space 807 Smolensk,Space 812 Altukhovo,306,0.138,0.897,0.172
+zone-181,zone-185,Box 416 Southeast 4,Box 419 Southeast 5,454,0.137,0.968,0.221
+zone-079,zone-082,Space 802 Istria,Space 805 Velikie Luki,548,0.136,0.814,0.136
+zone-094,zone-095,Space 817 Tula,Space 818 Stary Oskol,486,0.136,1.0,0.398
+zone-201,zone-207,Space 512 Satka,Space 509 Troitsk,425,0.136,0.795,0.489
+zone-228,zone-240,Space 317 Svyatoi Krest,Space 313 Armavir,547,0.136,1.0,0.22
+zone-250,zone-251,Space 328 Mikhaylova,Space Uryupinsk,161,0.136,1.0,0.409
+zone-283,zone-293,Space 629 Cheboksary,Space 639 Yaransk,339,0.136,0.773,0.288
+zone-168,zone-171,Box 906 W. Manchuria,Box 909 E. Mongolia,369,0.135,0.73,0.176
+zone-265,zone-276,Space 610 Ilek,Space 621 Buzuluk,371,0.135,0.905,0.176
+zone-089,zone-123,Space 812 Altukhovo,Space 237 Moyzr,522,0.134,0.777,0.134
+zone-124,zone-126,Space 238 Homel,Space 240 Barysau,342,0.134,0.91,0.06
+zone-232,zone-239,Space 319 Petrovskoye,Space 311 Maikop,342,0.134,1.0,0.358
+zone-268,zone-273,Space 613 Kaysatskoye,Sapce 618 Yershov,402,0.134,1.0,0.256
+zone-127,zone-157,Space 202 Lutsk,Sapce 204 Stanislav,494,0.133,1.0,0.181
+zone-131,zone-133,Space 213 Vinnytsia,Box 246 E. Romania,465,0.133,1.0,0.194
+zone-185,zone-187,Box 419 Southeast 5,Box 418 Southeast 1,433,0.133,0.956,0.144
+zone-185,zone-188,Box 419 Southeast 5,Box 415 Southeast 2,526,0.133,0.991,0.168
+zone-273,zone-281,Sapce 618 Yershov,Space 626 Kuznetsk,467,0.133,0.878,0.214
+zone-280,zone-285,Space 624 Syzran,Space 631 Simbirsk,196,0.133,1.0,0.433
+zone-080,zone-081,Space 803 Rzhev,Space 804 Tver,284,0.132,0.83,0.17
+zone-110,zone-113,Space 833 Vladimir,Space 836 Yaroslav,288,0.132,0.962,0.208
+zone-144,zone-145,Space 226 Donetsk,Space 225 Lugansk,225,0.132,1.0,0.237
+zone-145,zone-243,Space 225 Lugansk,Space 338 Taganrog,378,0.132,1.0,0.447
+zone-260,zone-266,Space 605 Tas,Space 611 Antonovo,227,0.132,0.974,0.5
+zone-261,zone-274,Space 606 Karabau,Space 619 Uralsk,378,0.132,0.987,0.263
+zone-275,zone-277,Space 620 Nikolaevsk,Space 622 Sorocinsk,439,0.132,0.934,0.231
+zone-089,zone-090,Space 812 Altukhovo,Space 813 Trubcevsk,319,0.131,0.984,0.393
+zone-090,zone-142,Space 813 Trubcevsk,Space 228 Poltava,503,0.131,0.925,0.346
+zone-095,zone-147,Space 818 Stary Oskol,Space 223 Akhtyrka,501,0.131,1.0,0.346
+zone-101,zone-103,Space 824 Rtishchevo,Space 826 Tambov,472,0.131,0.99,0.162
+zone-080,zone-088,Space 803 Rzhev,Space 811 Bryansk,476,0.13,0.83,0.3
+zone-088,zone-149,Space 811 Bryansk,Space 220 Shostka,440,0.13,0.772,0.217
+zone-096,zone-103,Space 819 Voronezh,Space 826 Tambov,507,0.13,0.954,0.148
+zone-099,zone-114,Space 822 Balashov,Space 837 Sergach,476,0.13,0.98,0.25
+zone-138,zone-303,Space 231 Mykolaiv,Space 304 Sadove,506,0.13,0.963,0.361
+zone-213,zone-262,Space 501 Emba,Space 607 Karatobe,473,0.13,0.91,0.17
+zone-244,zone-246,Space 325 Novocherkassk,Space 326 Belaya Kalitva,167,0.13,1.0,0.174
+zone-119,zone-123,Space 241 Minsk,Space 237 Moyzr,353,0.129,0.914,0.143
+zone-165,zone-166,Box 904 E. Manchuria Harbin,Box 903 Khabarovsk,198,0.129,0.839,0.387
+zone-200,zone-203,Space 513 Chelyabinsk,Space 519 Tastuba,356,0.129,0.971,0.1
+zone-233,zone-234,Space 312 Kavkazskaya,Space 339 Juravsky,323,0.129,1.0,0.242
+zone-283,zone-292,Space 629 Cheboksary,Space 638 Nolinsk,477,0.129,0.822,0.188
+zone-104,zone-255,Space 827 Lipetsk,Space 330 Millerovo,541,0.128,0.957,0.274
+zone-225,zone-240,Space 337 Teberda,Space 313 Armavir,296,0.127,1.0,0.164
+zone-269,zone-272,Space 614 Pallasovka,Space 617 Balanda,356,0.127,1.0,0.563
+zone-115,zone-116,Space 838 Sack,Space 839 Ivanovo,550,0.126,0.748,0.101
+zone-121,zone-122,Space 235 Brest,Space 236 Slutsk,234,0.125,0.8,0.225
+zone-140,zone-147,Space 229 Kremencuk,Space 223 Akhtyrka,364,0.125,1.0,0.278
+zone-142,zone-143,Space 228 Poltava,Space 227 Konstantin-ohrad,233,0.125,1.0,0.375
+zone-261,zone-263,Space 606 Karabau,Space 608 Lebedevka,489,0.125,0.99,0.298
+zone-297,zone-298,Space 643 Oktyabrskiy,Space 644 Birsk,201,0.125,0.781,0.219
+zone-039,zone-041,Space 706 Ostrov,Space 710 Chudovo,527,0.124,0.752,0.345
+zone-093,zone-107,Space 816 Yeletski,Space 830 Chaplygin,558,0.124,1.0,0.281
+zone-099,zone-269,Space 822 Balashov,Space 614 Pallasovka,557,0.124,0.81,0.306
+zone-101,zone-251,Space 824 Rtishchevo,Space Uryupinsk,400,0.123,0.914,0.198
+zone-132,zone-136,Sapce 206 Kmyts. Podilsky,Space 214 Neudorf,404,0.122,1.0,0.061
+zone-093,zone-105,Space 816 Yeletski,Space 828 Yelets,205,0.121,1.0,0.333
+zone-264,zone-266,Space 609 Dzhambeyty,Space 611 Antonovo,306,0.121,1.0,0.241
+zone-092,zone-093,Space 815 Belgorod,Space 816 Yeletski,474,0.12,1.0,0.15
+zone-124,zone-150,Space 238 Homel,Space 221 Konotop,407,0.12,0.747,0.145
+zone-189,zone-264,Box 413 Southeast 3,Space 609 Dzhambeyty,541,0.12,0.821,0.137
+zone-221,zone-226,Space 406 Tiflis,Space 315 Pyatigorsk,477,0.119,0.96,0.347
+zone-248,zone-250,Space 321 Gashun,Space 328 Mikhaylova,309,0.119,1.0,0.186
+zone-260,zone-268,Space 605 Tas,Space 613 Kaysatskoye,546,0.119,1.0,0.254
+zone-237,zone-238,Sapce 307 Taman,Space 308 Novorossiysk,144,0.118,1.0,0.941
+zone-092,zone-255,Space 815 Belgorod,Space 330 Millerovo,554,0.117,0.933,0.367
+zone-142,zone-151,Space 228 Poltava,Space 219 Chernigov,553,0.117,1.0,0.092
+zone-097,zone-106,Space 820 Talovaya,Space 829 Ryazan,557,0.116,0.967,0.19
+zone-115,zone-296,Space 838 Sack,Space 642 N. Novgorod,351,0.116,0.841,0.246
+zone-137,zone-150,Space 216 Uman,Space 221 Konotop,523,0.116,1.0,0.25
+zone-138,zone-305,Space 231 Mykolaiv,Space 302 Simferopol,455,0.116,0.737,0.147
+zone-127,zone-154,Space 202 Lutsk,Space 209 Korosten,420,0.115,1.0,0.471
+zone-212,zone-213,Space 502 Attyubinsk,Space 501 Emba,177,0.115,1.0,0.231
+zone-099,zone-103,Space 822 Balashov,Space 826 Tambov,353,0.114,1.0,0.186
+zone-128,zone-151,Space 208 Rivne,Space 219 Chernigov,529,0.114,0.886,0.289
+zone-134,zone-138,Space 212 Chisinau,Space 231 Mykolaiv,427,0.114,1.0,0.261
+zone-089,zone-091,Space 812 Altukhovo,Space 814 Kursk,464,0.113,0.979,0.196
+zone-135,zone-139,Space 215 Odessa,Space 230 Kryvyi Rih,498,0.113,1.0,0.226
+zone-230,zone-241,Space 320 Divnoye,Space 314 Stavropol,320,0.113,1.0,0.242
+zone-079,zone-088,Space 802 Istria,Space 811 Bryansk,433,0.111,0.844,0.189
+zone-088,zone-124,Space 811 Bryansk,Space 238 Homel,507,0.111,0.806,0.37
+zone-131,zone-141,Space 213 Vinnytsia,Space 217 Cherkasy,506,0.111,1.0,0.315
+zone-228,zone-231,Space 317 Svyatoi Krest,Space 323 Ekaterinov,469,0.111,1.0,0.192
+zone-104,zone-106,Space 827 Lipetsk,Space 829 Ryazan,367,0.11,0.973,0.123
+zone-216,zone-267,Space 409 Baskunchak,Space 612 Dzhanatala,437,0.11,0.725,0.132
+zone-263,zone-277,Space 608 Lebedevka,Space 622 Sorocinsk,472,0.11,0.82,0.12
+zone-276,zone-291,Space 621 Buzuluk,Space 637 Vyatskiye Polyany,510,0.11,0.872,0.174
+zone-117,zone-126,Space 244 Polatsk,Space 240 Barysau,293,0.109,0.8,0.127
+zone-264,zone-274,Space 609 Dzhambeyty,Space 619 Uralsk,257,0.109,1.0,0.457
+zone-129,zone-137,Space 207 Sepetivka,Space 216 Uman,481,0.108,1.0,0.324
+zone-189,zone-266,Box 413 Southeast 3,Space 611 Antonovo,517,0.108,0.811,0.117
+zone-091,zone-105,Space 814 Kursk,Space 828 Yelets,412,0.107,1.0,0.179
+zone-075,zone-076,Space 105 Zamosc,Space 103 Tarnobrzeg,262,0.106,0.979,0.511
+zone-107,zone-115,Space 830 Chaplygin,Space 838 Sack,527,0.106,0.929,0.381
+zone-260,zone-264,Space 605 Tas,Space 609 Dzhambeyty,490,0.106,1.0,0.135
+zone-214,zone-263,Space 503 Svethyj,Space 608 Lebedevka,496,0.105,0.952,0.143
+zone-303,zone-306,Space 304 Sadove,Space 303 Dzankoy,150,0.105,0.842,0.263
+zone-087,zone-096,Space 810 Orel,Space 819 Voronezh,496,0.104,0.991,0.179
+zone-094,zone-105,Space 817 Tula,Space 828 Yelets,341,0.104,1.0,0.194
+zone-259,zone-270,Space 604 Dzhanybek,Space 615 Kamyshin,380,0.104,0.961,0.117
+zone-087,zone-093,Space 810 Orel,Space 816 Yeletski,188,0.103,0.966,0.31
+zone-136,zone-139,Space 214 Neudorf,Space 230 Kryvyi Rih,462,0.103,1.0,0.062
+zone-251,zone-268,Space Uryupinsk,Space 613 Kaysatskoye,541,0.103,0.932,0.274
+zone-095,zone-148,Space 818 Stary Oskol,Space 222 Sumy,510,0.101,0.844,0.073
+zone-142,zone-152,Space 228 Poltava,Space 218 Kyiv,511,0.101,1.0,0.147
+zone-102,zone-115,Space 825 Penza,Space 838 Sack,316,0.1,0.95,0.183
+zone-274,zone-278,Space 619 Uralsk,Space 623 Samara,393,0.1,0.988,0.125
+zone-098,zone-253,Space 821 Povorino,Space 331 Liski,518,0.099,0.982,0.315
+zone-212,zone-264,Space 502 Attyubinsk,Space 609 Dzhambeyty,558,0.099,0.926,0.223
+zone-225,zone-232,Space 337 Teberda,Space 319 Petrovskoye,397,0.099,1.0,0.272
+zone-259,zone-266,Space 604 Dzhanybek,Space 611 Antonovo,519,0.099,1.0,0.342
+zone-237,zone-302,Sapce 307 Taman,Space 305 Feodosya,236,0.098,0.805,0.805
+zone-101,zone-250,Space 824 Rtishchevo,Space 328 Mikhaylova,529,0.096,0.921,0.263
+zone-131,zone-135,Space 213 Vinnytsia,Space 215 Odessa,407,0.096,1.0,0.108
+zone-149,zone-152,Space 220 Shostka,Space 218 Kyiv,451,0.096,1.0,0.213
+zone-213,zone-263,Space 501 Emba,Space 608 Lebedevka,280,0.096,0.885,0.231
+zone-104,zone-105,Space 827 Lipetsk,Space 828 Yelets,243,0.095,1.0,0.167
+zone-114,zone-115,Space 837 Sergach,Space 838 Sack,158,0.095,1.0,0.095
+zone-273,zone-279,Sapce 618 Yershov,Space 625 Balakovo,241,0.095,1.0,0.262
+zone-282,zone-286,Space 627 Irena,Space 632 Borovka,455,0.095,0.737,0.063
+zone-074,zone-127,Space 107 Chelm,Space 202 Lutsk,201,0.094,1.0,0.469
+zone-212,zone-214,Space 502 Attyubinsk,Space 503 Svethyj,287,0.094,1.0,0.151
+zone-092,zone-147,Space 815 Belgorod,Space 223 Akhtyrka,292,0.093,1.0,0.167
+zone-104,zone-110,Space 827 Lipetsk,Space 833 Vladimir,509,0.092,0.862,0.275
+zone-138,zone-161,Space 231 Mykolaiv,Space 233 Huliai Pole,552,0.092,0.8,0.008
+zone-247,zone-255,Space 322 Velikokniazh,Space 330 Millerovo,467,0.092,1.0,0.286
+zone-230,zone-240,Space 320 Divnoye,Space 313 Armavir,425,0.091,1.0,0.352
+zone-259,zone-273,Space 604 Dzhanybek,Sapce 618 Yershov,469,0.091,1.0,0.152
+zone-279,zone-280,Space 625 Balakovo,Space 624 Syzran,162,0.091,0.955,0.318
+zone-274,zone-276,Space 619 Uralsk,Space 621 Buzuluk,386,0.09,1.0,0.205
+zone-137,zone-141,Space 216 Uman,Space 217 Cherkasy,253,0.089,1.0,0.333
+zone-140,zone-306,Space 229 Kremencuk,Space 303 Dzankoy,524,0.088,0.867,0.15
+zone-148,zone-151,Space 222 Sumy,Space 219 Chernigov,490,0.087,1.0,0.183
+zone-229,zone-247,Space 318 Togovaya,Space 322 Velikokniazh,487,0.087,1.0,0.35
+zone-103,zone-107,Space 826 Tambov,Space 830 Chaplygin,215,0.086,0.886,0.257
+zone-226,zone-230,Space 315 Pyatigorsk,Space 320 Divnoye,353,0.086,1.0,0.214
+zone-265,zone-274,Space 610 Ilek,Space 619 Uralsk,356,0.086,1.0,0.143
+zone-225,zone-228,Space 337 Teberda,Space 317 Svyatoi Krest,552,0.084,1.0,0.118
+zone-274,zone-280,Space 619 Uralsk,Space 624 Syzran,503,0.084,1.0,0.168
+zone-097,zone-099,Space 820 Talovaya,Space 822 Balashov,460,0.083,1.0,0.333
+zone-098,zone-099,Space 821 Povorino,Space 822 Balashov,220,0.083,1.0,0.639
+zone-090,zone-095,Space 813 Trubcevsk,Space 818 Stary Oskol,367,0.082,1.0,0.164
+zone-234,zone-238,Space 339 Juravsky,Space 308 Novorossiysk,365,0.082,0.986,0.274
+zone-144,zone-160,Space 226 Donetsk,Space 232 Yekaterinoslav,371,0.081,0.73,0.014
+zone-221,zone-224,Space 406 Tiflis,Space 336 Petrovsk,517,0.081,0.964,0.405
+zone-280,zone-284,Space 624 Syzran,Space 630 Kazan,472,0.081,0.778,0.222
+zone-174,zone-187,Box 912 W. Mongolia,Box 418 Southeast 1,525,0.08,0.867,0.15
+zone-239,zone-240,Space 311 Maikop,Space 313 Armavir,174,0.08,1.0,0.24
+zone-260,zone-274,Space 605 Tas,Space 619 Uralsk,427,0.08,1.0,0.375
+zone-263,zone-265,Space 608 Lebedevka,Space 610 Ilek,325,0.079,1.0,0.143
+zone-063,zone-065,Space 112 Kaunas,Space 116 Memel,381,0.078,0.935,0.104
+zone-129,zone-134,Space 207 Sepetivka,Space 212 Chisinau,485,0.078,1.0,0.146
+zone-215,zone-229,Space 408 Astrakhan,Space 318 Togovaya,482,0.078,1.0,0.088
+zone-251,zone-272,Space Uryupinsk,Space 617 Balanda,231,0.077,0.974,0.359
+zone-291,zone-299,Space 637 Vyatskiye Polyany,Space 645 Valeriia,281,0.077,0.769,0.481
+zone-188,zone-265,Box 415 Southeast 2,Space 610 Ilek,548,0.076,0.788,0.059
+zone-068,zone-070,Space 111 Mlawa,Space 109 Lomza,455,0.074,0.968,0.042
+zone-151,zone-154,Space 219 Chernigov,Space 209 Korosten,295,0.073,0.909,0.291
+zone-225,zone-226,Space 337 Teberda,Space 315 Pyatigorsk,293,0.073,1.0,0.218
+zone-216,zone-218,Space 409 Baskunchak,Space 412 Gurjev,518,0.072,1.0,0.126
+zone-099,zone-101,Space 822 Balashov,Space 824 Rtishchevo,184,0.071,1.0,0.214
+zone-099,zone-251,Space 822 Balashov,Space Uryupinsk,248,0.07,1.0,0.302
+zone-294,zone-295,Space 640 Yoshkar-Ola,Space 641 Barta Ut,356,0.07,0.817,0.07
+zone-139,zone-140,Space 230 Kryvyi Rih,Space 229 Kremencuk,189,0.069,1.0,0.448
+zone-147,zone-148,Space 223 Akhtyrka,Space 222 Sumy,189,0.069,1.0,0.276
+zone-047,zone-048,Space 737 Kostroma,Space 738 Kineshma,255,0.067,0.911,0.4
+zone-137,zone-140,Space 216 Uman,Space 229 Kremencuk,429,0.067,1.0,0.292
+zone-167,zone-170,Box 905 Svobodny,Box 907 Far East 3,374,0.067,0.747,0.187
+zone-227,zone-228,Space 316 Kizlyar,Space 317 Svyatoi Krest,382,0.065,1.0,0.065
+zone-277,zone-287,Space 622 Sorocinsk,Space 633 Buguruslan,322,0.065,0.919,0.129
+zone-282,zone-285,Space 627 Irena,Space 631 Simbirsk,204,0.062,0.969,0.219
+zone-286,zone-287,Space 632 Borovka,Space 633 Buguruslan,331,0.062,1.0,0.188
+zone-217,zone-258,Space 411 Zaburumye,Space 603 Elton,533,0.061,0.757,0.009
+zone-070,zone-074,Space 109 Lomza,Space 107 Chelm,409,0.06,0.94,0.083
+zone-090,zone-147,Space 813 Trubcevsk,Space 223 Akhtyrka,340,0.06,0.791,0.194
+zone-176,zone-214,Box 914 Tayshet,Space 503 Svethyj,474,0.06,0.76,0.12
+zone-092,zone-253,Space 815 Belgorod,Space 331 Liski,479,0.059,0.931,0.248
+zone-267,zone-275,Space 612 Dzhanatala,Space 620 Nikolaevsk,557,0.058,1.0,0.074
+zone-128,zone-153,Space 208 Rivne,Space 210 Zhytomyr,285,0.057,1.0,0.094
+zone-142,zone-149,Space 228 Poltava,Space 220 Shostka,424,0.057,1.0,0.205
+zone-106,zone-107,Space 829 Ryazan,Space 830 Chaplygin,364,0.056,0.917,0.361
+zone-134,zone-153,Space 212 Chisinau,Space 210 Zhytomyr,513,0.055,1.0,0.191
+zone-301,zone-302,Space 306 Kerch,Space 305 Feodosya,148,0.053,0.947,0.842
+zone-114,zone-282,Space 837 Sergach,Space 627 Irena,306,0.052,0.966,0.224
+zone-223,zone-239,Space 404 Batum,Space 311 Maikop,546,0.051,0.856,0.364
+zone-089,zone-126,Space 812 Altukhovo,Space 240 Barysau,550,0.05,0.866,0.05
+zone-122,zone-153,Space 236 Slutsk,Space 210 Zhytomyr,474,0.05,0.8,0.09
+zone-131,zone-159,Space 213 Vinnytsia,Space 205 Ternopil,393,0.05,0.762,0.087
+zone-129,zone-132,Space 207 Sepetivka,Sapce 206 Kmyts. Podilsky,318,0.049,0.967,0.066
+zone-216,zone-229,Space 409 Baskunchak,Space 318 Togovaya,403,0.049,0.89,0.122
+zone-225,zone-241,Space 337 Teberda,Space 314 Stavropol,238,0.049,1.0,0.049
+zone-267,zone-271,Space 612 Dzhanatala,Space 616 Goly Karamysh,483,0.049,1.0,0.088
+zone-220,zone-224,Space 402 Ganca,Space 336 Petrovsk,411,0.048,0.964,0.226
+zone-070,zone-072,Space 109 Lomza,Space 108 Bialystok,332,0.047,0.906,0.047
+zone-141,zone-148,Space 217 Cherkasy,Space 222 Sumy,512,0.046,1.0,0.009
+zone-117,zone-118,Space 244 Polatsk,Space 243 Lida,250,0.045,1.0,0.591
+zone-222,zone-241,Space 405 Kutaisi,Space 314 Stavropol,429,0.045,0.955,0.337
+zone-139,zone-305,Space 230 Kryvyi Rih,Space 302 Simferopol,532,0.044,0.93,0.175
+zone-074,zone-075,Space 107 Chelm,Space 105 Zamosc,259,0.043,0.978,0.326
+zone-086,zone-087,Space 809 Kaluga,Space 810 Orel,259,0.043,0.978,0.5
+zone-091,zone-106,Space 814 Kursk,Space 829 Ryazan,538,0.043,1.0,0.198
+zone-138,zone-140,Space 231 Mykolaiv,Space 229 Kremencuk,452,0.043,1.0,0.266
+zone-148,zone-150,Space 222 Sumy,Space 221 Konotop,262,0.043,1.0,0.191
+zone-250,zone-258,Space 328 Mikhaylova,Space 603 Elton,445,0.043,0.892,0.183
+zone-105,zone-107,Space 828 Yelets,Space 830 Chaplygin,362,0.042,1.0,0.222
+zone-138,zone-306,Space 231 Mykolaiv,Space 303 Dzankoy,366,0.041,1.0,0.233
+zone-228,zone-247,Space 317 Svyatoi Krest,Space 322 Velikokniazh,560,0.041,0.992,0.149
+zone-268,zone-270,Space 613 Kaysatskoye,Space 615 Kamyshin,270,0.041,1.0,0.306
+zone-072,zone-075,Space 108 Bialystok,Space 105 Zamosc,486,0.039,1.0,0.282
+zone-132,zone-157,Sapce 206 Kmyts. Podilsky,Sapce 204 Stanislav,278,0.039,1.0,0.098
+zone-093,zone-106,Space 816 Yeletski,Space 829 Ryazan,286,0.038,0.981,0.057
+zone-195,zone-199,Space 525 Tyumen,Space 518 Kurgan,287,0.038,0.774,0.453
+zone-245,zone-252,Space 329 Kamensk Shakhtinsky,Space 334 Novokhopersky,491,0.038,1.0,0.106
+zone-099,zone-250,Space 822 Balashov,Space 328 Mikhaylova,400,0.037,1.0,0.173
+zone-230,zone-248,Space 320 Divnoye,Space 321 Gashun,395,0.037,1.0,0.275
+zone-140,zone-148,Space 229 Kremencuk,Space 222 Sumy,414,0.035,1.0,0.118
+zone-102,zone-114,Space 825 Penza,Space 837 Sergach,307,0.034,0.931,0.138
+zone-090,zone-150,Space 813 Trubcevsk,Space 221 Konotop,443,0.033,0.957,0.402
+zone-244,zone-247,Space 325 Novocherkassk,Space 322 Velikokniazh,328,0.032,1.0,0.27
+zone-080,zone-085,Space 803 Rzhev,Space 808 Vyazma,207,0.03,0.727,0.061
+zone-134,zone-136,Space 212 Chisinau,Space 214 Neudorf,204,0.03,1.0,0.182
+zone-212,zone-265,Space 502 Attyubinsk,Space 610 Ilek,473,0.03,0.85,0.09
+zone-263,zone-264,Space 608 Lebedevka,Space 609 Dzhambeyty,338,0.03,1.0,0.03
+zone-266,zone-273,Space 611 Antonovo,Sapce 618 Yershov,338,0.03,0.985,0.0
+zone-267,zone-269,Space 612 Dzhanatala,Space 614 Pallasovka,343,0.03,1.0,0.119
+zone-098,zone-103,Space 821 Povorino,Space 826 Tambov,212,0.029,1.0,0.118
+zone-101,zone-114,Space 824 Rtishchevo,Space 837 Sergach,353,0.029,0.929,0.029
+zone-133,zone-135,Box 246 E. Romania,Space 215 Odessa,488,0.029,0.932,0.068
+zone-230,zone-247,Space 320 Divnoye,Space 322 Velikokniazh,346,0.029,1.0,0.368
+zone-259,zone-267,Space 604 Dzhanybek,Space 612 Dzhanatala,211,0.029,1.0,0.088
+zone-262,zone-263,Space 607 Karatobe,Space 608 Lebedevka,218,0.028,1.0,0.056
+zone-141,zone-147,Space 217 Cherkasy,Space 223 Akhtyrka,524,0.027,1.0,0.08
+zone-226,zone-231,Space 315 Pyatigorsk,Space 323 Ekaterinov,521,0.027,1.0,0.054
+zone-229,zone-230,Space 318 Togovaya,Space 320 Divnoye,364,0.027,1.0,0.082
+zone-264,zone-275,Space 609 Dzhambeyty,Space 620 Nikolaevsk,382,0.026,1.0,0.156
+zone-266,zone-275,Space 611 Antonovo,Space 620 Nikolaevsk,382,0.026,0.987,0.065
+zone-275,zone-280,Space 620 Nikolaevsk,Space 624 Syzran,381,0.026,0.974,0.065
+zone-081,zone-113,Space 804 Tver,Space 836 Yaroslav,394,0.025,0.863,0.15
+zone-137,zone-139,Space 216 Uman,Space 230 Kryvyi Rih,389,0.025,1.0,0.063
+zone-080,zone-084,Space 803 Rzhev,Space 807 Smolensk,415,0.024,0.882,0.012
+zone-115,zone-282,Space 838 Sack,Space 627 Irena,412,0.024,0.965,0.047
+zone-253,zone-254,Space 331 Liski,Space 332 Valuyki,237,0.024,1.0,0.244
+zone-228,zone-232,Space 317 Svyatoi Krest,Space 319 Petrovskoye,424,0.023,1.0,0.034
+zone-260,zone-267,Space 605 Tas,Space 612 Dzhanatala,251,0.023,1.0,0.068
+zone-262,zone-266,Space 607 Karatobe,Space 611 Antonovo,417,0.023,1.0,0.047
+zone-150,zone-151,Space 221 Konotop,Space 219 Chernigov,256,0.022,1.0,0.044
+zone-236,zone-243,Space 309 Temryuk,Space 338 Taganrog,265,0.021,0.75,0.792
+zone-260,zone-261,Space 605 Tas,Space 606 Karabau,265,0.021,1.0,0.188
+zone-130,zone-137,Space 211 Berdychiv,Space 216 Uman,269,0.02,1.0,0.224
+zone-134,zone-135,Space 212 Chisinau,Space 215 Odessa,270,0.02,0.959,0.02
+zone-226,zone-228,Space 315 Pyatigorsk,Space 317 Svyatoi Krest,269,0.02,1.0,0.388
+zone-260,zone-273,Space 605 Tas,Sapce 618 Yershov,480,0.02,0.98,0.129
+zone-265,zone-266,Space 610 Ilek,Space 611 Antonovo,480,0.02,1.0,0.228
+zone-064,zone-065,Space 115 Siauliai,Space 116 Memel,282,0.019,1.0,0.288
+zone-138,zone-139,Space 231 Mykolaiv,Space 230 Kryvyi Rih,286,0.019,1.0,0.075
+zone-142,zone-148,Space 228 Poltava,Space 222 Sumy,300,0.018,1.0,0.339
+zone-267,zone-268,Space 612 Dzhanatala,Space 613 Kaysatskoye,297,0.018,1.0,0.036
+zone-229,zone-231,Space 318 Togovaya,Space 323 Ekaterinov,536,0.017,1.0,0.052
+zone-249,zone-250,Space 333 Migulinskaya,Space 328 Mikhaylova,313,0.017,1.0,0.033
+zone-266,zone-269,Space 611 Antonovo,Space 614 Pallasovka,547,0.017,1.0,0.017
+zone-208,zone-210,Space 505 Kartaly,Space 506 Mednogorsk,321,0.016,0.774,0.258
+zone-228,zone-229,Space 317 Svyatoi Krest,Space 318 Togovaya,337,0.015,1.0,0.167
+zone-048,zone-296,Space 738 Kineshma,Space 642 N. Novgorod,349,0.014,1.0,0.507
+zone-130,zone-136,Space 211 Berdychiv,Space 214 Neudorf,355,0.014,1.0,0.1
+zone-226,zone-232,Space 315 Pyatigorsk,Space 319 Petrovskoye,356,0.014,1.0,0.0
+zone-108,zone-114,Space 831 Morshansk,Space 837 Sergach,383,0.013,0.896,0.026
+zone-259,zone-260,Space 604 Dzhanybek,Space 605 Tas,421,0.011,1.0,0.08
+zone-122,zone-124,Space 236 Slutsk,Space 238 Homel,498,0.009,0.991,0.113
+zone-228,zone-248,Space 317 Svyatoi Krest,Space 321 Gashun,549,0.008,0.975,0.118
+zone-090,zone-092,Space 813 Trubcevsk,Space 815 Belgorod,282,0.0,1.0,0.0
+zone-091,zone-093,Space 814 Kursk,Space 816 Yeletski,252,0.0,1.0,0.205
+zone-093,zone-095,Space 816 Yeletski,Space 818 Stary Oskol,305,0.0,1.0,0.293
+zone-094,zone-106,Space 817 Tula,Space 829 Ryazan,286,0.0,1.0,0.189
+zone-097,zone-098,Space 820 Talovaya,Space 821 Povorino,241,0.0,1.0,0.0
+zone-097,zone-104,Space 820 Talovaya,Space 827 Lipetsk,190,0.0,1.0,0.0
+zone-098,zone-104,Space 821 Povorino,Space 827 Lipetsk,401,0.0,0.915,0.0
+zone-107,zone-108,Space 830 Chaplygin,Space 831 Morshansk,273,0.0,0.82,0.28
+zone-108,zone-109,Space 831 Morshansk,Space 832 Nizhny-Novogorod,209,0.0,0.735,0.294
+zone-114,zone-281,Space 837 Sergach,Space 626 Kuznetsk,405,0.0,0.855,0.108
+zone-115,zone-281,Space 838 Sack,Space 626 Kuznetsk,466,0.0,0.724,0.102
+zone-123,zone-124,Space 237 Moyzr,Space 238 Homel,265,0.0,1.0,0.229
+zone-128,zone-154,Space 208 Rivne,Space 209 Korosten,235,0.0,1.0,0.35
+zone-131,zone-134,Space 213 Vinnytsia,Space 212 Chisinau,214,0.0,1.0,0.143
+zone-131,zone-136,Space 213 Vinnytsia,Space 214 Neudorf,234,0.0,1.0,0.125
+zone-131,zone-137,Space 213 Vinnytsia,Space 216 Uman,259,0.0,1.0,0.087
+zone-134,zone-137,Space 212 Chisinau,Space 216 Uman,374,0.0,1.0,0.053
+zone-138,zone-141,Space 231 Mykolaiv,Space 217 Cherkasy,404,0.0,1.0,0.133
+zone-139,zone-141,Space 230 Kryvyi Rih,Space 217 Cherkasy,264,0.0,1.0,0.271
+zone-139,zone-142,Space 230 Kryvyi Rih,Space 228 Poltava,321,0.0,0.871,0.0
+zone-140,zone-142,Space 229 Kremencuk,Space 228 Poltava,167,0.0,1.0,0.087
+zone-141,zone-150,Space 217 Cherkasy,Space 221 Konotop,297,0.0,1.0,0.321
+zone-149,zone-151,Space 220 Shostka,Space 219 Chernigov,328,0.0,1.0,0.286
+zone-153,zone-154,Space 210 Zhytomyr,Space 209 Korosten,171,0.0,1.0,0.292
+zone-217,zone-218,Space 411 Zaburumye,Space 412 Gurjev,193,0.0,1.0,0.033
+zone-225,zone-239,Space 337 Teberda,Space 311 Maikop,333,0.0,1.0,0.354
+zone-226,zone-227,Space 315 Pyatigorsk,Space 316 Kizlyar,527,0.0,1.0,0.265
+zone-227,zone-229,Space 316 Kizlyar,Space 318 Togovaya,493,0.0,1.0,0.19
+zone-228,zone-230,Space 317 Svyatoi Krest,Space 320 Divnoye,231,0.0,1.0,0.0
+zone-228,zone-241,Space 317 Svyatoi Krest,Space 314 Stavropol,374,0.0,1.0,0.0
+zone-230,zone-231,Space 320 Divnoye,Space 323 Ekaterinov,239,0.0,1.0,0.122
+zone-232,zone-233,Space 319 Petrovskoye,Space 312 Kavkazskaya,200,0.0,1.0,0.0
+zone-232,zone-240,Space 319 Petrovskoye,Space 313 Armavir,173,0.0,1.0,0.24
+zone-233,zone-239,Space 312 Kavkazskaya,Space 311 Maikop,235,0.0,1.0,0.0
+zone-234,zone-236,Space 339 Juravsky,Space 309 Temryuk,211,0.0,1.0,0.912
+zone-248,zone-252,Space 321 Gashun,Space 334 Novokhopersky,536,0.0,1.0,0.086
+zone-254,zone-255,Space 332 Valuyki,Space 330 Millerovo,293,0.0,1.0,0.218
+zone-261,zone-267,Space 606 Karabau,Space 612 Dzhanatala,479,0.0,1.0,0.168
+zone-265,zone-275,Space 610 Ilek,Space 620 Nikolaevsk,386,0.0,1.0,0.0
+zone-266,zone-267,Space 611 Antonovo,Space 612 Dzhanatala,308,0.0,1.0,0.224
+zone-266,zone-274,Space 611 Antonovo,Space 619 Uralsk,201,0.0,1.0,0.0
+zone-267,zone-273,Space 612 Dzhanatala,Sapce 618 Yershov,330,0.0,1.0,0.0
+zone-267,zone-274,Space 612 Dzhanatala,Space 619 Uralsk,438,0.0,0.978,0.0
+zone-269,zone-271,Space 614 Pallasovka,Space 616 Goly Karamysh,195,0.0,1.0,0.233
+zone-270,zone-272,Space 615 Kamyshin,Space 617 Balanda,163,0.0,1.0,0.045
+zone-273,zone-275,Sapce 618 Yershov,Space 620 Nikolaevsk,285,0.0,1.0,0.0
+zone-274,zone-275,Space 619 Uralsk,Space 620 Nikolaevsk,187,0.0,1.0,0.0
+zone-275,zone-279,Space 620 Nikolaevsk,Space 625 Balakovo,441,0.0,1.0,0.076
+zone-276,zone-287,Space 621 Buzuluk,Space 633 Buguruslan,140,0.0,1.0,0.235

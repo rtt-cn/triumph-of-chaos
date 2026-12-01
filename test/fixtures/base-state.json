@@ -1,0 +1,17 @@
+{
+  "seed": 14327,
+  "scenario": "Campaign",
+  "turn": 1,
+  "phase": "politics",
+  "active": "RED",
+  "result": null,
+  "options": {},
+  "log": [],
+  "undo": [],
+  "hands": {"RED": ["action-red-01", "action-red-02"], "WHITE": ["action-white-01", "action-white-02"]},
+  "control": {"zone-001": "RED", "zone-002": "RED", "zone-036": "WHITE"},
+  "pieces": [],
+  "politics": {"bids": {"RED": {}, "WHITE": {}}, "fcm": {}, "pit": {}},
+  "resources": {"RED": 8, "WHITE": 7},
+  "vp": 0
+}

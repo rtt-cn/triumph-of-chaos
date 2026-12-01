@@ -1,0 +1,309 @@
+id,printed_number,name,kind,x,y,terrain_candidate,terrain_status,circle_x,circle_y,circle_score,source_tile,source_vassal,zone_crop
+zone-001,701,Petrograd,space,1700.75,1598.0,unknown,image_candidate,1658,1648,0.806,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-001.jpg
+zone-002,702,Gatchina,space,1483.25,1695.75,swamp,image_candidate,1485,1695,0.641,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-002.jpg
+zone-003,123,Kronstadt,space,1371.25,1505.88,swamp,image_candidate,1358,1517,0.876,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-003.jpg
+zone-004,709,Karelia,space,1624.0,1454.5,forest,image_candidate,1623,1456,0.928,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-004.jpg
+zone-005,124,Viipuri,space,1527.83,1344.67,forest,image_candidate,1527,1353,0.679,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-005.jpg
+zone-006,125,Kouvola,space,1286.0,1317.67,swamp,image_candidate,1288,1317,0.911,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-006.jpg
+zone-007,126,Lahti,space,1133.5,1278.17,forest,image_candidate,1133,1277,0.884,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-007.jpg
+zone-008,127,Helsinki,space,903.75,1445.62,unknown,image_candidate,882,1475,0.729,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-008.jpg
+zone-009,132,Vaasa,space,548.25,987.25,clear_or_desert,image_candidate,550,983,1.104,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-009.jpg
+zone-010,131,Seinajoki,space,721.0,1015.0,swamp,image_candidate,720,1017,0.646,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-010.jpg
+zone-011,129,Tampere-Nokia,space,805.5,1187.0,clear_or_desert,image_candidate,805,1180,0.928,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-011.jpg
+zone-012,128,Turku,space,572.0,1382.5,unknown,image_candidate,505,1414,0.852,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-012.jpg
+zone-013,130,Jyivaskyla,space,1212.0,1069.5,swamp,image_candidate,1217,1054,0.937,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-013.jpg
+zone-014,134,Mikkeli,space,1447.5,1156.75,swamp,image_candidate,1444,1150,1.165,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-014.jpg
+zone-015,133,Kuopio,space,1472.5,929.5,mountain_or_swamp,image_candidate,1468,923,0.748,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-015.jpg
+zone-016,135,Lieksa,space,1884.5,1058.5,swamp,image_candidate,1895,1060,0.651,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-016.jpg
+zone-017,137,Sweden,box,1156.0,687.0,,unresolved,,,,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-017.jpg
+zone-018,717,Murmansk,box,1976.5,654.0,,unresolved,,,,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-018.jpg
+zone-019,136,Kajaani,space,1520.0,682.0,mountain_or_swamp,image_candidate,1522,690,0.736,data/map-review/tile_1_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-019.jpg
+zone-020,718,Louckhi,space,2210.0,703.5,forest,image_candidate,2203,703,0.77,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-020.jpg
+zone-021,716,Medvezhya Gora,space,2078.5,903.5,swamp,image_candidate,2065,900,0.616,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-021.jpg
+zone-022,719,Kem,space,2379.75,832.5,forest,image_candidate,2373,798,0.753,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-022.jpg
+zone-023,721,Onega,space,2753.75,942.75,forest,image_candidate,2792,948,0.811,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-023.jpg
+zone-024,729,Severodvinsk,space,2918.83,856.0,swamp,image_candidate,2918,837,0.792,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-024.jpg
+zone-025,732,Archangel,box,3146.5,739.0,,unresolved,,,,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-025.jpg
+zone-026,731,Isakogorka,space,3373.0,999.5,swamp,image_candidate,3300,972,0.863,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-026.jpg
+zone-027,728,Obozersky,space,3111.5,1057.0,forest,image_candidate,3108,1056,0.756,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-027.jpg
+zone-028,727,Plesetsk,space,2800.5,1147.0,forest,image_candidate,2787,1137,0.55,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-028.jpg
+zone-029,730,Tanyaski,space,3416.0,1378.0,forest,image_candidate,3403,1356,0.747,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-029.jpg
+zone-030,735,Zenaeda,space,3546.5,1637.5,forest,image_candidate,3539,1628,0.783,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-030.jpg
+zone-031,722,Plesetski,space,2782.25,1139.0,forest,image_candidate,2784,1135,0.793,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-031.jpg
+zone-032,723,Kargopol,space,2698.25,1317.0,swamp,image_candidate,2709,1316,0.824,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-032.jpg
+zone-033,724,Kirillov,space,2760.83,1537.83,clear_or_desert,image_candidate,2766,1549,0.798,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-033.jpg
+zone-034,715,Petrozavodski,space,2265.25,1265.25,forest,image_candidate,2276,1294,1.024,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-034.jpg
+zone-035,714,Olonets,space,2056.25,1461.75,swamp,image_candidate,2070,1449,0.798,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-035.jpg
+zone-036,703,Yamburg,space,1317.0,1707.67,swamp,image_candidate,1319,1683,0.934,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-036.jpg
+zone-037,704,Luga,space,1491.5,1844.25,swamp,image_candidate,1479,1837,0.938,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-037.jpg
+zone-038,705,Pskov,space,1341.17,1915.0,forest,image_candidate,1346,1914,0.792,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-038.jpg
+zone-039,706,Ostrov,space,1487.67,2067.0,forest,image_candidate,1451,2051,0.637,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-039.jpg
+zone-040,707,Novgorod,space,1784.5,1865.83,forest,image_candidate,1774,1868,0.725,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-040.jpg
+zone-041,710,Chudovo,space,1877.75,1712.25,swamp,image_candidate,1859,1702,0.685,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-041.jpg
+zone-042,712,Borovichi,space,2114.5,1800.5,swamp,image_candidate,2122,1805,0.694,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-042.jpg
+zone-043,711,Demjansk,space,2287.5,1915.5,swamp,image_candidate,2254,1909,0.585,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-043.jpg
+zone-044,725,Cherepovets,space,2689.0,1721.83,clear_or_desert,image_candidate,2727,1730,0.702,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-044.jpg
+zone-045,726,Vologda,space,2963.38,1683.25,unknown,image_candidate,2917,1724,0.701,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-045.jpg
+zone-046,736,Lillia,space,3215.5,1633.0,,unresolved,3179,1614,0.458,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-046.jpg
+zone-047,737,Kostroma,space,3239.5,1857.25,forest,image_candidate,3236,1874,0.626,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-047.jpg
+zone-048,738,Kineshma,space,3485.75,1922.0,forest,image_candidate,3464,1924,0.558,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-048.jpg
+zone-049,735,Zenaeda,space,3540.25,1617.5,forest,image_candidate,3539,1629,0.71,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-049.jpg
+zone-050,734,Sachunja,space,3903.0,1594.5,swamp,image_candidate,3893,1563,0.718,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-050.jpg
+zone-051,739,Kotelnich,space,4202.17,1581.33,forest,image_candidate,4252,1610,0.677,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-051.jpg
+zone-052,740,Vyatka,space,4678.0,1675.75,clear_or_desert,image_candidate,4698,1678,0.648,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-052.jpg
+zone-053,741,Glazov,space,5046.5,1648.25,,unresolved,5120,1632,0.432,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-053.jpg
+zone-054,742,Balezino,space,5336.0,1666.75,clear_or_desert,image_candidate,5302,1657,0.621,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-054.jpg
+zone-055,733,Kotlas,space,3948.75,1322.25,unknown,image_candidate,3987,1348,0.801,data/map-review/tile_1_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-055.jpg
+zone-056,122,Narva,space,1132.83,1630.67,clear_or_desert,image_candidate,1192,1639,0.82,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-056.jpg
+zone-057,121,Tallinn,space,813.33,1654.67,mountain_or_swamp,image_candidate,779,1648,0.856,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-057.jpg
+zone-058,119,Daugavpils,space,1202.17,2025.17,,unresolved,1231,2093,0.549,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-058.jpg
+zone-059,118,Riga,space,775.5,2004.5,unknown,image_candidate,814,1988,0.826,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-059.jpg
+zone-060,117,Leipaja,space,435.75,2032.0,forest,image_candidate,423,2016,0.842,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-060.jpg
+zone-061,114,Ulena,space,1130.25,2264.75,swamp,image_candidate,1132,2267,0.619,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-061.jpg
+zone-062,113,Vilnius,space,984.75,2457.62,unknown,image_candidate,960,2487,0.728,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-062.jpg
+zone-063,112,Kaunas,space,719.5,2413.33,forest,image_candidate,749,2388,0.555,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-063.jpg
+zone-064,115,Siauliai,space,679.83,2239.67,clear_or_desert,image_candidate,667,2215,0.636,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-064.jpg
+zone-065,116,Memel,space,399.33,2207.67,clear_or_desert,image_candidate,377,2198,0.765,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-065.jpg
+zone-066,136,E. Prussia,box,253.0,2403.67,,unresolved,,,,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-066.jpg
+zone-067,120,Baltic Sea,box,242.25,1752.75,,unresolved,,,,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-067.jpg
+zone-068,111,Mlawa,space,201.25,2614.75,forest,image_candidate,209,2614,0.865,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-068.jpg
+zone-069,101,Warszawa,space,280.5,2793.25,unknown,image_candidate,285,2795,0.781,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-069.jpg
+zone-070,109,Lomza,space,638.17,2741.67,forest,image_candidate,661,2726,0.576,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-070.jpg
+zone-071,110,Suwalki,space,831.33,2651.5,forest,image_candidate,848,2642,0.61,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-071.jpg
+zone-072,108,Bialystok,space,969.67,2753.5,clear_or_desert,image_candidate,972,2732,0.603,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-072.jpg
+zone-073,106,Lublin,space,663.75,2990.75,unknown,image_candidate,684,2984,0.704,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-073.jpg
+zone-074,107,Chelm,space,937.17,3020.5,,unresolved,912,3046,0.5,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-074.jpg
+zone-075,105,Zamosc,space,730.0,3175.83,clear_or_desert,image_candidate,735,3166,0.758,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-075.jpg
+zone-076,103,Tarnobrzeg,space,468.33,3163.5,clear_or_desert,image_candidate,491,3157,0.599,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-076.jpg
+zone-077,102,Central Poland,box,234.75,3160.75,,unresolved,,,,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-077.jpg
+zone-078,801,Moskva,space,2697.0,2196.14,unknown,image_candidate,2678,2231,0.754,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-078.jpg
+zone-079,802,Istria,space,2491.0,2218.5,,unresolved,2508,2223,0.471,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-079.jpg
+zone-080,803,Rzhev,space,2277.33,2149.17,,unresolved,2309,2151,0.508,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-080.jpg
+zone-081,804,Tver,space,2537.83,2035.67,,unresolved,2513,2044,0.458,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-081.jpg
+zone-082,805,Velikie Luki,space,1943.75,2199.25,clear_or_desert,image_candidate,1901,2171,0.594,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-082.jpg
+zone-083,806,Nevel,space,1696.0,2253.75,forest,image_candidate,1755,2274,0.697,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-083.jpg
+zone-084,807,Smolensk,space,2039.33,2489.0,forest,image_candidate,2044,2491,0.562,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-084.jpg
+zone-085,808,Vyazma,space,2241.33,2353.0,,unresolved,2294,2343,0.542,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-085.jpg
+zone-086,809,Kaluga,space,2502.17,2395.33,forest,image_candidate,2522,2379,0.629,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-086.jpg
+zone-087,810,Orel,space,2558.5,2647.83,forest,image_candidate,2563,2641,0.572,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-087.jpg
+zone-088,811,Bryansk,space,2332.83,2621.67,,unresolved,2329,2645,0.501,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-088.jpg
+zone-089,812,Altukhovo,space,2123.0,2783.17,,unresolved,2161,2809,0.48,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-089.jpg
+zone-090,813,Trubcevsk,space,2402.83,2937.33,,unresolved,2414,2918,0.528,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-090.jpg
+zone-091,814,Kursk,space,2583.0,2842.67,,unresolved,2552,2827,0.537,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-091.jpg
+zone-092,815,Belgorod,space,2625.5,3110.17,clear_or_desert,image_candidate,2643,3106,0.578,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-092.jpg
+zone-093,816,Yeletski,space,2746.83,2651.5,clear_or_desert,image_candidate,2740,2627,0.603,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-093.jpg
+zone-094,817,Tula,space,2660.83,2481.5,forest,image_candidate,2645,2463,0.58,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-094.jpg
+zone-095,818,Stary Oskol,space,2769.83,2955.5,clear_or_desert,image_candidate,2808,2955,0.704,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-095.jpg
+zone-096,819,Voronezh,space,3004.67,2865.0,unknown,image_candidate,2989,2861,0.92,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-096.jpg
+zone-097,820,Talovaya,space,3325.0,2850.33,clear_or_desert,image_candidate,3312,2876,0.639,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-097.jpg
+zone-098,821,Povorino,space,3565.75,2855.0,clear_or_desert,image_candidate,3586,2845,0.652,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-098.jpg
+zone-099,822,Balashov,space,3784.0,2828.25,clear_or_desert,image_candidate,3786,2806,0.644,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-099.jpg
+zone-100,823,Saratov,space,4143.5,2818.5,unknown,image_candidate,4107,2799,0.878,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-100.jpg
+zone-101,824,Rtishchevo,space,3938.0,2727.5,clear_or_desert,image_candidate,3958,2745,0.561,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-101.jpg
+zone-102,825,Penza,space,4104.17,2625.67,,unresolved,4061,2634,0.527,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-102.jpg
+zone-103,826,Tambov,space,3470.5,2665.83,forest,image_candidate,3484,2653,0.713,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-103.jpg
+zone-104,827,Lipetsk,space,3188.5,2717.67,,unresolved,3166,2696,0.546,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-104.jpg
+zone-105,828,Yelets,space,2952.0,2659.83,clear_or_desert,image_candidate,2918,2650,0.667,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-105.jpg
+zone-106,829,Ryazan,space,2944.17,2444.33,forest,image_candidate,2961,2446,0.571,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-106.jpg
+zone-107,830,Chaplygin,space,3294.33,2542.17,,unresolved,3275,2559,0.521,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-107.jpg
+zone-108,831,Morshansk,space,3561.5,2487.5,clear_or_desert,image_candidate,3570,2496,0.716,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-108.jpg
+zone-109,832,Nizhny-Novogorod,space,3464.83,2302.0,clear_or_desert,image_candidate,3440,2298,0.604,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-109.jpg
+zone-110,833,Vladimir,space,3091.83,2217.67,,unresolved,3091,2205,0.46,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-110.jpg
+zone-111,834,Kovrov,space,3121.5,2048.33,forest,image_candidate,3112,2047,0.725,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-111.jpg
+zone-112,835,Orekhovo Zuyevo,space,2919.0,2262.0,forest,image_candidate,2897,2255,0.834,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-112.jpg
+zone-113,836,Yaroslav,space,2928.0,1981.29,forest,image_candidate,2945,1938,0.632,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-113.jpg
+zone-114,837,Sergach,space,3927.0,2374.5,,unresolved,3926,2340,0.528,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-114.jpg
+zone-115,838,Sack,space,3819.0,2490.33,forest,image_candidate,3782,2510,0.599,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-115.jpg
+zone-116,839,Ivanovo,space,3436.5,2095.25,forest,image_candidate,3423,2079,0.672,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-116.jpg
+zone-117,244,Polatsk,space,1426.67,2346.17,forest,image_candidate,1450,2354,0.622,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-117.jpg
+zone-118,243,Lida,space,1227.25,2497.0,clear_or_desert,image_candidate,1232,2487,0.841,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-118.jpg
+zone-119,241,Minsk,space,1378.5,2646.0,unknown,image_candidate,1374,2657,0.874,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-119.jpg
+zone-120,242,Baranovichi,space,1173.0,2726.0,forest,image_candidate,1169,2719,0.622,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-120.jpg
+zone-121,235,Brest,space,1140.86,2916.29,,unresolved,1068,2912,0.531,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-121.jpg
+zone-122,236,Slutsk,space,1365.0,2848.5,swamp,image_candidate,1364,2829,0.837,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-122.jpg
+zone-123,237,Moyzr,space,1616.17,2907.5,,unresolved,1531,2910,0.519,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-123.jpg
+zone-124,238,Homel,space,1861.5,2808.0,,unresolved,1861,2810,0.466,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-124.jpg
+zone-125,239,Orsha,space,1809.17,2511.83,forest,image_candidate,1826,2520,0.802,data/map-review/tile_2_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-125.jpg
+zone-126,240,Barysau,space,1615.75,2569.5,forest,image_candidate,1621,2566,0.577,data/map-review/tile_2_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-126.jpg
+zone-127,202,Lutsk,space,1086.5,3154.5,clear_or_desert,image_candidate,1076,3147,0.714,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-127.jpg
+zone-128,208,Rivne,space,1272.0,3144.83,clear_or_desert,image_candidate,1211,3153,0.649,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-128.jpg
+zone-129,207,Sepetivka,space,1226.83,3335.17,,unresolved,1262,3292,0.536,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-129.jpg
+zone-130,211,Berdychiv,space,1421.83,3419.67,,unresolved,1391,3407,0.546,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-130.jpg
+zone-131,213,Vinnytsia,space,1402.67,3582.0,,unresolved,1387,3554,0.466,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-131.jpg
+zone-132,206,Kmyts. Podilsky,space,1182.5,3650.33,forest,image_candidate,1205,3634,0.551,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-132.jpg
+zone-133,246,E. Romania,box,1126.0,3956.0,,unresolved,,,,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-133.jpg
+zone-134,212,Chisinau,space,1379.5,3795.17,,unresolved,1394,3824,0.333,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-134.jpg
+zone-135,215,Odessa,space,1613.0,3930.0,clear_or_desert,image_candidate,1618,3941,0.624,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-135.jpg
+zone-136,214,Neudorf,space,1576.17,3739.33,clear_or_desert,image_candidate,1602,3726,0.555,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-136.jpg
+zone-137,216,Uman,space,1659.0,3546.38,,unresolved,1673,3557,0.536,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-137.jpg
+zone-138,231,Mykolaiv,space,1805.0,3834.17,clear_or_desert,image_candidate,1789,3833,0.577,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-138.jpg
+zone-139,230,Kryvyi Rih,space,2031.5,3659.83,clear_or_desert,image_candidate,2043,3677,0.698,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-139.jpg
+zone-140,229,Kremencuk,space,2082.5,3478.0,,unresolved,2042,3483,0.533,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-140.jpg
+zone-141,217,Cherkasy,space,1887.5,3438.5,,unresolved,1863,3425,0.515,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-141.jpg
+zone-142,228,Poltava,space,2236.0,3412.33,clear_or_desert,image_candidate,2265,3426,0.674,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-142.jpg
+zone-143,227,Konstantin-ohrad,space,2448.0,3509.67,,unresolved,2441,3482,0.514,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-143.jpg
+zone-144,226,Donetsk,space,2703.5,3573.67,clear_or_desert,image_candidate,2700,3552,0.61,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-144.jpg
+zone-145,225,Lugansk,space,2905.67,3475.67,clear_or_desert,image_candidate,2944,3475,0.579,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-145.jpg
+zone-146,224,Kharkiv,space,2589.0,3354.0,unknown,image_candidate,2576,3389,0.831,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-146.jpg
+zone-147,223,Akhtyrka,space,2386.0,3277.17,clear_or_desert,image_candidate,2370,3279,0.623,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-147.jpg
+zone-148,222,Sumy,space,2285.5,3116.67,,unresolved,2297,3125,0.503,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-148.jpg
+zone-149,220,Shostka,space,2116.5,3005.25,clear_or_desert,image_candidate,2121,2998,0.679,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-149.jpg
+zone-150,221,Konotop,space,2031.17,3178.33,,unresolved,2036,3162,0.408,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-150.jpg
+zone-151,219,Chernigov,space,1796.83,3076.5,forest,image_candidate,1793,3078,0.737,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-151.jpg
+zone-152,218,Kyiv,space,1747.38,3263.62,unknown,image_candidate,1752,3281,1.046,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-152.jpg
+zone-153,210,Zhytomyr,space,1511.0,3299.67,,unresolved,1492,3299,0.534,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-153.jpg
+zone-154,209,Korosten,space,1506.17,3128.5,forest,image_candidate,1520,3106,0.704,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-154.jpg
+zone-155,201,Lviv,space,802.25,3364.38,unknown,image_candidate,801,3348,0.796,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-155.jpg
+zone-156,203,Drohobych,space,616.25,3539.0,unknown,image_candidate,609,3526,0.554,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-156.jpg
+zone-157,204,Stanislav,space,907.0,3615.0,,unresolved,870,3617,0.539,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-157.jpg
+zone-158,245,E. Hungary,box,750.5,3838.0,,unresolved,,,,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-158.jpg
+zone-159,205,Ternopil,space,1040.0,3430.33,,unresolved,1003,3480,0.524,data/map-review/tile_3_1.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-159.jpg
+zone-160,232,Yekaterinoslav,space,2348.12,3681.25,unknown,image_candidate,2302,3665,0.815,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-160.jpg
+zone-161,233,Huliai Pole,space,2355.5,3875.25,clear_or_desert,image_candidate,2367,3862,0.571,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-161.jpg
+zone-162,234,Mariupol,space,2576.33,3774.83,clear_or_desert,image_candidate,2623,3807,0.666,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-162.jpg
+zone-163,902,Sea of Japan,box,6416.5,4775.5,,unresolved,,,,data/map-review/tile_4_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-163.jpg
+zone-164,901,Vladivostok,box,6419.75,4539.0,,unresolved,,,,data/map-review/tile_4_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-164.jpg
+zone-165,904,E. Manchuria Harbin,box,6320.5,4327.25,,unresolved,,,,data/map-review/tile_4_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-165.jpg
+zone-166,903,Khabarovsk,box,6518.0,4330.5,,unresolved,,,,data/map-review/tile_4_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-166.jpg
+zone-167,905,Svobodny,box,6522.5,4145.0,,unresolved,,,,data/map-review/tile_4_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-167.jpg
+zone-168,906,W. Manchuria,box,6319.25,4142.75,,unresolved,,,,data/map-review/tile_4_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-168.jpg
+zone-169,908,Skovorodina,box,6421.0,3959.0,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-169.jpg
+zone-170,907,Far East 3,box,6519.0,3771.5,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-170.jpg
+zone-171,909,E. Mongolia,box,6318.5,3774.0,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-171.jpg
+zone-172,910,Chita,box,6418.75,3563.5,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-172.jpg
+zone-173,911,Far East 2,box,6513.5,3355.5,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-173.jpg
+zone-174,912,W. Mongolia,box,6320.5,3350.5,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-174.jpg
+zone-175,913,Irkutsk,box,6420.0,3165.0,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-175.jpg
+zone-176,914,Tayshet,box,6419.5,2980.5,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-176.jpg
+zone-177,915,Far East 1,box,6517.0,2793.0,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-177.jpg
+zone-178,916,Krasnoyarsk,box,6322.0,2793.0,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-178.jpg
+zone-179,917,Tomsk,box,6517.0,2606.0,,unresolved,,,,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-179.jpg
+zone-180,918,Novosibirsk,box,6320.0,2607.5,,unresolved,,,,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-180.jpg
+zone-181,416,Southeast 4,box,5816.5,4210.25,,unresolved,,,,data/map-review/tile_4_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-181.jpg
+zone-182,421,Southeast 7,box,6099.0,4061.5,,unresolved,,,,data/map-review/tile_4_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-182.jpg
+zone-183,414,Khiva,region,5538.0,4008.5,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-183.jpg
+zone-184,417,Turkistan,region,6075.0,3783.75,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-184.jpg
+zone-185,419,Southeast 5,box,5765.83,3758.67,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-185.jpg
+zone-186,420,Southeast 6,box,6099.0,3470.75,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-186.jpg
+zone-187,418,Southeast 1,box,5796.0,3326.5,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-187.jpg
+zone-188,415,Southeast 2,box,5452.83,3336.5,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-188.jpg
+zone-189,413,Southeast 3,box,5153.83,3562.33,,unresolved,,,,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-189.jpg
+zone-190,523,Perm,space,5588.75,1673.25,unknown,image_candidate,5585,1666,0.875,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-190.jpg
+zone-191,522,Lysva,space,5847.25,1567.25,,unresolved,5843,1566,0.492,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-191.jpg
+zone-192,524,Baranchinsk,space,6068.0,1606.0,forest,image_candidate,6058,1638,0.608,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-192.jpg
+zone-193,521,Krasnoufimsk,space,5868.17,1733.67,,unresolved,5861,1742,0.354,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-193.jpg
+zone-194,516,Ekaterinburg,space,6055.33,1831.5,forest,image_candidate,6051,1828,0.591,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-194.jpg
+zone-195,525,Tyumen,space,6212.25,1777.75,forest,image_candidate,6205,1762,0.68,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-195.jpg
+zone-196,526,Ishim,space,6364.0,1835.5,forest,image_candidate,6360,1847,0.608,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-196.jpg
+zone-197,528,Omsk,box,6527.5,1975.0,,unresolved,,,,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-197.jpg
+zone-198,527,Petropavlosk,space,6319.0,2047.0,,unresolved,6321,2046,0.514,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-198.jpg
+zone-199,518,Kurgan,space,6140.25,2056.0,forest,image_candidate,6148,2046,0.57,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-199.jpg
+zone-200,513,Chelyabinsk,space,5953.0,2125.75,clear_or_desert,image_candidate,5961,2116,0.671,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-200.jpg
+zone-201,512,Satka,space,5748.0,2145.17,,unresolved,5744,2156,0.368,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-201.jpg
+zone-202,511,Ufa,space,5555.5,2194.25,forest,image_candidate,5537,2184,0.596,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-202.jpg
+zone-203,519,Tastuba,space,5613.67,2019.17,unknown,image_candidate,5607,2027,0.645,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-203.jpg
+zone-204,520,Kungur,space,5664.67,1875.0,unknown,image_candidate,5679,1895,0.556,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-204.jpg
+zone-205,510,Sterlitamak,space,5619.83,2389.0,,unresolved,5580,2400,0.531,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-205.jpg
+zone-206,508,Magnitogorsk,space,5913.83,2474.5,,unresolved,5928,2479,0.429,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-206.jpg
+zone-207,509,Troitsk,space,6132.5,2327.25,forest,image_candidate,6146,2335,0.575,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-207.jpg
+zone-208,505,Kartaly,space,6117.5,2575.5,forest,image_candidate,6117,2566,0.673,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-208.jpg
+zone-209,507,Orenburg,space,5676.17,2699.83,unknown,image_candidate,5663,2762,0.869,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-209.jpg
+zone-210,506,Mednogorsk,space,5881.25,2793.5,,unresolved,5868,2820,0.369,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-210.jpg
+zone-211,504,Orsk,space,6090.5,2848.5,clear_or_desert,image_candidate,6104,2817,0.786,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-211.jpg
+zone-212,502,Attyubinsk,space,5670.75,2950.25,,unresolved,5697,2937,0.472,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-212.jpg
+zone-213,501,Emba,space,5728.0,3117.5,,unresolved,5745,3171,0.37,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-213.jpg
+zone-214,503,Svethyj,space,5947.75,3024.25,,unresolved,5950,3014,0.438,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-214.jpg
+zone-215,408,Astrakhan,space,4418.25,3846.75,swamp,image_candidate,4432,3864,0.789,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-215.jpg
+zone-216,409,Baskunchak,space,4315.75,3620.5,,unresolved,4270,3589,0.488,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-216.jpg
+zone-217,411,Zaburumye,space,4646.25,3645.5,swamp,image_candidate,4663,3690,0.577,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-217.jpg
+zone-218,412,Gurjev,space,4833.0,3595.5,clear_or_desert,image_candidate,4829,3565,0.602,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-218.jpg
+zone-219,401,Baku,space,4667.0,4875.5,unknown,image_candidate,4672,4854,0.773,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-219.jpg
+zone-220,402,Ganca,space,4055.5,4858.0,,unresolved,4016,4794,0.441,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-220.jpg
+zone-221,406,Tiflis,space,3779.0,4709.0,,unresolved,3790,4720,0.392,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-221.jpg
+zone-222,405,Kutaisi,space,3533.5,4590.33,swamp,image_candidate,3539,4583,0.574,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-222.jpg
+zone-223,404,Batum,space,3317.0,4685.5,,unresolved,3310,4745,0.426,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-223.jpg
+zone-224,336,Petrovsk,space,4250.5,4496.0,,unresolved,4288,4474,0.44,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-224.jpg
+zone-225,337,Teberda,space,3340.5,4399.25,unknown,image_candidate,3342,4401,0.744,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-225.jpg
+zone-226,315,Pyatigorsk,space,3601.0,4266.0,,unresolved,3585,4280,0.479,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-226.jpg
+zone-227,316,Kizlyar,space,4126.25,4228.25,,unresolved,4134,4248,0.524,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-227.jpg
+zone-228,317,Svyatoi Krest,space,3780.5,4066.0,,unresolved,3785,4083,0.495,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-228.jpg
+zone-229,318,Togovaya,space,3942.0,3770.5,,unresolved,3938,3751,0.491,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-229.jpg
+zone-230,320,Divnoye,space,3606.75,3913.5,,unresolved,3588,3940,0.541,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-230.jpg
+zone-231,323,Ekaterinov,space,3406.17,3783.0,,unresolved,3378,3773,0.546,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-231.jpg
+zone-232,319,Petrovskoye,space,3361.67,4003.0,,unresolved,3385,3975,0.499,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-232.jpg
+zone-233,312,Kavkazskaya,space,3163.67,3975.17,clear_or_desert,image_candidate,3157,3956,0.74,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-233.jpg
+zone-234,339,Juravsky,space,2844.33,3927.0,clear_or_desert,image_candidate,2885,3944,0.608,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-234.jpg
+zone-235,310,Yekaterinodar,space,2895.5,4133.83,unknown,image_candidate,2880,4112,0.778,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-235.jpg
+zone-236,309,Temryuk,space,2704.83,4085.5,clear_or_desert,image_candidate,2686,4085,0.567,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-236.jpg
+zone-237,307,Taman,space,2574.5,4183.0,clear_or_desert,image_candidate,2570,4170,0.628,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-237.jpg
+zone-238,308,Novorossiysk,space,2695.67,4260.5,,unresolved,2695,4277,0.457,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-238.jpg
+zone-239,311,Maikop,space,3078.0,4194.5,clear_or_desert,image_candidate,3068,4196,0.668,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-239.jpg
+zone-240,313,Armavir,space,3236.5,4122.5,,unresolved,3235,4154,0.45,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-240.jpg
+zone-241,314,Stavropol,space,3422.83,4175.83,clear_or_desert,image_candidate,3404,4145,0.749,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-241.jpg
+zone-242,324,Rostov,space,3007.83,3765.67,unknown,image_candidate,2986,3765,0.86,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-242.jpg
+zone-243,338,Taganrog,space,2771.83,3829.0,clear_or_desert,image_candidate,2786,3783,0.559,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-243.jpg
+zone-244,325,Novocherkassk,space,3166.17,3628.0,clear_or_desert,image_candidate,3150,3630,0.581,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-244.jpg
+zone-245,329,Kamensk Shakhtinsky,space,3137.0,3452.0,clear_or_desert,image_candidate,3121,3433,0.689,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-245.jpg
+zone-246,326,Belaya Kalitva,space,3306.67,3537.5,clear_or_desert,image_candidate,3327,3525,0.552,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-246.jpg
+zone-247,322,Velikokniazh,space,3491.5,3586.75,,unresolved,3476,3586,0.54,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-247.jpg
+zone-248,321,Gashun,space,3684.0,3525.75,clear_or_desert,image_candidate,3722,3540,0.566,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-248.jpg
+zone-249,333,Migulinskaya,space,3465.5,3312.33,unknown,image_candidate,3417,3332,0.749,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-249.jpg
+zone-250,328,Mikhaylova,space,3766.5,3227.83,,unresolved,3765,3242,0.544,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-250.jpg
+zone-251,333,Uryupinsk,space,3732.67,3070.67,clear_or_desert,image_candidate,3672,3079,0.691,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-251.jpg
+zone-252,334,Novokhopersky,space,3426.75,3055.25,,unresolved,3468,3030,0.517,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-252.jpg
+zone-253,331,Liski,space,3103.75,3089.0,clear_or_desert,image_candidate,3097,3085,0.631,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-253.jpg
+zone-254,332,Valuyki,space,2880.0,3168.5,clear_or_desert,image_candidate,2834,3182,0.559,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-254.jpg
+zone-255,330,Millerovo,space,3159.0,3258.25,clear_or_desert,image_candidate,3173,3275,0.731,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-255.jpg
+zone-256,601,Tsaritsyn,space,3878.33,3442.67,unknown,image_candidate,3871,3424,0.704,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-256.jpg
+zone-257,602,Akhtubinsk,space,4123.5,3500.33,,unresolved,4099,3490,0.501,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-257.jpg
+zone-258,603,Elton,space,4184.5,3379.83,,unresolved,4186,3367,0.541,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-258.jpg
+zone-259,604,Dzhanybek,space,4351.33,3327.0,swamp,image_candidate,4323,3308,0.629,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-259.jpg
+zone-260,605,Tas,space,4770.5,3368.5,clear_or_desert,image_candidate,4769,3358,0.835,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-260.jpg
+zone-261,606,Karabau,space,5025.5,3297.5,clear_or_desert,image_candidate,5034,3279,0.822,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-261.jpg
+zone-262,607,Karatobe,space,5256.5,3154.75,clear_or_desert,image_candidate,5255,3139,0.573,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-262.jpg
+zone-263,608,Lebedevka,space,5453.5,3060.75,clear_or_desert,image_candidate,5471,3063,0.829,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-263.jpg
+zone-264,609,Dzhambeyty,space,5117.67,3022.5,,unresolved,5111,3009,0.483,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-264.jpg
+zone-265,610,Ilek,space,5209.25,2845.75,clear_or_desert,image_candidate,5214,2836,0.674,data/map-review/tile_3_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-265.jpg
+zone-266,611,Antonovo,space,4840.0,3152.0,clear_or_desert,image_candidate,4848,3154,0.68,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-266.jpg
+zone-267,612,Dzhanatala,space,4548.5,3250.5,clear_or_desert,image_candidate,4544,3252,0.604,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-267.jpg
+zone-268,613,Kaysatskoye,space,4265.67,3160.83,clear_or_desert,image_candidate,4250,3160,0.7,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-268.jpg
+zone-269,614,Pallasovka,space,4314.5,2999.5,clear_or_desert,image_candidate,4325,2999,0.8,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-269.jpg
+zone-270,615,Kamyshin,space,3997.5,3187.83,clear_or_desert,image_candidate,4006,3199,0.628,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-270.jpg
+zone-271,616,Goly Karamysh,space,4121.5,3024.17,,unresolved,4100,3047,0.508,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-271.jpg
+zone-272,617,Balanda,space,3959.75,3029.5,,unresolved,3950,2999,0.507,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-272.jpg
+zone-273,618,Yershov,space,4590.67,2923.5,clear_or_desert,image_candidate,4524,2929,0.679,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-273.jpg
+zone-274,619,Uralsk,space,4870.25,2953.0,clear_or_desert,image_candidate,4914,2946,0.649,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-274.jpg
+zone-275,620,Nikolaevsk,space,4831.0,2770.5,,unresolved,4848,2727,0.521,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-275.jpg
+zone-276,621,Buzuluk,space,4954.0,2576.33,clear_or_desert,image_candidate,4968,2587,0.828,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-276.jpg
+zone-277,622,Sorocinsk,space,5248.5,2635.5,clear_or_desert,image_candidate,5193,2647,0.868,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-277.jpg
+zone-278,623,Samara,space,4698.33,2600.0,unknown,image_candidate,4685,2581,0.839,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-278.jpg
+zone-279,625,Balakovo,space,4390.75,2788.75,forest,image_candidate,4375,2773,0.79,data/map-review/tile_3_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-279.jpg
+zone-280,624,Syzran,space,4470.33,2647.5,clear_or_desert,image_candidate,4490,2650,0.698,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-280.jpg
+zone-281,626,Kuznetsk,space,4277.33,2577.0,clear_or_desert,image_candidate,4303,2591,0.888,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-281.jpg
+zone-282,627,Irena,space,4227.25,2432.0,forest,image_candidate,4220,2434,0.754,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-282.jpg
+zone-283,629,Cheboksary,space,4222.25,2235.25,clear_or_desert,image_candidate,4227,2216,0.569,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-283.jpg
+zone-284,630,Kazan,space,4489.0,2176.0,clear_or_desert,image_candidate,4461,2163,0.765,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-284.jpg
+zone-285,631,Simbirsk,space,4429.83,2455.83,clear_or_desert,image_candidate,4402,2461,0.765,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-285.jpg
+zone-286,632,Borovka,space,4674.33,2347.0,forest,image_candidate,4637,2370,0.751,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-286.jpg
+zone-287,633,Buguruslan,space,4991.5,2441.0,,unresolved,4982,2422,0.477,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-287.jpg
+zone-288,634,Menzelinsk,space,5086.17,2247.17,clear_or_desert,image_candidate,5118,2252,0.624,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-288.jpg
+zone-289,635,Izhevsk,space,5361.5,1910.17,forest,image_candidate,5370,1906,0.572,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-289.jpg
+zone-290,636,Sarapul,space,5177.67,2045.17,forest,image_candidate,5195,2056,0.631,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-290.jpg
+zone-291,637,Vyatskiye Polyany,space,4772.17,2099.83,forest,image_candidate,4756,2084,0.766,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-291.jpg
+zone-292,638,Nolinsk,space,4595.5,1938.0,forest,image_candidate,4565,1961,0.77,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-292.jpg
+zone-293,639,Yaransk,space,4311.83,1907.83,,unresolved,4293,1931,0.47,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-293.jpg
+zone-294,640,Yoshkar-Ola,space,4121.5,2054.5,,unresolved,4160,2059,0.498,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-294.jpg
+zone-295,641,Barta Ut,space,3791.0,1922.0,forest,image_candidate,3808,1906,0.682,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-295.jpg
+zone-296,642,N. Novgorod,space,3753.25,2145.75,,unresolved,3761,2139,0.525,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-296.jpg
+zone-297,643,Oktyabrskiy,space,5336.33,2348.83,,unresolved,5293,2348,0.501,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-297.jpg
+zone-298,644,Birsk,space,5358.17,2149.17,forest,image_candidate,5399,2130,0.755,data/map-review/tile_2_4.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-298.jpg
+zone-299,645,Valeriia,space,4987.5,1919.33,,unresolved,4999,1879,0.473,data/map-review/tile_2_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-299.jpg
+zone-300,407,Caspian Sea,space,4637.5,4210.0,clear_or_desert,image_candidate,4634,4203,0.639,data/map-review/tile_4_3.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-300.jpg
+zone-301,306,Kerch,space,2457.5,4127.75,swamp,image_candidate,2472,4121,0.77,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-301.jpg
+zone-302,305,Feodosya,space,2341.25,4219.5,clear_or_desert,image_candidate,2322,4207,0.692,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-302.jpg
+zone-303,304,Sadove,space,2223.5,4118.25,unknown,image_candidate,2217,4126,0.729,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-303.jpg
+zone-304,301,Sevastopol,space,1909.25,4300.25,unknown,image_candidate,1896,4344,0.832,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-304.jpg
+zone-305,302,Simferopol,space,2091.0,4188.17,,unresolved,2102,4220,0.516,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-305.jpg
+zone-306,303,Dzankoy,space,2131.67,3999.83,swamp,image_candidate,2140,4011,0.586,data/map-review/tile_3_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-306.jpg
+zone-307,403,Black Sea,space,2636.25,4488.5,clear_or_desert,image_candidate,2611,4502,0.666,data/map-review/tile_4_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-307.jpg
+zone-308,727,Plesetsk,space,3087.25,1306.75,clear_or_desert,image_candidate,3107,1273,0.701,data/map-review/tile_1_2.png,TofC_v2.1_r2/buildFile:Zone@path,data/map-review/zones/zone-308.jpg

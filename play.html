@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Triumph of Chaos</title>
+  <link rel="stylesheet" href="/common/client.css">
+  <link rel="stylesheet" href="play.css">
+  <script defer src="/common/client.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="layout.js"></script>
+  <script defer src="counter-art.js"></script>
+  <script defer src="aid-layout.js"></script>
+  <script defer src="play-aids.js"></script>
+  <script defer src="play.js"></script>
+</head>
+<body>
+  <header id="header">
+    <div id="toolbar">
+      <details>
+        <summary aria-label="Game menu"><img src="/images/cog.svg" alt=""></summary>
+        <menu>
+          <li><a href="/toc">About Triumph of Chaos</a></li>
+          <li><label><input id="mouse-focus" type="checkbox"> Mouse-focus stacks</label></li>
+        </menu>
+      </details>
+      <button id="counters-button" type="button" title="Show or hide map counters" aria-label="Show or hide map counters"><img src="/images/earth-america.svg" alt=""></button>
+      <button id="map-button" type="button" title="Go to map">Map</button>
+      <button id="hand-button" type="button" title="Go to hand">Hand</button>
+      <button id="aids-button" type="button" title="Inspect politics, factions and reinforcements">Aids</button>
+    </div>
+  </header>
+  <main id="toc-app" data-max-zoom="2">
+    <section id="mapwrap" aria-label="Triumph of Chaos paper map">
+      <div id="map">
+        <div id="map-spaces"></div>
+        <div id="track-markers"></div>
+        <div id="pieces"></div>
+      </div>
+    </section>
+    <div id="sidebar">
+      <section class="panel"><h2>Hand</h2><div id="hand"></div></section>
+      <section class="panel" id="reserve" hidden><h2><button id="reserve-target" type="button">Strategic Reserve</button></h2><div id="reserve-pieces"></div></section>
+      <div id="aids">
+        <details class="aid-panel" id="political-panel" open>
+          <summary><h2>Politics
+            <svg class="aid-toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 12h12"/><path class="aid-toggle-vertical" d="M12 6v12"/>
+            </svg>
+          </h2></summary>
+          <div class="aid-content">
+            <section id="political-offer" hidden><h3>Political card selection</h3><div id="political-cards"></div></section>
+            <div class="aid-board" id="political-board" role="region" aria-label="Political boxes"></div>
+          </div>
+        </details>
+        <details class="aid-panel" id="faction-panel" open>
+          <summary><h2>Factions
+            <svg class="aid-toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 12h12"/><path class="aid-toggle-vertical" d="M12 6v12"/>
+            </svg>
+          </h2></summary>
+          <div class="aid-content">
+            <nav aria-label="Faction aids">
+              <button type="button" data-aid="fcm">Faction control</button>
+              <button type="button" data-aid="red">RED reinforcements</button>
+              <button type="button" data-aid="white">WHITE reinforcements</button>
+              <button type="button" data-aid="faction">Faction reinforcements</button>
+            </nav>
+            <div class="aid-board" id="faction-board" role="region" aria-label="Faction control"></div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+  <aside aria-label="Players and game log">
+    <div id="roles"></div>
+    <div id="log"></div>
+  </aside>
+  <menu id="toc-menu" aria-label="Available actions" hidden></menu>
+  <img id="card-preview" alt="" hidden>
+  <footer id="status"></footer>
+</body>
+</html>

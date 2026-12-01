@@ -1,0 +1,111 @@
+{
+  "module_name": "Triumph of Chaos v2.0",
+  "module_version": "2.1",
+  "element_counts": {
+    "BasicModule": 1,
+    "BasicCommandEncoder": 1,
+    "Documentation": 1,
+    "AboutScreen": 1,
+    "HelpFile": 3,
+    "PlayerRoster": 1,
+    "entry": 3,
+    "GlobalOptions": 1,
+    "option": 5,
+    "Map": 7,
+    "BoardPicker": 9,
+    "setup": 1,
+    "Board": 9,
+    "ZonedGrid": 1,
+    "ZonedGridHighlighter": 1,
+    "Zone": 308,
+    "StackMetrics": 7,
+    "ForwardToKeyBuffer": 9,
+    "Scroller": 9,
+    "ForwardToChatter": 9,
+    "MenuDisplayer": 9,
+    "MapCenterer": 9,
+    "StackExpander": 7,
+    "PieceMover": 9,
+    "KeyBufferer": 9,
+    "ImageSaver": 1,
+    "CounterDetailViewer": 7,
+    "Zoomer": 9,
+    "GlobalMap": 1,
+    "HidePiecesButton": 1,
+    "GlobalProperties": 10,
+    "SelectionHighlighters": 9,
+    "HighlightLastMoved": 9,
+    "PrototypesContainer": 1,
+    "PrototypeDefinition": 18,
+    "Chatter": 1,
+    "DiceButton": 1,
+    "PieceWindow": 4,
+    "TabWidget": 10,
+    "ListWidget": 38,
+    "PieceSlot": 517,
+    "PanelWidget": 2,
+    "DrawPile": 21,
+    "CardSlot": 206,
+    "PlayerHand": 2,
+    "HandMetrics": 2,
+    "GamePieceImageDefinitions": 1,
+    "ColorManager": 1,
+    "FontManager": 1,
+    "FontStyle": 1,
+    "GamePieceLayoutsContainer": 1,
+    "GlobalProperty": 4,
+    "Language": 1,
+    "PredefinedSetup": 2
+  },
+  "boards": [
+    {
+      "board": "ToC",
+      "image": "ToCv2 Map Reduced v3.jpg"
+    },
+    {
+      "board": "Faction Control Table",
+      "image": "FCM v2.png"
+    },
+    {
+      "board": "Red Force Pool",
+      "image": "Red Rein v2.png"
+    },
+    {
+      "board": "White Force Pool",
+      "image": "White Rein v2.png"
+    },
+    {
+      "board": "Faction Force Pool",
+      "image": "Faction Rein v2.1.png"
+    },
+    {
+      "board": "AC Card Decks",
+      "image": "AC Card Felt v2.png"
+    },
+    {
+      "board": "PC Area",
+      "image": "PC Card Felt v2.png"
+    },
+    {
+      "board": "Board 1",
+      "image": ""
+    },
+    {
+      "board": "Board 1",
+      "image": ""
+    }
+  ],
+  "zone_count": 308,
+  "zone_count_by_board": {
+    "ToC": 308
+  },
+  "card_slot_count": 206,
+  "card_decks": {
+    "ac": 110,
+    "unknown": 30,
+    "pc": 66
+  },
+  "piece_slot_count": 517,
+  "map_graph_found": false,
+  "map_graph_note": "Zone polygons encode hit regions, not movement adjacency; verify every edge separately."
+}
