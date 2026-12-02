@@ -8,7 +8,7 @@ const spacesByNumber = new Map(data.spaces.map(space => [space.printed_number, s
 const cardActions = { bid: "Commit political bid", select_pc: "Select political card", event: "Play event",
   ops: "Play for operations", sr: "Strategic redeployment", rs: "Replacement steps" }
 const actionNames = { next: "Continue", pass: "End action", done: "提交行动", undo: "回退", end_activation: "结束激活",
-  end_movement: "结束移动", end_unit: "停止队伍", end_move_space: "结束该地点移动", activate_move: "Activate movement",
+  end_movement: "结束移动", end_unit: "停止队伍", end_move_space: "完成本堆叠", select_move_space: "结算移动堆叠", activate_move: "Activate movement",
   select_move: "选择移动单位", move_stack: "移动队伍", select_attacker: "选择攻击单位",
   choose_attack_target: "选择攻击目标", confirm_attack: "攻击", cancel_attack: "重新选择", end_advance: "结束推进",
   activate_combat: "Activate combat", move: "Move", attack: "Attack", retreat: "Retreat", advance: "Advance",
@@ -41,7 +41,7 @@ function tocChoices() {
       } else if (["repair", "take_loss", "eliminate_unit", "select_move", "select_attacker"].includes(verb)) {
         if (tocPieceIsVisible(argument)) tocAddChoice(result.pieces, argument, choice)
         else result.other.push(choice)
-      } else if ((verb === "activate_move" || verb === "activate_combat" || verb === "political_choice") && tocUI.zoneElements.has(tocDisplayZone(argument))) {
+      } else if (["activate_move", "activate_combat", "select_move_space", "political_choice"].includes(verb) && tocUI.zoneElements.has(tocDisplayZone(argument))) {
         tocAddChoice(result.spaces, tocDisplayZone(argument), choice)
       } else if (verb === "event_choice") {
         const event = JSON.parse(argument)
@@ -160,7 +160,9 @@ function tocHighlight() {
 }
 function tocSelect(target) {
   tocCloseMenu()
-  tocUI.selected = tocUI.selected === target ? null : target
+  const ctx = view.actionContext, resolvingBattle = view.combat?.pendingLoss || view.combat?.pendingRetreat
+  tocUI.selected = !resolvingBattle && ctx?.movingUnits?.length ? "move-stack" :
+    !resolvingBattle && ctx?.attackingUnits?.length ? "attack-stack" : tocUI.selected === target ? null : target
   if (tocUI.choices) tocHighlight()
   if (typeof update_header === "function") update_header()
 }
@@ -391,7 +393,7 @@ function tocClickPiece(event, piece) {
   if (tocUI.choices.routes.has(piece.id)) return tocSelect(piece.id)
   if (tocUI.choices.routes.has(zone) || tocUI.choices.spaces.has(zone))
     return tocClickSpace(event, zone)
-  tocSelect(piece.id)
+  // Inspecting an unavailable counter must not make it look selected for an action.
 }
 function tocRenderPieces() {
   const target = document.getElementById("pieces")
@@ -451,7 +453,12 @@ function tocRenderActivationMarkers() {
       marker.setAttribute("aria-label", `${tocName(zone)}：${marker.textContent}标记，展开单位`)
       marker.classList.toggle("resolving", view.actionContext?.movingZone === zone || view.combat?.battle?.from === zone)
       tocPositionOnMap(marker, anchor)
-      marker.onclick = event => { event.stopPropagation(); tocCloseMenu(); tocFocusStack(tocDisplayZone(zone)) }
+      const ctx = view.actionContext
+      marker.disabled = ctx?.stage === "movement" && (kind === "attack" || !!ctx.movingZone && ctx.movingZone !== zone)
+      marker.onclick = event => {
+        event.stopPropagation(); tocCloseMenu(); tocFocusStack(tocDisplayZone(zone))
+        if (kind === "move" && view.actions?.select_move_space?.includes(zone)) tocSend({ verb: "select_move_space", argument: zone })
+      }
       layer.append(marker)
     }
   }
@@ -471,6 +478,7 @@ function on_update() {
   tocRenderActions()
   tocRenderHand()
   tocRenderPieces()
+  if (view.actionContext?.movingZone) tocFocusStack(tocDisplayZone(tocUI.pieces.get(view.actionContext.movingUnits?.[0])?.zone_id || view.actionContext.movingZone))
   tocRenderActivationMarkers()
   tocHighlight()
   tocRenderAids(view)

@@ -30,6 +30,7 @@ function militaryTrace(seed) {
   rules.action(game, "RED", "activate_move", "zone-001")
   rules.action(game, "RED", "end_activation")
   rules.action(game, "RED", "move", "red-army|zone-002")
+  rules.action(game, "RED", "end_unit")
   if (game.actionContext.stage === "movement") rules.action(game, "RED", "end_movement")
   rules.action(game, "RED", "done")
   rules.action(game, "WHITE", "pass")

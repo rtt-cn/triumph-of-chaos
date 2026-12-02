@@ -239,13 +239,18 @@ function playerPrompt(game, current, visible) {
     const ctx = game.actionContext, remaining = ctx.remainingCV
     const names = ids => ids.map(id => game.pieces.find(p => p.id === id)?.name || id).join("、")
     if (ctx.attackTarget) return prefix + `使用 ${names(ctx.attackingUnits)} 攻击 ${eventLog.location(ctx.attackTarget)}？点击“攻击”才掷骰，也可回退或重新选择。`
-    if (ctx.movingUnits?.length) return prefix + `移动队伍：${names(ctx.movingUnits)}。${ctx.groupStarted ? "点击选中单位可让它停止移动；" : "可继续点击同地点单位加入队伍；"}点击高亮目的地移动，或点击“停止队伍”。`
+    if (ctx.movingUnits?.length) {
+      if (!has("end_unit")) return prefix + `正在结算 ${eventLog.location(ctx.movingZone)}：${names(ctx.movingUnits)}。当前位置已激活攻击，必须点击高亮目的地继续移出，不能在此停止。`
+      return prefix + `正在结算 ${eventLog.location(ctx.movingZone)}：${names(ctx.movingUnits)}。${ctx.groupStarted ? "点击选中单位可让它停止移动；" : "可多选同堆叠单位一起移动；"}点击高亮目的地，或“停止队伍”。本堆叠结算完才能选择下一处。`
+    }
     if (ctx.attackingUnits?.length) return prefix + `参战单位：${names(ctx.attackingUnits)}。可继续选择单位，然后点击高亮的攻击目标。`
     if (ctx.selectionMode && ctx.advanceZone) return prefix + "请选择本场战斗的幸存参战单位推进，或点击“结束推进”。"
     if (game.actionContext.stage === "activation") return prefix + `剩余 ${remaining} CV；请先完成所有移动/战斗地点的激活，再点击“结束激活”。提交前可点击“回退”。`
+    if (ctx.stage === "movement" && ctx.movingZone && ctx.movingUnits) return prefix + `正在结算 ${eventLog.location(ctx.movingZone)}，请选择该堆叠剩余单位移动；不再移动则点击“完成本堆叠”。其他堆叠暂不可操作。`
+    if (ctx.stage === "movement" && ctx.movingUnits && !ctx.moveZones.length) return prefix + "所有移动堆叠已结算，请点击“结束移动”进入攻击结算。"
     if (game.actionContext.stage === "movement") return prefix + (game.actionContext.movingUnit
       ? `请继续移动选中单位，或点击“结束该单位移动”；所有移动结束后点击“结束移动”。`
-      : "点击移动标记展开部队，选择一个或多个单位后点击高亮目的地；停止队伍后继续其他移动，最后点击“结束移动”进入战斗。")
+      : `还有 ${ctx.moveZones.length} 个移动堆叠待结算。点击一个移动标记，再选择一个或多个单位移动；完成本堆叠后才能选择下一处。`)
     if (game.actionContext.stage === "combat") return prefix + "点击攻击标记展开部队，选择参战单位，再点击高亮目标并确认攻击；完成后点击“提交行动”。掷骰后的结果不可回退。"
     if (game.actionContext.mode === "sr") return prefix + (has("redeploy")
       ? `剩余 ${remaining} CV；请选择可调动的单位，再点击高亮目的地；完成后点击“提交行动”。`
@@ -428,7 +433,7 @@ function action(game, current, verb, argument) {
   const seed = game.seed, phase = game.phase, round = game.actionRound
   const reversible = new Set(["ops", "sr", "special", "event", "activate_move", "activate_combat", "end_activation",
     "move", "end_unit", "end_move_space", "end_movement", "redeploy", "advance", "repair", "take_loss", "retreat", "eliminate_unit",
-    "select_move", "move_stack", "select_attacker", "choose_attack_target", "cancel_attack", "end_advance"])
+    "select_move_space", "select_move", "move_stack", "select_attacker", "choose_attack_target", "cancel_attack", "end_advance"])
   if (reversible.has(verb)) core.pushUndo(game)
   else core.clearUndo(game)
   const result = performAction(game, current, verb, argument)

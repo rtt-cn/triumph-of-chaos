@@ -28,6 +28,7 @@ header, aside { color: #191c1d; }
 .activation-marker { position: absolute; translate: 8px -44px; width: 34px; height: 34px; padding: 0; display: grid; place-items: center; border: 2px solid #f5efdb; border-radius: 2px; box-shadow: 2px 2px 3px #0009; font: bold 12px system-ui; color: white; pointer-events: auto; cursor: pointer; z-index: 900; }
 .activation-marker.move { background: #19682d; }
 .activation-marker.attack { background: #ad211e; }
+.activation-marker:disabled { opacity: .5; cursor: default; }
 .activation-marker.resolving, .activation-marker:focus-visible { outline: 3px solid #ffe34d; }
 .card.pending { outline: 4px solid #ffe34d; }
 #sidebar { display: grid; gap: 10px; width: min(100%, 1200px); margin: 12px auto; padding: 0 12px; box-sizing: border-box; }

@@ -17,6 +17,42 @@ function game() {
   g.control["zone-036"]=g.control["zone-056"]="WHITE"
   act(g,"ops","action-red-10");return g
 }
+test("OPS stacks: combat activation requires an adjacent enemy unit",()=>{
+ const g=game();assert.ok(actions(g).activate_move.includes('zone-001'))
+ assert.equal(actions(g).activate_combat.includes('zone-001'),false)
+ assert.ok(actions(g).activate_combat.includes('zone-002'))
+ const before=structuredClone(g);assert.throws(()=>act(g,'activate_combat','zone-001'),/Illegal/);assert.deepEqual(g,before)
+})
+test("OPS stacks: resolve every activated stack before combat and lock the current origin",()=>{
+ const g=game();act(g,'activate_move','zone-001');act(g,'activate_move','zone-002');act(g,'end_activation')
+ assert.equal(actions(g).end_movement,undefined);assert.equal(actions(g).select_attacker,undefined)
+ act(g,'select_move_space','zone-001');assert.equal(g.actionContext.movingZone,'zone-001')
+ act(g,'select_move','m1');act(g,'select_move','m2')
+ assert.throws(()=>act(g,'select_move','a1'),/Illegal/)
+ assert.throws(()=>act(g,'select_move_space','zone-002'),/Illegal/)
+ act(g,'move_stack',actions(g).move_stack.find(to=>to!=='zone-002'));act(g,'end_unit')
+ assert.deepEqual(g.actionContext.moveZones,['zone-002']);assert.equal(actions(g).end_movement,undefined)
+ act(g,'select_move_space','zone-002');act(g,'select_move','a1');act(g,'select_move','a2')
+ act(g,'end_unit');assert.deepEqual(g.actionContext.moveZones,[]);assert.equal(actions(g).end_movement,1)
+ act(g,'end_movement');assert.equal(g.actionContext.stage,'combat')
+})
+test("OPS stacks: deselecting units does not abandon an unfinished origin",()=>{
+ const g=game();act(g,'activate_move','zone-001');act(g,'activate_move','zone-002');act(g,'end_activation')
+ act(g,'select_move','m1');act(g,'select_move','m1')
+ assert.equal(g.actionContext.movingZone,'zone-001')
+ assert.throws(()=>act(g,'select_move','a1'),/Illegal/)
+ act(g,'select_move','m1');act(g,'end_unit')
+ assert.ok(actions(g).select_move.includes('m2'));assert.equal(actions(g).select_move.includes('a1'),false)
+ const before=structuredClone(g);act(g,'end_move_space');act(g,'undo');assert.deepEqual(g,before)
+ act(g,'end_move_space');act(g,'select_move_space','zone-002');assert.ok(actions(g).select_move.includes('a1'))
+})
+test("OPS stacks: a group passing through an attack activation must leave before stopping",()=>{
+ const g=game();act(g,'activate_move','zone-001');act(g,'activate_combat','zone-002');act(g,'end_activation')
+ act(g,'select_move','m1');act(g,'move_stack','zone-002')
+ assert.equal(actions(g).end_unit,undefined);assert.deepEqual(actions(g).select_move,[])
+ assert.equal(actions(g).end_movement,undefined);assert.match(rules.view(g,'RED').prompt,/不能在此停止/)
+ act(g,'move_stack','zone-001');assert.equal(actions(g).end_unit,1)
+})
 test("PoG selection: select a movement stack, move all selected units, undo selection and movement",()=>{
  const g=game();act(g,"activate_move","zone-001");act(g,"end_activation")
  act(g,"select_move","m1");const one=structuredClone(g);act(g,"select_move","m2")

@@ -20,7 +20,8 @@ const act = (g, verb, arg) => rules.action(g, g.active, verb, arg)
 const actions = g => rules.view(g, g.active).actions
 test("OPS sequence: finish all activation before movement, and all movement before combat", () => {
   const g = scenario()
-  act(g, "ops", "action-red-10"); act(g, "activate_move", "zone-001"); act(g, "activate_combat", "zone-037")
+  g.pieces.find(p => p.id === "r3").zone_id = "zone-056"
+  act(g, "ops", "action-red-10"); act(g, "activate_move", "zone-001"); act(g, "activate_combat", "zone-056")
   assert.equal(actions(g).move, undefined); assert.equal(actions(g).attack, undefined)
   assert.throws(() => act(g, "move", "r1|zone-002"), /Illegal/)
   act(g, "end_activation")
@@ -30,6 +31,8 @@ test("OPS sequence: finish all activation before movement, and all movement befo
   assert.ok(actions(g).move.every(token => token.startsWith("r1|")))
   act(g, "end_unit")
   assert.ok(actions(g).move.every(token => !token.startsWith("r1|")))
+  assert.equal(actions(g).end_movement, undefined)
+  act(g, "end_move_space")
   act(g, "end_movement")
   assert.deepEqual(g.actionContext.moveZones, [])
   assert.equal(actions(g).move, undefined); assert.equal(actions(g).activate_move, undefined)
