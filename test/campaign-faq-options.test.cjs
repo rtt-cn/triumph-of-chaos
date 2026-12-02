@@ -151,6 +151,7 @@ test("campaign FAQ: Finnish troops cannot use a confirmed Road 2 in RTT operatio
   game.control["zone-285"] = game.control["zone-286"] = "WHITE"
   rules.action(game, "WHITE", "ops", "action-white-03")
   rules.action(game, "WHITE", "activate_move", "zone-285")
+  rules.action(game, "WHITE", "end_activation")
   assert.equal(rules.view(game, "WHITE").actions.move.includes("finn|zone-286"), false)
 })
 

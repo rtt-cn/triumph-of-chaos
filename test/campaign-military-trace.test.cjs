@@ -1,4 +1,5 @@
 "use strict"
+const { assignCombatLosses } = require("./support/combat-actions.cjs")
 const test = require("node:test")
 const { assert, subject } = require("./support/contract.cjs")
 
@@ -27,13 +28,19 @@ function militaryTrace(seed) {
   rules.action(game, "WHITE", "pass")
   rules.action(game, "RED", "ops", "action-red-10")
   rules.action(game, "RED", "activate_move", "zone-001")
+  rules.action(game, "RED", "end_activation")
   rules.action(game, "RED", "move", "red-army|zone-002")
+  if (game.actionContext.stage === "movement") rules.action(game, "RED", "end_movement")
   rules.action(game, "RED", "done")
   rules.action(game, "WHITE", "pass")
   rules.action(game, "RED", "ops", "action-red-11")
   rules.action(game, "RED", "activate_combat", "zone-002")
+  rules.action(game, "RED", "end_activation")
+  rules.action(game, "RED", "end_movement")
   rules.action(game, "RED", "attack", "zone-002|zone-036")
+  assignCombatLosses(rules, game)
   rules.action(game, "RED", "advance", "red-army|zone-036")
+  if (game.actionContext.stage === "movement") rules.action(game, "RED", "end_movement")
   rules.action(game, "RED", "done")
   const battle = structuredClone(game.combatLog)
   for (let step = 0; step < 10000 && game.result === null; step++) {

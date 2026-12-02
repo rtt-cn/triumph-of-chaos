@@ -1,4 +1,5 @@
 "use strict"
+const { assignCombatLosses } = require("./support/combat-actions.cjs")
 const test = require("node:test")
 const assert = require("node:assert/strict")
 const rules = require("../rules.js")
@@ -25,8 +26,11 @@ for (const [attacker, faction, canonical] of [["WHITE", "CENTRAL_POWERS", "Centr
     game.control["zone-036"] = defender
     rules.action(game, attacker, "ops", card)
     rules.action(game, attacker, "activate_combat", "zone-001")
+    rules.action(game, attacker, "end_activation")
+    rules.action(game, attacker, "end_movement")
     assert.ok(rules.view(game, attacker).actions.attack.includes("zone-001|zone-002"))
     rules.action(game, attacker, "attack", "zone-001|zone-002")
+    assignCombatLosses(rules, game)
     assert.equal(game.politics.fcm[canonical].control, defender)
     assert.equal(game.politics.fcm[canonical].position, `${defender}_CONTROL`)
     for (const unit of game.pieces.filter(p => p.faction === faction)) {
@@ -37,6 +41,7 @@ for (const [attacker, faction, canonical] of [["WHITE", "CENTRAL_POWERS", "Centr
     const actions = rules.view(game, defender).actions
     assert.ok(actions.retreat.length > 0)
     rules.action(game, defender, "retreat", actions.retreat[0])
+    rules.action(game, defender, "done_retreat")
     assert.equal(game.active, attacker)
     assert.equal(game.result, null)
   })
@@ -54,7 +59,10 @@ test("campaign: political ownership supplies missing paper-unit allegiance for a
   game.control["zone-001"] = "WHITE"; game.control["zone-002"] = "RED"; game.control["zone-036"] = "RED"
   rules.action(game, "WHITE", "ops", "action-white-10")
   rules.action(game, "WHITE", "activate_combat", "zone-001")
+  rules.action(game, "WHITE", "end_activation")
+  rules.action(game, "WHITE", "end_movement")
   rules.action(game, "WHITE", "attack", "zone-001|zone-002")
+  assignCombatLosses(rules, game)
   assert.equal(game.active, "RED")
   assert.equal(game.politics.fcm["Central Powers"].control, "RED")
   assert.ok(rules.view(game, "RED").actions.retreat.length)

@@ -153,6 +153,8 @@ test("combat integration: out-of-supply attacker takes the printed two-column pe
   game.control["zone-036"] = "WHITE"
   rules.action(game, "RED", "ops", "action-red-10")
   rules.action(game, "RED", "activate_combat", "zone-002")
+  rules.action(game, "RED", "end_activation")
+  rules.action(game, "RED", "end_movement")
   rules.action(game, "RED", "attack", "zone-002|zone-036")
   assert.equal(game.combatLog[0].attackerShift, -2)
   assert.equal(game.combatLog[0].attackerColumn, 5)
@@ -177,6 +179,8 @@ test("optional White Tide changes a qualifying WHITE cavalry attack in RTT comba
     game.control["zone-002"] = "RED"
     rules.action(game, "WHITE", "ops", "action-white-03")
     rules.action(game, "WHITE", "activate_combat", "zone-036")
+    rules.action(game, "WHITE", "end_activation")
+    rules.action(game, "WHITE", "end_movement")
     rules.action(game, "WHITE", "attack", "zone-036|zone-002")
     return game.combatLog[0]
   }

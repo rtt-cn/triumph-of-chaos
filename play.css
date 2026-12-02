@@ -20,6 +20,13 @@ header, aside { color: #191c1d; }
 .piece.unmatched.white { background: #f4e8c9; }
 .piece.highlight { outline: 2px solid #7cff00; }
 .piece.selected, .piece.menu-selected, .piece:focus-visible { outline: 3px solid #00ecff; }
+.piece.selected { rotate: -12deg; z-index: 1101 !important; outline: 3px solid #ffe34d; box-shadow: 0 0 0 5px #151515b3; }
+.map-space.destination { border-color: #7cff00; background: #7cff004d; box-shadow: 0 0 0 3px #14270dcc; }
+.map-space.move-activated::after, .map-space.combat-activated::after { position: absolute; left: 22px; top: -28px; width: 34px; height: 34px; display: grid; place-items: center; border: 2px solid #f5efdb; border-radius: 2px; box-shadow: 2px 2px 3px #0009; font: bold 12px system-ui; color: white; pointer-events: none; }
+.map-space.move-activated::after { content: "移动"; background: #19682d; }
+.map-space.combat-activated::after { content: "攻击"; background: #ad211e; }
+.map-space.resolving::after { outline: 3px solid #ffe34d; }
+.card.pending { outline: 4px solid #ffe34d; }
 #sidebar { display: grid; gap: 10px; width: min(100%, 1200px); margin: 12px auto; padding: 0 12px; box-sizing: border-box; }
 .panel, .aid-panel { border: 1px solid #4d575a; background: #262c2d; }
 .panel { padding: 10px; }
@@ -27,6 +34,8 @@ header, aside { color: #191c1d; }
 #toolbar #hand-button, #toolbar #map-button, #toolbar #aids-button { padding: 0 9px; font-size: 14px; }
 #actions { clear: both; float: none; flex-direction: row; justify-content: start; max-height: 25dvh; overflow-y: auto; }
 #actions:empty { display: none; }
+#toc-current-player { float: right; margin: 6px 8px; max-width: calc(100% - 16px); }
+#toc-current-player:disabled { opacity: .6; cursor: default; }
 .action-button { padding: 4px 8px; text-align: left; white-space: normal; border: 1px solid #899394; background: #445056; color: white; cursor: pointer; }
 .action-button:hover { background: #5c6c70; }
 #hand, #political-cards, #reserve-pieces { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -42,7 +51,16 @@ header, aside { color: #191c1d; }
 #toc-menu button { display: block; width: 100%; text-align: left; padding: 5px 8px; white-space: normal; color: inherit; border: 0; background: transparent; outline: none; }
 #toc-menu button:focus-visible { outline: 2px solid #1874b4; outline-offset: -2px; }
 #toc-menu button:disabled { color: #666; }
-#card-preview { position: fixed; left: 8px; top: 70px; z-index: 799; width: min(215px, 32vw); max-height: 65vh; object-fit: contain; pointer-events: none; }
+#card-preview { position: fixed; z-index: 799; object-fit: contain; pointer-events: none; filter: drop-shadow(0 5px 12px #0009); }
+#card-preview.pinned { pointer-events: auto; cursor: zoom-out; }
+.toc-log-link { color: #154c8a; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.toc-log-link:hover, .toc-log-link:focus-visible { color: #9a201d; }
+.log-focus { animation: toc-log-focus 1.8s ease-in-out; z-index: 1100 !important; }
+@keyframes toc-log-focus {
+  0%, 40%, 80% { outline: 5px solid #00e5ff; box-shadow: 0 0 0 9px #0008, 0 0 24px #00e5ff; }
+  20%, 60%, 100% { outline: 3px solid #fff; box-shadow: 0 0 0 5px #0008; }
+}
+@media (prefers-reduced-motion: reduce) { .log-focus { animation-timing-function: step-end; } }
 #status { color: #111; background: #f4ead3; }
 #status:empty { display: none; }
 #aids { display: grid; gap: 10px; }
@@ -70,4 +88,4 @@ img.aid-piece, .aid-stack img { filter: drop-shadow(1px 2px 1px #0009); }
 .aid-badge { color: white; background: #252726; font-size: clamp(8px, 1.5vw, 12px); font-weight: 600; text-align: center; border-radius: 3px; padding: 0 2px; pointer-events: none; }
 .aid-stack .aid-badge { position: absolute; right: 0; bottom: 0; }
 @media (max-width: 640px) { .card { width: 86px; } #sidebar { padding: 0 6px; } }
-@media (hover: none) { #card-preview { display: none; } }
+@media (hover: none) { #card-preview:not(.pinned) { display: none; } }

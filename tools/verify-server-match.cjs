@@ -159,10 +159,14 @@ async function main() {
         activated.view.control[move.to] === "WHITE" && !activated.view.pieces.some(other => other.zone_id === move.to && (other.side || other.camp) !== "WHITE"))))
   assert(moveFrom, "No legal WHITE movement activation was found on the deployed paper map")
   send(white, activated, "activate_move", moveFrom)
+  const readyToMove = await waitState(white, view => view.actionContext?.moveZones?.includes(moveFrom) && view.actions?.end_activation === 1, "activation complete")
+  send(white, readyToMove, "end_activation")
   const movement = await waitState(white, view => view.actionContext?.moveZones?.includes(moveFrom) && view.actions?.move?.length > 0, "WHITE legal movement")
   send(white, movement, "move", movement.view.actions.move[0])
-  const moved = await waitState(white, view => view.log?.some(line => /WHITE moved/.test(line)) && view.actions?.done === 1, "WHITE movement persisted")
-  send(white, moved, "done")
+  const moved = await waitState(white, view => view.log?.some(line => /WHITE moved/.test(line)) && view.actions?.end_movement === 1, "WHITE movement persisted")
+  send(white, moved, "end_movement")
+  const readyToFinish = await waitState(white, view => view.actionContext?.stage === "combat" && view.actions?.done === 1, "movement complete")
+  send(white, readyToFinish, "done")
   const redSecond = await waitState(red, view => view.phase === "action" && view.actionRound === 2 && view.actions?.pass === 1, "RED second action")
   send(red, redSecond, "pass")
   await waitState(white, view => view.phase === "action" && view.actionRound === 3 && view.actions?.pass === 1, "third action round")
@@ -183,7 +187,7 @@ async function main() {
   assert(Object.keys(state.playedCards?.WHITE || {}).length && Object.keys(state.playedCards?.RED || {}).length,
     "Played event identities were not persisted")
   const report = { status: "passed", gameId, accounts: names, actions: replay.filter(row =>
-    ["bid", "select_pc", "political_choice", "skip_choice", "event", "event_choice", "ops", "activate_move", "move", "done", "pass"].includes(row.action)),
+    ["bid", "select_pc", "political_choice", "skip_choice", "event", "event_choice", "ops", "activate_move", "end_activation", "move", "end_movement", "done", "pass"].includes(row.action)),
     playedCards: state.playedCards, finalActive: state.active, finalPhase: state.phase, actionRound: state.actionRound, databasePath }
   fs.writeFileSync(path.join(root, "data/server-match-smoke.json"), JSON.stringify(report, null, 2) + "\n")
   process.stdout.write(JSON.stringify(report, null, 2) + "\n")

@@ -33,6 +33,7 @@ function utility(game, verb, argument) {
 function choose(game, actions, seen = new Set()) {
   const candidates = []
   for (const [verb, allowed] of Object.entries(actions || {})) {
+    if (verb === "undo") continue // Rollback is tested separately; a forward campaign must not undo its trace.
     const argumentsList = Array.isArray(allowed) ? allowed : allowed === 1 ? [undefined] : []
     for (const argument of argumentsList) {
       const verbNovel = !seen.has(`verb:${verb}`)

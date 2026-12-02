@@ -56,7 +56,12 @@ function drawToHand(game, side, handSize) {
     if (!game.actionDecks[side].length) {
       const recycled = game.discard[side].splice(0)
       if (!recycled.length) break
-      game.actionDecks[side].push(...recycled.map(id => cards.getCard(id)).filter(Boolean))
+      game.actionDecks[side].push(...recycled.map(id => {
+        const card = cards.getCard(id)
+        if (!card) return null
+        const { handler, ...savedCard } = card
+        return savedCard
+      }).filter(Boolean))
       shuffleInGame(game, game.actionDecks[side])
       game.log.push(`• ${side} reshuffled ${recycled.length} discarded action cards into its draw pile.`)
     }
@@ -166,7 +171,7 @@ function visiblePolitics(game, viewer) {
     revealed, selected: visible,
     table: { selected, discard, influence: revealed ? game.politics.influence : undefined } }
 }
-function legalActions(game) {
+function availableActions(game) {
   if (game.phase === "political_choice") return politicalChoices.legal(game)
   if (game.phase === "preparation") return { next: 1 }
   if (game.phase === "logistics") {
@@ -201,10 +206,62 @@ function legalActions(game) {
   }
   return {}
 }
+function legalActions(game) {
+  const actions = availableActions(game)
+  const previous = game.undo?.at(-1)
+  if (previous && previous.active === game.active && previous.turn === game.turn &&
+    previous.phase === game.phase && previous.actionRound === game.actionRound) actions.undo = 1
+  return actions
+}
+function playerPrompt(game, current, visible) {
+  const phases = { preparation: "准备阶段", politics: "政治竞价", political_select: "选择政治牌",
+    political_choice: "政治牌结算", action: "行动阶段", logistics: "后勤阶段" }
+  const heading = `第 ${game.turn} 回合 · ${phases[game.phase] || game.phase}`
+  if (game.result) return `游戏结束：${game.result}`
+  if (current !== game.active) return `${heading}：等待 ${game.active} 操作。`
+  const a = visible.actions || {}, has = key => Array.isArray(a[key]) ? a[key].length > 0 : a[key] === 1
+  const prefix = `${heading} · ${game.active}：`
+  if (game.combat?.pendingLoss) {
+    const loss = game.combat.pendingLoss
+    return prefix + (has("take_loss")
+      ? `请点击高亮单位承受损失，剩余 ${loss.remaining} / ${loss.total}；确认前可回退。`
+      : "损失分配完毕，请点击“确认损失”继续；确认前可回退修改。")
+  }
+  if (has("eliminate_unit")) return prefix + "请逐个处理撤退；无合法退路的单位须由你点击移除。"
+  if (has("done_retreat")) return prefix + "撤退处理完毕，请点击“确认撤退”；确认前可回退修改。"
+  if (has("bid")) return prefix + `请选择一张行动牌，投入 ${visible.politicalBox} 政治区进行竞价；牌面在揭示前对对手保密。`
+  if (has("select_pc")) return prefix + `请在政治牌区选择一张 ${visible.politicalBox} 政治牌。`
+  if (has("retreat")) return prefix + "请选择需要撤退的单位，再点击高亮的撤退地点。"
+  if (has("event_choice")) return prefix + "请为刚打出的事件选择目标单位、地点或效果；可用选项已高亮。"
+  if (has("political_choice")) return prefix + "请选择高亮的政治效果目标，或使用顶栏的政治结算选项。"
+  if (has("skip_choice")) return prefix + "当前政治效果没有可用目标，请点击 Skip unavailable choice 继续。"
+  if (game.phase === "action" && game.actionContext) {
+    const remaining = game.actionContext.remainingCV
+    if (game.actionContext.stage === "activation") return prefix + `剩余 ${remaining} CV；请先完成所有移动/战斗地点的激活，再点击“结束激活”。提交前可点击“回退”。`
+    if (game.actionContext.stage === "movement") return prefix + (game.actionContext.movingUnit
+      ? `请继续移动选中单位，或点击“结束该单位移动”；所有移动结束后点击“结束移动”。`
+      : "请选择已激活的单位，再点击高亮目的地；逐单位完成移动，最后点击“结束移动”进入战斗。")
+    if (game.actionContext.stage === "combat") return prefix + "请选择已激活的战斗地点，再点击高亮目标进攻；完成后点击“提交行动”。掷骰后的结果不可回退。"
+    if (game.actionContext.mode === "sr") return prefix + (has("redeploy")
+      ? `剩余 ${remaining} CV；请选择可调动的单位，再点击高亮目的地；完成后点击“提交行动”。`
+      : "没有可用的战略调动，请点击“提交行动”结束本牌。")
+    const steps = []
+    if (has("activate_move") || has("activate_combat")) steps.push("点击高亮地点，激活移动或战斗")
+    if (has("move")) steps.push("选择已激活的单位，再点击高亮目的地移动")
+    if (has("attack")) steps.push("选择战斗出发地，再点击高亮目标进攻")
+    if (has("advance")) steps.push("选择单位并点击高亮地点进行战后推进")
+    return prefix + `剩余 ${remaining} CV；${steps.length ? steps.join("；") + "；" : ""}完成后点击“提交行动”。`
+  }
+  if (game.phase === "action") return prefix + (has("ops")
+    ? "请选择一张行动牌，再选择事件（Event）、行动（OPS）、战略调动（SR）或补充（RS）；也可点击 End action 结束本轮。"
+    : "当前没有可打出的行动牌；请选择可用的特殊行动，或点击 End action 结束本轮。")
+  if (game.phase === "logistics") return prefix + (has("repair")
+    ? "点击高亮的减员单位进行补充，完成后点击 Continue。" : "补给与补充已处理，请点击 Continue 继续。")
+  return prefix + "请点击 Continue 开始下一阶段。"
+}
 function view(game, current) {
   const result = {
-    active: game.active, log: game.log, prompt: game.result ? `Game over: ${game.result}` :
-      current === game.active ? `${game.phase}: ${game.active} to act.` : `Waiting for ${game.active}.`,
+    active: game.active, log: game.log,
     turn: game.turn, phase: game.phase, actionRound: game.actionRound, politicalBidIndex: game.politicalBidIndex,
     options: game.options, result: game.result, control: game.control, pieces: game.pieces,
     resources: game.resources, vcMarkers: game.vcMarkers, vp: game.vp,
@@ -212,12 +269,14 @@ function view(game, current) {
     handCounts: { RED: game.hands?.RED?.length || 0, WHITE: game.hands?.WHITE?.length || 0 },
     politics: visiblePolitics(game, current), actionContext: game.actionContext || null,
     combatLog: game.combatLog || [], replacementSteps: game.replacementSteps || { RED: 0, WHITE: 0 },
+    combat: game.combat || null,
     reinforcementTrack: game.reinforcementTrack, strategicReserve: game.strategicReserve,
     deployedReinforcements: game.deployedReinforcements, noAct: game.noAct
   }
   if (game.phase === "politics") result.politicalBox = politics.BOXES[Math.floor(game.politicalBidIndex / 2)]
   if (game.phase === "political_select") result.politicalBox = game.politics.selectionQueue[0]?.box
   if (current === game.active && game.result === null) result.actions = legalActions(game)
+  result.prompt = playerPrompt(game, current, result)
   return result
 }
 
@@ -357,6 +416,21 @@ function resolveLogistics(game) {
 }
 
 function action(game, current, verb, argument) {
+  if (game.result !== null || current !== game.active) throw new Error("Not the active player")
+  const advertised = legalActions(game)[verb]
+  if (advertised === undefined || advertised === 0 || Array.isArray(advertised) && !advertised.includes(argument)) throw new Error("Illegal action")
+  if (verb === "undo") return core.popUndo(game)
+  const seed = game.seed, phase = game.phase, round = game.actionRound
+  const reversible = new Set(["ops", "sr", "special", "event", "activate_move", "activate_combat", "end_activation",
+    "move", "end_unit", "end_move_space", "end_movement", "redeploy", "advance", "repair", "take_loss", "retreat", "eliminate_unit"])
+  if (reversible.has(verb)) core.pushUndo(game)
+  else core.clearUndo(game)
+  const result = performAction(game, current, verb, argument)
+  if (game.seed !== seed || game.active !== current || game.phase !== phase || game.actionRound !== round || game.result !== null)
+    core.clearUndo(game)
+  return result
+}
+function performAction(game, current, verb, argument) {
   if (game.result !== null || current !== game.active) throw new Error("Not the active player")
   const advertised = legalActions(game)[verb]
   if (advertised === undefined || advertised === 0 || Array.isArray(advertised) && !advertised.some(value => JSON.stringify(value) === JSON.stringify(argument)))
