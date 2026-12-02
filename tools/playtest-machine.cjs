@@ -9,7 +9,9 @@ const hash = value => crypto.createHash("sha256").update(JSON.stringify(value)).
 const key = (verb, argument) => `${verb}|${argument === undefined ? "" : String(argument)}`
 function utility(game, verb, argument) {
   const base = { retreat: 120, advance: 115, event_choice: 110, political_choice: 105, skip_choice: 0,
-    attack: 100, move: 85, redeploy: 70, repair: 80, activate_combat: 63, activate_move: 62,
+    attack: 100, move: 85, move_stack: 85, choose_attack_target: 100, confirm_attack: 100,
+    select_move: 50, select_attacker: 60, end_unit: -10, end_move_space: -20, end_advance: -20,
+    redeploy: 70, repair: 80, activate_combat: 63, activate_move: 62,
     bid: 40, event: 39, ops: 38, sr: 37, rs: 36, special: 30, pass: -50, next: 0, done: -100 }
   let score = base[verb] ?? 0
   const card = data.cardFaces.find(item => item.id === argument)
@@ -33,9 +35,12 @@ function utility(game, verb, argument) {
 function choose(game, actions, seen = new Set()) {
   const candidates = []
   for (const [verb, allowed] of Object.entries(actions || {})) {
-    if (verb === "undo") continue // Rollback is tested separately; a forward campaign must not undo its trace.
+    if (verb === "undo" || verb === "cancel_attack") continue // Forward campaigns do not undo or cancel selections.
+    if (verb === "move" && actions.select_move || verb === "attack" && actions.select_attacker) continue
     const argumentsList = Array.isArray(allowed) ? allowed : allowed === 1 ? [undefined] : []
     for (const argument of argumentsList) {
+      if (verb === "select_move" && game.actionContext?.movingUnits?.includes(argument) ||
+          verb === "select_attacker" && game.actionContext?.attackingUnits?.includes(argument)) continue
       const verbNovel = !seen.has(`verb:${verb}`)
       const actionNovel = !seen.has(key(verb, argument))
       const score = (verbNovel ? 1000000 : actionNovel ? 1000 : 0) + utility(game, verb, argument)

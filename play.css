@@ -1,6 +1,7 @@
 :root { color-scheme: dark; font: 15px/1.4 system-ui, sans-serif; }
 body { margin: 0; background: #191c1d; color: #ece9df; }
 header, aside { color: #191c1d; }
+#prompt { white-space: normal; overflow-wrap: anywhere; }
 #mapwrap, #map { width: 2670px; height: 2070px; }
 #map { background: #8b846e url("assets/maps/ToCv2%20Map%20Reduced%20v3.jpg") center/100% 100% no-repeat; }
 #map.hide-pieces :is(#pieces, #track-markers) { display: none; }
@@ -11,6 +12,7 @@ header, aside { color: #191c1d; }
 .map-space:hover, .map-space:focus-visible { border-color: #fff; }
 .map-space.highlight { border-color: #ffef00; box-shadow: 0 0 3px #000, inset 0 0 3px #000; cursor: pointer; }
 .map-space.destination { z-index: 2000; }
+.map-space.attack-target { z-index: 2000; outline: 3px solid #00ecff; pointer-events: none; }
 .map-space.selected, .map-space.menu-selected { border-color: #00ecff; }
 .piece { display: grid; place-items: center; height: 30px; border: 0; outline: 1px solid #171717; background: #d9d1b5; color: #111; font-size: 10px; white-space: normal; line-height: 1; padding: 0 !important; box-shadow: 1px 2px 3px #0009; cursor: pointer; }
 #pieces .piece { translate: -50% -50%; }
@@ -22,10 +24,11 @@ header, aside { color: #191c1d; }
 .piece.selected, .piece.menu-selected, .piece:focus-visible { outline: 3px solid #00ecff; }
 .piece.selected { rotate: -12deg; z-index: 1101 !important; outline: 3px solid #ffe34d; box-shadow: 0 0 0 5px #151515b3; }
 .map-space.destination { border-color: #7cff00; background: #7cff004d; box-shadow: 0 0 0 3px #14270dcc; }
-.map-space.move-activated::after, .map-space.combat-activated::after { position: absolute; left: 22px; top: -28px; width: 34px; height: 34px; display: grid; place-items: center; border: 2px solid #f5efdb; border-radius: 2px; box-shadow: 2px 2px 3px #0009; font: bold 12px system-ui; color: white; pointer-events: none; }
-.map-space.move-activated::after { content: "移动"; background: #19682d; }
-.map-space.combat-activated::after { content: "攻击"; background: #ad211e; }
-.map-space.resolving::after { outline: 3px solid #ffe34d; }
+#activation-markers { position: absolute; inset: 0; pointer-events: none; }
+.activation-marker { position: absolute; translate: 8px -44px; width: 34px; height: 34px; padding: 0; display: grid; place-items: center; border: 2px solid #f5efdb; border-radius: 2px; box-shadow: 2px 2px 3px #0009; font: bold 12px system-ui; color: white; pointer-events: auto; cursor: pointer; z-index: 900; }
+.activation-marker.move { background: #19682d; }
+.activation-marker.attack { background: #ad211e; }
+.activation-marker.resolving, .activation-marker:focus-visible { outline: 3px solid #ffe34d; }
 .card.pending { outline: 4px solid #ffe34d; }
 #sidebar { display: grid; gap: 10px; width: min(100%, 1200px); margin: 12px auto; padding: 0 12px; box-sizing: border-box; }
 .panel, .aid-panel { border: 1px solid #4d575a; background: #262c2d; }

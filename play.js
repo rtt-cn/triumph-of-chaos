@@ -8,7 +8,9 @@ const spacesByNumber = new Map(data.spaces.map(space => [space.printed_number, s
 const cardActions = { bid: "Commit political bid", select_pc: "Select political card", event: "Play event",
   ops: "Play for operations", sr: "Strategic redeployment", rs: "Replacement steps" }
 const actionNames = { next: "Continue", pass: "End action", done: "提交行动", undo: "回退", end_activation: "结束激活",
-  end_movement: "结束移动", end_unit: "结束该单位移动", end_move_space: "结束该地点移动", activate_move: "Activate movement",
+  end_movement: "结束移动", end_unit: "停止队伍", end_move_space: "结束该地点移动", activate_move: "Activate movement",
+  select_move: "选择移动单位", move_stack: "移动队伍", select_attacker: "选择攻击单位",
+  choose_attack_target: "选择攻击目标", confirm_attack: "攻击", cancel_attack: "重新选择", end_advance: "结束推进",
   activate_combat: "Activate combat", move: "Move", attack: "Attack", retreat: "Retreat", advance: "Advance",
   redeploy: "Strategic redeploy", repair: "Repair", special: "Special action",
   take_loss: "承受损失", done_losses: "确认损失", done_retreat: "确认撤退", eliminate_unit: "无路可退：移除单位",
@@ -24,16 +26,19 @@ function tocChoices() {
   const result = { cards: new Map(), pieces: new Map(), spaces: new Map(), routes: new Map(), other: [] }
   for (const [verb, values] of Object.entries(view.actions || {})) {
     if (!values) continue
+    if (verb === "move" && view.actionContext?.movingUnits || verb === "attack" && view.actionContext?.attackingUnits) continue
     for (const argument of Array.isArray(values) ? values : [undefined]) {
       const choice = { verb, argument }
       if (Object.hasOwn(cardActions, verb) && cardFaces.has(argument)) {
         tocAddChoice(result.cards, argument, choice)
+      } else if (verb === "move_stack" || verb === "choose_attack_target") {
+        tocAddChoice(result.routes, verb === "move_stack" ? "move-stack" : "attack-stack", { ...choice, destination: tocDisplayZone(argument) })
       } else if (routeActions.has(verb)) {
         const [source, destination] = argument.split("|").map(tocDisplayZone)
         if (tocUI.zoneElements.has(destination) && (tocUI.zoneElements.has(source) || tocPieceIsVisible(source)))
           tocAddChoice(result.routes, source, { ...choice, destination })
         else result.other.push(choice)
-      } else if (["repair", "take_loss", "eliminate_unit"].includes(verb)) {
+      } else if (["repair", "take_loss", "eliminate_unit", "select_move", "select_attacker"].includes(verb)) {
         if (tocPieceIsVisible(argument)) tocAddChoice(result.pieces, argument, choice)
         else result.other.push(choice)
       } else if ((verb === "activate_move" || verb === "activate_combat" || verb === "political_choice") && tocUI.zoneElements.has(tocDisplayZone(argument))) {
@@ -137,7 +142,8 @@ function tocHighlight() {
     const active = tocUI.choices.spaces.has(zone) || tocUI.choices.routes.has(zone)
     button.classList.toggle("highlight", destinations.size ? destinations.has(zone) : active)
     button.classList.toggle("destination", destinations.has(zone))
-    button.classList.toggle("selected", zone === tocUI.selected)
+    button.classList.toggle("selected", zone === tocUI.selected || zone === view.actionContext?.attackTarget)
+    button.classList.toggle("attack-target", zone === view.actionContext?.attackTarget)
     button.classList.toggle("move-activated", !!view.actionContext?.moveZones?.includes(zone))
     button.classList.toggle("combat-activated", !!view.actionContext?.combatZones?.includes(zone))
     button.classList.toggle("resolving", view.actionContext?.movingZone === zone || view.combat?.battle?.from === zone)
@@ -145,8 +151,9 @@ function tocHighlight() {
   for (const stack of tocUI.stacks.values()) for (const { piece, button } of stack) {
     const legal = tocUI.choices.pieces.has(piece.id) || tocUI.choices.routes.has(piece.id)
     button.classList.toggle("highlight", legal || destinations.has(tocDisplayZone(piece.zone_id)))
-    button.classList.toggle("selected", piece.id === tocUI.selected)
-    button.setAttribute("aria-pressed", String(piece.id === tocUI.selected))
+    const selected = piece.id === tocUI.selected || view.actionContext?.movingUnits?.includes(piece.id) || view.actionContext?.attackingUnits?.includes(piece.id)
+    button.classList.toggle("selected", !!selected)
+    button.setAttribute("aria-pressed", String(!!selected))
   }
   document.getElementById("reserve").hidden = !tocUI.stacks.has("reserve") &&
     !tocUI.choices.spaces.has("reserve") && !destinations.has("reserve")
@@ -377,6 +384,7 @@ function tocClickPiece(event, piece) {
   if (zone !== "reserve" && tocUI.focusedStack !== zone) {
     tocCloseMenu()
     tocFocusStack(zone)
+    if ((tocUI.stacks.get(zone)?.length || 0) > 1) return
   }
   const choices = tocUI.choices.pieces.get(piece.id) || []
   if (choices.length) return tocUseChoices(event, piece.name, choices)
@@ -426,6 +434,28 @@ function tocRenderPieces() {
   }
   for (const zone of tocUI.stacks.keys()) tocPlaceStack(zone)
 }
+function tocRenderActivationMarkers() {
+  let layer = document.getElementById("activation-markers")
+  if (!layer) {
+    layer = document.createElement("div"); layer.id = "activation-markers"
+    document.getElementById("map").append(layer)
+  }
+  layer.replaceChildren()
+  for (const [kind, zones] of [["move", view.actionContext?.moveZones], ["attack", view.actionContext?.combatZones]]) {
+    for (const zone of zones || []) {
+      const anchor = layout.spaces[tocDisplayZone(zone)]
+      if (!anchor) continue
+      const marker = document.createElement("button")
+      marker.type = "button"; marker.className = `activation-marker ${kind}`; marker.dataset.zoneId = zone
+      marker.textContent = kind === "move" ? "移动" : "攻击"
+      marker.setAttribute("aria-label", `${tocName(zone)}：${marker.textContent}标记，展开单位`)
+      marker.classList.toggle("resolving", view.actionContext?.movingZone === zone || view.combat?.battle?.from === zone)
+      tocPositionOnMap(marker, anchor)
+      marker.onclick = event => { event.stopPropagation(); tocCloseMenu(); tocFocusStack(tocDisplayZone(zone)) }
+      layer.append(marker)
+    }
+  }
+}
 function on_update() {
   if (!tocUI.ready) on_init()
   tocCloseMenu()
@@ -434,9 +464,14 @@ function on_update() {
   tocUI.choices = tocChoices()
   if (!tocUI.choices.routes.has(tocUI.selected)) tocUI.selected = null
   if (view.actionContext?.movingUnit) tocUI.selected = view.actionContext.movingUnit
+  if (!view.combat?.pendingLoss && !view.combat?.pendingRetreat) {
+    if (view.actionContext?.movingUnits?.length) tocUI.selected = "move-stack"
+    if (view.actionContext?.attackingUnits?.length) tocUI.selected = "attack-stack"
+  }
   tocRenderActions()
   tocRenderHand()
   tocRenderPieces()
+  tocRenderActivationMarkers()
   tocHighlight()
   tocRenderAids(view)
 }
@@ -537,7 +572,7 @@ function on_prompt(text) {
     text = `尚未提交：${label}。点击“确认提交”执行，或“取消”返回。` +
       (["attack", "event", "event_choice", "bid", "select_pc"].includes(choice.verb) ? "提交后可能掷骰或揭示信息，不能回退。" : "")
   }
-  if (tocUI.selected && tocDestinations().length)
+  if (tocUI.selected && !["move-stack", "attack-stack"].includes(tocUI.selected) && tocDestinations().length)
     text += ` 已选择 ${tocName(tocUI.selected)}；请点击高亮的目标地点。`
   return text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
 }
